@@ -8,15 +8,12 @@
 - **Equipamiento disponible:** *(Completar: celular, micrófono corbatero/inalámbrico, trípode, aro de luz, software de edición como CapCut / Premiere / DaVinci / HyperFrames, etc.).*
 - **Horario óptimo de grabación en el local:** **Cualquier día alrededor de las 14:00 hs ("tipo 2 de la tarde")** en San Martín 468 (momento tranquilo para grabar sin frenar mostrador).
 
-## Reglas de Guionado para Contenido Grabado (Sistema "Cero Memoria" — Actualizado Sem. 2)
-0. **Una sola decisión final (Cero opciones):** No entregar "Opción A / B / C" en hooks, formatos ni tomas. Elegir siempre la mejor opción y entregar el guion directo listo para grabar y ahorrar tiempo.
-1. **REGLA CRÍTICA — Formato Oficial "Ping-Pong de Mostrador" (Formato A elegido por el creador):** A la clienta le cuesta aprenderse guiones largos. En la Semana 1 nuestro guion estructurado logró **1.602 vistas** vs. **818 vistas** del guion libre de ella (casi el doble), demostrando que **la estructura de Hook funciona, pero el método de grabación debe ser CERO MEMORIA**.
-   - **Cómo se graba SIEMPRE (Formato A — Ping-Pong / Entrevista de Mostrador):**
-     1. **Pregunta-Hook (0:00–0:03):** El creador (detrás de cámara) lee/hace en voz alta la pregunta gancho con dolor/contraste mientras enfoca a la clienta con el producto en la mano.
-     2. **Respuesta Natural de Mostrador (0:03–0:13):** La clienta **no memoriza ningún guion**: responde espontáneamente con sus propias palabras como si atendiera a un cliente real en el mostrador (tocando 2 puntos clave que el creador le recuerda antes de prender cámara: el error común `"PERO"` y la solución `"POR ESO"`).
-     3. **Pie de Cierre Corto (0:13–0:16):** El creador le tira una segunda preguntita rápida de pie (*"¿Y lo tenés acá en mostrador?"* / *"¿Venden por unidad?"*) para que ella cierre natural con dirección/WhatsApp.
-2. **El producto en la mano en el segundo 0:** Siempre indicar qué acción física pasa en pantalla mientras suena el hook (ej. abrir caja, golpear balde, comparar espesor de discos).
-3. **Lenguaje real de mostrador:** Evitar palabras artificiales ("potencia tu hogar al máximo"). Usar español cotidiano de Campana/Buenos Aires ("si tenés este quilombo en tu casa...", "mirá la diferencia entre estos dos...").
+## Reglas de Guionado para Contenido Grabado (Actualizado 30/11/2026 — Reglas Reales de Matías)
+0. **SOLO HABLA LA CLIENTA:** En Indunor los videos son con la clienta hablando sola frente a cámara (sin Matías haciendo preguntas desde atrás ni leyendo el celular a cada rato).
+1. **CERO MEMORIZACIÓN + SIN MIRAR EL CELULAR:** Antes de apretar REC, Matías le dice en 5 segundos **solo 2 cosas**: *(1) cómo arrancar en 1 frase cortita* y *(2) hacia dónde llevar la charla* para que ella explique libre con sus palabras en `18–24 segundos`.
+2. **PROHIBIDO INVENTAR PRODUCTOS, COMBOS U OFERTAS:** Trabajar **ÚNICAMENTE** con productos 100% confirmados en `cerebro/` (Pileta, línea Lüsqtoff, discos de corte, electrodos, alambre, bulonería, siliconas, cintas de papel, cintas métricas, ropa/seguridad industrial). **Nunca inventar combos, ofertas, descuentos ni promos** que el local no haya confirmado.
+3. **FORMATO DE ENTREGA PREVIO AL RODAJE ("Menú de Temas en 2 Hojas"):** Entregar una lista de 10–12 temas reales (solo de productos confirmados) con una **guía muy chiquita al lado** (*Cómo arranca* + *Hacia dónde llevarlo*) para elegir allá en el mostrador cuáles grabar ese día.
+4. **Producto en la mano en el segundo 0 + Lenguaje real de Campana:** Mostrar el producto real desde el inicio y hablar como se atiende en mostrador, sin palabras de IA.
 
 ## Filtro Anti-IA (Tono Humano de Mostrador — adaptado de `human-tone`)
 Prohibido que un guion, caption o ficha de Mercado Libre suene escrito por bot. Antes de aprobar cualquier texto, cortar estos 6 vicios:

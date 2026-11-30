@@ -1,8 +1,8 @@
 # MEMORY.md — Memoria Operativa Permanente (Agencia Local 100K: Indunor + Chiche + Clientes #3–#5)
 
 > Registro de estructuras validadas y estándares obligatorios para todas las corridas del Agente Orquestador y sus 4 subagentes.
-> - **Indunor Ferretería:** `clientes/indunor/` (`tema: indunor`)
-> - **Chiche Fiambrería y Despensa:** `clientes/chiche/` (`tema: chiche` · regla exclusiva: **cero críticas al Supermercado Día**, solo referencia de ubicación)
+> - **Indunor Ferretería (`clientes/indunor/`, `tema: indunor`):** **Solo habla la clienta** (sin Matías hablando atrás ni mirando el celular). Entregar **Menú de Temas (2 hojas)** con **mini-guía al lado** (*Cómo arranca* + *Hacia dónde llevarlo*) para elegir allá. **PROHIBIDO inventar productos, combos u ofertas** que no estén confirmados en `cerebro/`.
+> - **Chiche Fiambrería y Despensa (`clientes/chiche/`, `tema: chiche`):** Regla exclusiva: **cero críticas al Supermercado Día** (solo referencia de ubicación).
 > - **Nuevo cliente:** copiar `clientes/_plantilla_nuevo_cliente/`
 
 ---
