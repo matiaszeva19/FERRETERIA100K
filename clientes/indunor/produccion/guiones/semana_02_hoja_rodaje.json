@@ -1,0 +1,140 @@
+{
+  "tema": "indunor",
+  "titulo_hoja": "INDUNOR — HOJA FÁCIL DE RODAJE (SEMANA 2)",
+  "subtitulo": "6 Videos Nuevos · San Martín 468, Campana · WhatsApp 3489 31-3131 · Todos de 18 a 24 seg",
+  "badge_arriba": "6 VIDEOS EN 20 MIN",
+  "badge_abajo": "18–24 SEG · CERO MEMORIA",
+  "regla_oro": "Ella NO memoriza nada. Vos hacés las 2 preguntas desde atrás de cámara mientras muestra el producto en la mano. Sin carteles gigantes de precio y sin ASMR.",
+  "orden_tanda": "Orden: 1 → 2 → 3 → 4 → 5 → 6",
+  "pie": "Indunor Ferretería · San Martín 468, Campana · WhatsApp 3489 31-3131",
+  "checklist": [
+    {
+      "etiqueta": "Video 1 · Electrodos",
+      "texto": "1 paquete abierto de electrodos 2,5 mm + 1 electrodo suelto."
+    },
+    {
+      "etiqueta": "Video 2 · Alambre",
+      "texto": "1 rollo de alambre de obra + 1 tenaza arriba del mostrador."
+    },
+    {
+      "etiqueta": "Video 3 · Siliconas",
+      "texto": "2 tubos (silicona común y antihongos/neutra) + pistola aplicadora."
+    },
+    {
+      "etiqueta": "Video 4 · Bulonería",
+      "texto": "1 bulón oxidado o roto de muestra + caja de bulones sueltos."
+    },
+    {
+      "etiqueta": "Video 5 · Cintas",
+      "texto": "1 cinta métrica + 1 tornillo + 2 anchos de cinta de papel."
+    },
+    {
+      "etiqueta": "Video 6 · Combo Finde",
+      "texto": "1 silicona + 1 cinta de papel + 1 cinta métrica juntos en mano."
+    }
+  ],
+  "videos": [
+    {
+      "titulo": "1. ELECTRODOS — POR QUÉ SE PEGAN (Ref @marito.laurens)",
+      "foco": "TRIAL IG + TIKTOK · 18-24S",
+      "titulo_capcut": "¿SE TE PEGA EL ELECTRODO? NO ES TU MÁQUINA",
+      "seg0": "Mano sacando un electrodo del paquete abierto y mostrando la punta seca.",
+      "preguntas": [
+        "Cuando el electrodo se pega todo el tiempo o rinde la mitad, ¿es la soldadora?",
+        "¿Qué medida sale todos los días acá y cómo consultan precio hoy?"
+      ],
+      "mostra": "Primer plano del revestimiento seco del electrodo y del paquete cerrado en mostrador.",
+      "datos": [
+        "Electrodo húmedo se pega y rinde menos",
+        "Medida 2,5 mm sale todos los días",
+        "Stock fresco · San Martín 468"
+      ],
+      "cierre": "Mandáselo al que se pelea con la soldadora. Pedí precio al WhatsApp 3489 31-3131 o pasá por San Martín 468."
+    },
+    {
+      "titulo": "2. ALAMBRE EN CAMPANA — ALERTA DE PLATA",
+      "foco": "TRIAL IG + TIKTOK · 18-24S",
+      "titulo_capcut": "ALERTA EN CAMPANA: NO PAGUES DE MÁS EL ALAMBRE",
+      "seg0": "Ella doblando un tramo de alambre con tenaza frente a los rollos apilados.",
+      "preguntas": [
+        "En obra el alambre se va por kilo... ¿por qué conviene mirar acá antes de pagar?",
+        "¿Qué pasa con el alambre duro y cómo te piden precio actualizado hoy?"
+      ],
+      "mostra": "Rollo de alambre entero en mostrador y doblez limpio con tenaza sin cortarse.",
+      "datos": [
+        "Alambre blando: dobla sin cortarse",
+        "Muy buen precio en Campana",
+        "Para obra, ataduras o arreglos"
+      ],
+      "cierre": "Mandáselo al que está en obra en Campana antes de pagar de más. Consultá al WhatsApp 3489 31-3131."
+    },
+    {
+      "titulo": "3. SILICONAS — EL ERROR QUE LLENA DE HONGOS",
+      "foco": "TRIAL IG + TIKTOK · 18-24S",
+      "titulo_capcut": "¿LA SILICONA SE PUSO NEGRA? ESTE FUE TU ERROR",
+      "seg0": "Ella juntando 2 tubos distintos (común vs. antihongos) sobre el mostrador.",
+      "preguntas": [
+        "¿Por qué sellás la bacha o una ventana y al mes se despega o se pone negra?",
+        "¿Si te digo dónde voy a sellar me das el tubo exacto acá en mostrador?"
+      ],
+      "mostra": "Los 2 tubos lado a lado y la pistola aplicadora lista en la mano.",
+      "datos": [
+        "Común en humedad = hongos al mes",
+        "Baño/chapa pide antihongos o neutra",
+        "Promos en tubos y pistola en local"
+      ],
+      "cierre": "Guardalo antes de sellar el baño. Mandanos foto al WhatsApp 3489 31-3131 y te decimos cuál va."
+    },
+    {
+      "titulo": "4. BULONERÍA DESDE 1 UNIDAD (Ref @soyoscarmario)",
+      "foco": "TRIAL IG + TIKTOK · 18-24S",
+      "titulo_capcut": "NO PAGUES BLÍSTER DE 20 POR UN SOLO BULÓN",
+      "seg0": "Mano apoyando un bulón roto de muestra sobre el mostrador junto a la caja.",
+      "preguntas": [
+        "Si traigo este bulón roto sin saber la medida, ¿me hacen llevar una caja entera?",
+        "¿Posta me llevo uno solo y lo buscan ustedes acá en el momento?"
+      ],
+      "mostra": "Comparar la rosca del bulón roto con el nuevo brillante y entregar 1 unidad.",
+      "datos": [
+        "Traés la muestra rota sin medir",
+        "Llevás desde 1 unidad exacta",
+        "Cero blísters cerrados al pedo"
+      ],
+      "cierre": "Guardá este video para cuando se te corte un tornillo. Traé la muestra a San Martín 468, Campana."
+    },
+    {
+      "titulo": "5. CINTA MÉTRICA + DE PAPEL (Ref @benfromthehardwarestore)",
+      "foco": "FEED IG + TIKTOK · 18-24S",
+      "titulo_capcut": "3 SECRETOS DE TU CINTA MÉTRICA QUE NADIE EXPLICÓ",
+      "seg0": "Primer plano moviendo la chapita floja de la cinta métrica frente a cámara.",
+      "preguntas": [
+        "¿La punta floja de la cinta viene fallada o para qué sirve junto con la ranura?",
+        "¿Y el número atrás de la caja qué marca? Vi que también tienen cintas de papel..."
+      ],
+      "mostra": "1) Chapita moviéndose, 2) ranura en tornillo, 3) número atrás + cintas de papel.",
+      "datos": [
+        "Punta floja = compensa el espesor",
+        "Ranura engancha en tornillo o clavo",
+        "Número atrás = medida de carcasa"
+      ],
+      "cierre": "Mandáselo al que pensaba que su cinta estaba rota. Conseguí cintas en promo en San Martín 468."
+    },
+    {
+      "titulo": "6. COMBO PINTURA Y SELLADO — URGENCIA SÁBADO 13HS",
+      "foco": "FEED IG + TIKTOK · 18-24S",
+      "titulo_capcut": "¿PINTÁS EN CAMPANA? PASÁ ANTES DEL SÁBADO 13HS",
+      "seg0": "Ella juntando en mano el trío: silicona + cinta de papel + cinta métrica.",
+      "preguntas": [
+        "Para el que pinta o sella este finde en Campana, ¿qué combo le armaste acá?",
+        "¿Hasta qué hora están el sábado y cómo lo reservan antes de que se agote?"
+      ],
+      "mostra": "Los 3 productos juntos en mano (sin carteles gigantes de precio en pantalla).",
+      "datos": [
+        "Silicona + cinta papel + métrica",
+        "Sábado abierto de 08:30 a 13:00 hs",
+        "Reserva rápida: WhatsApp 3489 31-3131"
+      ],
+      "cierre": "Escribinos COMBO al WhatsApp 3489 31-3131 o pasá antes del sábado a las 13 por San Martín 468."
+    }
+  ]
+}

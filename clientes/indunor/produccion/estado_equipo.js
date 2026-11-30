@@ -1,64 +1,64 @@
 // Estado en tiempo real del Equipo Indunor Ferretería — leído por oficina3d/index.html
 window.ESTADO_EQUIPO = {
   negocio: "Indunor Ferretería (@indunorferreteria) — Campana",
-  actualizado: "2026-11-27 04:25",
-  foco: "Secuencia Telaraña de Contenido (4 Fichas de Mostrador Cero Memorización) para rodaje hoy Viernes 14:00 hs + registro en MEMORY.md",
-  ciclo_actual: "Viernes 14:00 hs: 4 Fichas de Mostrador conectadas (Contraste -> Autoridad -> Objeciones -> Combo Finde) + Checklist de Bandeja (15 min)",
+  actualizado: "2026-11-30",
+  foco: "Semana 2 — Alto Volumen (3 a 6 videos/día de 18–24s): 6 videos nuevos Cero Memoria + Banco de Remixes + Hoja Fácil de Rodaje PDF (2 páginas)",
+  ciclo_actual: "Semana 2 (2026-11-30): 6 videos nuevos 18–24s (Electrodos, Alambre, Siliconas, Bulonería, Cintas, Combo Finde) + Plan 3–6 videos/día + Collab local + PDF 2 hojas",
   agentes: [
     {
       id: "maestro",
       nombre: "Agente Maestro",
-      subtitulo: "Orquestador & Quality Gate",
+      subtitulo: "Orquestador & Quality Gate (Semana 2)",
       estado: "ENTREGADO",
       color: "#38bdf8",
-      rol: "Reemplazó los videos sueltos por la Secuencia de 4 Roles en Ficha de Mostrador (Telaraña de Contenido) para grabar hoy viernes 14:00 hs en 15 minutos y fijó el estándar en MEMORY.md.",
-      analisis_previo: "Cruzó catálogo prioritario de /cerebro/ (discos 115mm, siliconas, bulonería fraccionada y combo pintura/sellado) con el formato Cero Memoria validado (1.602 vs 818 vistas).",
+      rol: "Orquestó la corrida Semana 2 de Alto Volumen (3–6 videos/día de 18–24s) aislando 100% los datos de Indunor Ferretería y validando PDF exacto de 2 páginas.",
+      analisis_previo: "Corrigió duración (18–24s vs >35s que cayeron a <460 vistas) y blindó el perfil de IG a 1 publicación diaria apoyada por 2–3 Reels Trial y 2–3 TikToks.",
       conexiones: ["cerebro", "analista", "guionista", "carruseles", "editor"],
-      entregable_actual: "produccion/guiones/viernes_secuencia_4_fichas_mostrador.md"
+      entregable_actual: "produccion/Hoja_Facil_Rodaje_Semana_02_Indunor.pdf"
     },
     {
       id: "analista",
-      nombre: "Subagente 1: Analista & Calendario",
-      subtitulo: "Métricas + Competencia Chrome (26/11)",
+      nombre: "Agente 1 & 2: Radar +500K + Auditoría Local",
+      subtitulo: "Métricas Semana 1 + Referentes Virales",
       estado: "ENTREGADO",
       color: "#a78bfa",
-      rol: "Relevó 15 cuentas en Chrome (8 locales de Campana + 7 referentes de Argentina), detectó el liderazgo de @pinturerias_ultracolor (13.7K) y los outliers de @boschherramientasar (95.6K) y @lusqtoff (89.2K).",
-      analisis_previo: "Confirmó que 1.602 vistas ya supera a toda ferretería directa de Campana (61-1.049) y extrajo 5 mecánicas replicables para el Formato Ping-Pong.",
+      rol: "Auditó métricas reales de Semana 1 (Pileta verde 1.488 vistas, Supercombo 393 vistas, caída por doble posteo en Feed a 56 vistas) y cruzó referentes virales (@marito.laurens, @soyoscarmario, @benfromthehardwarestore).",
+      analisis_previo: "Definió 6 productos nuevos sin repetir (Electrodos, Alambre, Siliconas, Bulonería, Cintas, Combo Finde) y regla de 4 cambios obligatorios para remixes.",
       conexiones: ["maestro", "guionista", "carruseles", "editor"],
-      entregable_actual: "inputs/referentes/investigacion_competencia_reels_2026_11.md"
+      entregable_actual: "produccion/grillas/semana_02_alto_volumen.md"
     },
     {
       id: "guionista",
-      nombre: "Subagente 2: Guionista & Hooks",
-      subtitulo: "5 Guiones Ping-Pong (Productos Nuevos)",
+      nombre: "Agente 3: Guionista Cero Memoria",
+      subtitulo: "6 Videos Nuevos (18–24s · Mostrador)",
       estado: "ENTREGADO",
       color: "#f59e0b",
-      rol: "Redactó los 5 Ping-Pong nuevos (Pregunta 1 Hook tuyo + Respuesta libre de ella + Pregunta 2 de cierre y copy corto) para Electrodos, Alambre, Siliconas, Cintas y Bulonería.",
-      analisis_previo: "Cero memoria para la clienta y cero temas repetidos con la primera tanda.",
+      rol: "Redactó el JSON cerrado de los 6 videos nuevos de 18–24s en formato Cero Memorización (título CapCut ≤12 palabras, seg 0 visual, 2 preguntas atrás de cámara, 3 datos y cierre a WhatsApp/Guardados).",
+      analisis_previo: "Aprobó Filtro Anti-IA, sin ASMR y sin carteles gigantes de precio; listo para grabar los 6 videos en 20 minutos.",
       conexiones: ["analista", "carruseles", "editor", "maestro"],
-      entregable_actual: "produccion/guiones/semana_02_guiones_cero_memoria.md"
+      entregable_actual: "produccion/guiones/semana_02_hoja_rodaje.json"
     },
     {
       id: "carruseles",
-      nombre: "Subagente 3: Creador de Carruseles",
-      subtitulo: "2 Carruseles Minimalistas 1:1 Nuevos",
+      nombre: "Plan Alto Volumen & Remixes",
+      subtitulo: "Grilla 3–6 Videos/Día + IG Collab Local",
       estado: "ENTREGADO",
       color: "#10b981",
-      rol: "Diseñó la estructura de 3 placas 1:1 para el Carrusel 1 (Electrodos y Alambre) y Carrusel 2 (Combos Siliconas + Cintas de Papel + Cintas Métricas) con estética minimalista.",
-      analisis_previo: "6 fotos cuadradas rápidas de sacar en la misma mesa de rodaje del viernes para duplicar la plantilla minimalista de Canva.",
+      rol: "Armó la hoja de ruta Lunes a Domingo con 1 video diario al Feed, 2–3 Reels Trial espaciados 3–4h, 2–3 TikToks diarios, banco de 8 remixes de Semana 1 y acción de Collab local con herrero/tallerista de Campana.",
+      analisis_previo: "Cargado en Google Drive y en pestaña nueva 'Semana 2 — Alto Volumen' del Google Doc vivo del cliente.",
       conexiones: ["analista", "guionista", "editor", "maestro"],
-      entregable_actual: "produccion/carruseles/semana_02_carruseles.md"
+      entregable_actual: "produccion/grillas/semana_02_alto_volumen.md"
     },
     {
       id: "editor",
-      nombre: "Subagente 4: Rodaje & Edición",
-      subtitulo: "5 Pilas en Mostrador (25 min)",
+      nombre: "Agente 4: Constructor PDF 2 Hojas + Drive",
+      subtitulo: "PDF 2 Páginas + Docs + GitHub",
       estado: "ENTREGADO",
       color: "#fb7185",
-      rol: "Organizó la mesa de rodaje con las 5 pilas de productos nuevos para sacar las 6 fotos y grabar los 5 Ping-Pong en 25-30 minutos.",
-      analisis_previo: "Contraste de subtítulos (Azul en pregunta del creador -> Blanco con zoom 108% en respuesta de la clienta) + B-roll de 4s por producto.",
+      rol: "Generó Hoja_Facil_Rodaje_Semana_02_Indunor.pdf (verificado EXACT PAGE COUNT == 2), subió entregables a Google Drive, creó pestaña en Google Doc vivo y respaldó cambios en GitHub.",
+      analisis_previo: "Checklist arriba de todo en Hoja 1, flujo vertical limpio de 1 columna y link final verificado en Drive.",
       conexiones: ["analista", "guionista", "carruseles", "maestro"],
-      entregable_actual: "produccion/edicion/semana_02_rodaje_y_edicion.md"
+      entregable_actual: "produccion/Hoja_Facil_Rodaje_Semana_02_Indunor.pdf"
     }
   ],
   flujos: [
