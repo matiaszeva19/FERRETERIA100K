@@ -44,3 +44,18 @@ Prohibido redactar párrafos largos para recitar de memoria. Cada una de las 4 p
   - **Dentro del nicho:** ferreterías, herramientas, bricolaje, hogar.
   - **Fuera del nicho:** comercios locales con mostrador (carnicerías, talleres, pinturerías, bazares) cuya estructura se pueda traer a Indunor Campana.
 - **Formato descartado por el creador:** **CERO ASMR** (descartar cualquier idea o variante basada en ASMR; priorizar cara real, preguntas de mostrador y demos prácticas habladas).
+
+### 7. Protocolo de Alto Volumen (3 a 6 Videos/Día con Remixes — Desde 30/11/2026)
+Para multiplicar leads y ventas combinando material de Semana 1 + Semana 2 sin canibalizar el perfil ni recibir penalización por duplicado:
+- **Reparto diario seguro (3 a 6 piezas/día por negocio):**
+  - **Instagram Feed normal:** **1 solo Reel/día** (el mejor del día, duración objetivo **`18–24 segundos`**). *Subir 2+ al feed el mismo día canibaliza el alcance (comprobado en Indunor el 28/11: 56 vistas).*
+  - **Instagram Trial Reels ("Reels de Prueba"):** **2 a 3 remixes/día** espaciados cada 3–4 horas (van solo a no-seguidores y no saturan el perfil).
+  - **TikTok:** **2 a 3 piezas/día** (premia el volumen; ya validado en Chiche con `88.400 vistas`).
+- **Regla Anti-Duplicado obligatoria en cada Remix (cambiar 4 cosas siempre):**
+  1. **Nuevo clip en segundos 0–3** (otro plano, zoom o reacción inicial).
+  2. **Nuevo ángulo/hook escrito y hablado:** alternar entre *(A) Error/Dolor*, *(B) Ahorro de plata*, *(C) Urgencia horaria en Campana* (ej. *"¿Saliste tarde de trabajar?"* / *"Sábado hasta las 13hs"*), y *(D) Debate/Postura* (*"¿Estoy errado?"*).
+  3. **Corte seco a `15–24 segundos`** (duración validada en los virales de Campana).
+  4. **Exportación nueva en CapCut** (nuevo orden de B-roll, música/ritmo distinto o velocidad `1.03x`).
+- **Palancas ganadoras de la Competencia #1 en Campana (`@entreasteriscoss` / `@losalebrijesfoodtruck`):**
+  - **Nombrar "Campana" en el gancho** y sumar planos de vereda/calle/movimiento real (*"🚨 ALERTA en Campana"*, *"¿Saliste tarde en Campana?"*).
+  - **Red de IG Collabs locales:** usar co-autores entre cuenta personal/agencia, otros comercios no competidores y medios/creadores de Campana para multiplicar alcance x5–x20 gratis.
