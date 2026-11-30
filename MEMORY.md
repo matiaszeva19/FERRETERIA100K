@@ -1,6 +1,9 @@
-# MEMORY.md — Memoria Operativa Permanente (`@indunorferreteria` / Ferretería 100K)
+# MEMORY.md — Memoria Operativa Permanente (Agencia Local 100K: Indunor + Chiche + Clientes #3–#5)
 
-> Registro de estructuras validadas y estándares obligatorios para futuras corridas del Agente Orquestador y sus subagentes.
+> Registro de estructuras validadas y estándares obligatorios para todas las corridas del Agente Orquestador y sus 4 subagentes.
+> - **Indunor Ferretería:** `clientes/indunor/` (`tema: indunor`)
+> - **Chiche Fiambrería y Despensa:** `clientes/chiche/` (`tema: chiche` · regla exclusiva: **cero críticas al Supermercado Día**, solo referencia de ubicación)
+> - **Nuevo cliente:** copiar `clientes/_plantilla_nuevo_cliente/`
 
 ---
 
