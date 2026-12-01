@@ -3,6 +3,7 @@
 > Registro de estructuras validadas y estándares obligatorios para todas las corridas del Agente Orquestador y sus 4 subagentes.
 > - **Indunor Ferretería (`clientes/indunor/`, `tema: indunor`):** **Solo habla la clienta** (sin Matías hablando atrás ni mirando el celular). Entregar **Menú de Temas (2 hojas)** con **mini-guía al lado** (*Cómo arranca* + *Hacia dónde llevarlo*) para elegir allá. **PROHIBIDO inventar productos, combos u ofertas** que no estén confirmados en `cerebro/`.
 > - **Chiche Fiambrería y Despensa (`clientes/chiche/`, `tema: chiche`):** Regla exclusiva: **cero críticas al Supermercado Día** (solo referencia de ubicación).
+> - **Regla global de Copies (desde 30/11/2026):** **OMITIR HASHTAGS** en todos los copies y descripciones (usar solo palabras clave naturales en el texto).
 > - **Nuevo cliente:** copiar `clientes/_plantilla_nuevo_cliente/`
 
 ---
