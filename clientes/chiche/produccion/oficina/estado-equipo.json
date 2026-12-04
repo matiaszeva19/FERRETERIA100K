@@ -1,97 +1,178 @@
 {
-  "proyecto": "Chiche · Campana (Av. Perón 525)",
-  "semana_activa": "2026-semana-01",
-  "ultima_actualizacion": "2026-11-27T11:45:00-03:00",
+  "proyecto": "Chiche Fiambrería y Despensa · Campana (Av. Perón 525)",
+  "disparador": "jefe fiambreria",
+  "semana_activa": "2026-semana-02",
+  "fecha_corrida": "2026-12-04",
+  "ultima_actualizacion": "2026-12-04T15:03:00-03:00",
   "maestro": {
     "id": "maestro",
-    "nombre": "Agente Maestro Orquestador",
-    "rol": "Director de Operaciones y Auditoría",
+    "nombre": "CEO / Agente Maestro Orquestador",
+    "rol": "Dirección de Empresa Lineal (7 Estaciones), Poda Libre y Auditoría Final",
     "estado": "entregado",
     "progreso": 100,
-    "tarea_actual": "Entregada la Secuencia de 4 Fichas de Mostrador (Telaraña de Contenido) para rodaje de hoy viernes 14:00 hs con Cristina en Av. Perón 525, Checklist de Preparación de Bandeja, respaldo en Google Drive y registro metodológico en cerebro/05-registro-aprendizajes.md.",
-    "analisis_respaldo": "Validó coherencia entre cerebro/01..05, reglas de Kallaway (0–4s, Audience Matching), cero ASMR, cero memorización para Cristina, cero polémicas con el Día y formato de 4 Roles en Ficha de Mostrador.",
+    "tarea_actual": "Corrida completa de las 7 estaciones para Semana 2 de Chiche (2026-12-04): 6 videos grabables en tanda de 25 min con Cristina (pizzas/prepizzas/pizzetas, sándwich armado en el momento, sándwichitos de miga por encargo, serie 'Finito o grueso', mesa completa de despedida y flash calor), PDF oficial de 2 páginas exactas validado y subido a Google Drive + Plan de Edición y Alto Volumen.",
+    "analisis_respaldo": "Validó aislamiento estricto en clientes/chiche/, catálogo real confirmado (fiambre al corte, picadas, bebidas/hielo, sándwichitos de miga, sándwiches hechos en el momento a pedido, pizzas hechas, prepizzas y pizzetas), cero memorización para Cristina, cero ASMR, cero hashtags, cero críticas al Día, sin alfajores en heladera, solo retiro en local y precios reales anotados a mano ($[ANOTAR]).",
     "filtros_aprobados": [
-      "Campana y Buena Vecindad",
-      "Cero Humo / Anti-IA",
-      "4 Ingredientes + 3 Ganchos",
-      "Zona de Retención + Ancla",
-      "Detalle de Rodaje Cristina",
-      "Empaquetado CapCut + Carrusel"
+      "Aislamiento Estricto clientes/chiche/",
+      "Catálogo Real Confirmado (Sin Humo)",
+      "Cero Memorización para Cristina",
+      "Cero ASMR + Cero Hashtags",
+      "Buena Vecindad (Sin Críticas al Día)",
+      "Solo Retiro (Sin Envíos) + WA 3489 55-7613",
+      "PDF Exactamente 2 Páginas Validado"
     ],
-    "entregable_final": "produccion/semanas/2026-semana-01/fichas-mostrador-viernes-telarana.md"
+    "entregable_final": "clientes/chiche/produccion/semanas/2026-semana-02/Hoja_Facil_Rodaje_Semana_02_Chiche.pdf",
+    "entregables_drive": {
+      "carpeta_id": "1vaRE5Ggrx5aGFOdzDvbL7Jsa8OIY21Z9",
+      "pdf_hoja_rodaje": {
+        "nombre": "Hoja_Facil_Rodaje_Semana_02_Chiche.pdf",
+        "paginas_validadas": 2,
+        "file_id": "1PXk2-cfdzhB48RGosLNc14Uss2gqu2qC",
+        "link": "https://drive.google.com/file/d/1PXk2-cfdzhB48RGosLNc14Uss2gqu2qC/view"
+      },
+      "plan_edicion_alto_volumen": {
+        "nombre": "plan_edicion_y_alto_volumen.md",
+        "file_id": "1OPafJkCPdR5IfEazkgGqe1IxM2ikr1dt",
+        "link": "https://drive.google.com/file/d/1OPafJkCPdR5IfEazkgGqe1IxM2ikr1dt/view"
+      }
+    }
   },
+  "estaciones_ceo": [
+    {
+      "estacion": 1,
+      "id": "planificador-ideas",
+      "nombre": "Estación 1 · Planificador de Ideas",
+      "rol": "Propuesta base con productos 100% confirmados en clientes/chiche/cerebro/",
+      "estado": "entregado",
+      "progreso": 100,
+      "resumen": "Seleccionó los 6 pilares grabables de Semana 2 cubriendo pizzas/prepizzas/pizzetas, sándwiches armados en el momento, sándwichitos de miga para despedidas, salame picado fino vs. grueso en balanza, mesa completa de despedida y cena fresca flash sin horno."
+    },
+    {
+      "estacion": 2,
+      "id": "radar-tendencias-macro-micro",
+      "nombre": "Estación 2 · Radar de Tendencias Macro y Micro",
+      "rol": "Tendencias de diciembre/verano y productos traccionadores de tráfico local",
+      "estado": "entregado",
+      "progreso": 100,
+      "resumen": "Potenció despedidas de fin de año en Campana (sándwichitos de miga por WA + mesa completa dividida por persona) y días de calor sin prender el horno antes de las 21 hs."
+    },
+    {
+      "estacion": 3,
+      "id": "scroller-formatos-edicion",
+      "nombre": "Estación 3 · Scroller de Formatos y Edición",
+      "rol": "Ritmo de cortes, tipografías CapCut y sistema de alto volumen sin canibalización",
+      "estado": "entregado",
+      "progreso": 100,
+      "resumen": "Definió empaquetado CapCut limpio: Montserrat ExtraBold arriba (0 puntuación, ≥3s) + Helvetica Bold en subtítulos revisados a mano, velocidad 1.05x, cortes cada 2s, cero ASMR y reparto diario (1 Feed IG + 2–3 Trial Reels + 2–3 TikToks)."
+    },
+    {
+      "estacion": 4,
+      "id": "auditor-metricas-propias",
+      "nombre": "Estación 4 · Auditor de Métricas Propias",
+      "rol": "Lectura de resultados reales de @chichefiambres / @chiche.campana para duplicar ganadores",
+      "estado": "entregado",
+      "progreso": 100,
+      "resumen": "Aplicó continuidad a los 2 formatos validados: 'Señora 90+5 / horario hasta las 21' (88.4K) y la serie 'Finito o grueso' (~1.000 vistas en 2 videos), descartando carruseles sin copy en TikTok."
+    },
+    {
+      "estacion": 5,
+      "id": "espia-competencia",
+      "nombre": "Estación 5 · Espía de Competencia",
+      "rol": "Benchmarks locales e internacionales (+500K) adaptados a Chiche",
+      "estado": "entregado",
+      "progreso": 100,
+      "resumen": "Incorporó cartelitos de precio escritos a mano con fibrón ($[ANOTAR]), balanza marcando 100g/150g en cuadro, ubicación fija en seg 0 ('Av. Perón 525, Campana') y división por persona para incentivar reenvíos por WhatsApp."
+    },
+    {
+      "estacion": 6,
+      "id": "guionista-ensamblador",
+      "nombre": "Estación 6 · Guionista Ensamblador",
+      "rol": "Consolidación de fichas grabables sin memorización y copies limpios sin hashtags",
+      "estado": "entregado",
+      "progreso": 100,
+      "resumen": "Ensambló hoja_rodaje_chiche_sem2.json (6 videos 18–24s, V6 flash 15–18s, preguntas atrás de cámara para Cristina) y plan_edicion_y_alto_volumen.md con los 6 copies listos sin hashtags."
+    },
+    {
+      "estacion": 7,
+      "id": "constructor-pdf-drive",
+      "nombre": "Estación 7 · Constructor PDF 2 Hojas + Drive + GitHub",
+      "rol": "Generación y validación exacta de 2 páginas, subida a Drive y backup limpio en GitHub",
+      "estado": "entregado",
+      "progreso": 100,
+      "resumen": "Ejecutó generar_hoja_2_paginas.py con éxito (Páginas: 2 exactas, código de salida 0), verificó visualmente ambas hojas, subió PDF y plan de edición a Google Drive (carpeta Chiche 1vaRE5Ggrx5aGFOdzDvbL7Jsa8OIY21Z9) y respaldó en GitHub sin archivos sensibles."
+    }
+  ],
   "subagentes": [
     {
       "id": "subagente-1",
-      "nombre": "Subagente 1 · Guionista & Calendarizador",
-      "rol": "Calendarización + Qué grabar + Guiones & Hooks",
+      "nombre": "Estaciones 1–2 · Planificador + Radar Tendencias",
+      "rol": "Ideas con catálogo real + Oportunidades macro/micro Campana",
       "estado": "entregado",
       "progreso": 100,
       "color": "#38bdf8",
       "posicion_3d": [-4.5, 0, -2.5],
-      "lee_de": ["cerebro/01..05", "subagente-4"],
-      "envia_a": ["subagente-2", "subagente-3", "maestro"],
-      "analisis_respaldo": "Cruzó el público de Campana (20–92 años), la ventaja real de Cristina al corte y el Audience Matching de Kallaway (3 Ancla + 4 Flash sin salirse de rubro ni atacar al Día).",
-      "tarea_actual": "Calendarizó los 7 días y redactó los 7 guiones con Gancho de Texto (≤2 líneas, 0 puntuación), Gancho Hablado de 3 pasos y Zona de Retención.",
+      "lee_de": ["cerebro/01..05", "estacion-4"],
+      "envia_a": ["estacion-3", "estacion-6", "maestro"],
+      "analisis_respaldo": "Priorizó pizzas/prepizzas/pizzetas, sándwiches armados en el momento, sándwichitos de miga para despedidas, salame fino/grueso, mesa completa de amigos y cena rápida de calor.",
+      "tarea_actual": "Cerró los 6 temas de Semana 2 de Chiche con foco en visitas al mostrador y encargos por WA 3489 55-7613.",
       "entregables": [
-        "produccion/semanas/2026-semana-01/00-calendario-semanal.md",
-        "produccion/semanas/2026-semana-01/guiones/video-01..07.md"
+        "clientes/chiche/produccion/semanas/2026-semana-02/hoja_rodaje_chiche_sem2.json"
       ],
-      "reporte_al_maestro": "Calendario de 7 días y 7 guiones listos. Pasada la posta a Carruseles (2) y Ayudante Editor (3)."
+      "reporte_al_maestro": "6 pilares confirmados con catálogo real de Av. Perón 525."
     },
     {
       "id": "subagente-2",
-      "nombre": "Subagente 2 · Diseñador de Carruseles",
-      "rol": "Carruseles de Mostrador + Portadas + Historias IG/WA",
-      "estado": "entregado",
-      "progreso": 100,
-      "color": "#a78bfa",
-      "posicion_3d": [4.5, 0, -2.5],
-      "lee_de": ["subagente-1", "subagente-4", "cerebro/02"],
-      "envia_a": ["subagente-3", "maestro"],
-      "analisis_respaldo": "Leyó los 7 ganchos del Subagente 1 y el foco comercial (fiambres al corte, picadas, bebidas, hielo) para diseñar placas guardables sin depender siempre de video.",
-      "tarea_actual": "Armó el Carrusel de 6 placas sin cámara, las 2 secuencias de Historias de venta (IG/WA) y las portadas unificadas.",
-      "entregables": [
-        "produccion/semanas/2026-semana-01/historias-y-carrusel.md",
-        "produccion/semanas/2026-semana-01/assets/overlays-y-portadas-semana-01.md"
-      ],
-      "reporte_al_maestro": "Carrusel, Historias y textos de portada alineados con Subagente 1 y compartidos con Ayudante Editor (3)."
-    },
-    {
-      "id": "subagente-3",
-      "nombre": "Subagente 3 · Ayudante Editor & Rodaje",
-      "rol": "Cómo grabar con Cristina + Edición CapCut segundo a segundo",
-      "estado": "entregado",
-      "progreso": 100,
-      "color": "#fb923c",
-      "posicion_3d": [-4.5, 0, 3.0],
-      "lee_de": ["subagente-1", "subagente-2", "cerebro/04"],
-      "envia_a": ["maestro", "subagente-4"],
-      "analisis_respaldo": "Revisó cada guion (1) y placa (2) para asegurar espacio libre para el Gancho de Texto (≥3s), movimiento calibrado en 0–2s, cortes cada 2–3s y cero estilo ASMR.",
-      "tarea_actual": "Definió el plan de rodaje agrupado (45 min Ancla + 3 min Flash), posición del celular, luz de vidriera y timeline CapCut.",
-      "entregables": [
-        "produccion/semanas/2026-semana-01/01-plan-rodaje-batching.md",
-        "Guías de rodaje y CapCut en los 7 guiones"
-      ],
-      "reporte_al_maestro": "Hoja de rodaje en tanda y mapas de CapCut listos para grabar en Av. Perón 525 sin improvisación."
-    },
-    {
-      "id": "subagente-4",
-      "nombre": "Subagente 4 · Analista de Métricas",
-      "rol": "Estudio de Resultados por Video + Recalibración",
+      "nombre": "Estaciones 4–5 · Auditor Métricas + Espía Competencia",
+      "rol": "Duplicación de ganadores propios + Ajustes competitivos",
       "estado": "entregado",
       "progreso": 100,
       "color": "#34d399",
       "posicion_3d": [4.5, 0, 3.0],
-      "lee_de": ["cerebro/05", "subagente-1", "subagente-3"],
-      "envia_a": ["subagente-1", "subagente-2", "subagente-3", "maestro"],
-      "analisis_respaldo": "Auditó TikTok Studio (@chichefiambres) al 26/11/2026: Video 1 (4.9K, 1.8% completo) vs Video 2 (34K, 13.9% completo, 13.32s promedio, 2,459 likes, 53 comentarios, 31 compartidos, 66 guardados) vs Carrusel sin caption (276 vistas).",
-      "tarea_actual": "Emitió autopsia por capas y 3 directivas de Semana 2: potenciar espontaneidad de Cristina ('Señora 90+5 / que resuelve'), responder comentarios de horario/precios y no publicar carruseles sin copy en TikTok.",
+      "lee_de": ["cerebro/05", "metricas-propias"],
+      "envia_a": ["estacion-6", "maestro"],
+      "analisis_respaldo": "Duplicó continuidad del viral 88.4K ('Señora 90+5 / hasta las 21') y 'Finito o grueso' (~1.000 vistas), sumando precio escrito a mano con fibrón y peso exacto en balanza.",
+      "tarea_actual": "Validó ganchos visuales en seg 0 y cierres orientados a retiro en local y reenvío grupal.",
       "entregables": [
-        "cerebro/05-registro-aprendizajes.md",
-        "Auditoría completa Semana 1 TikTok Studio"
+        "clientes/chiche/produccion/semanas/2026-semana-02/hoja_rodaje_chiche_sem2.json"
       ],
-      "reporte_al_maestro": "Señal temprana validada: situación cotidiana + Cristina natural multiplicó x7.7 la retención completa (1.8% -> 13.9%). Directivas cargadas en cerebro/05 para Semana 2."
+      "reporte_al_maestro": "Ajustes de retención y prueba visual incorporados antes del ensamblado final."
+    },
+    {
+      "id": "subagente-3",
+      "nombre": "Estaciones 3 y 6 · Scroller Edición + Guionista Ensamblador",
+      "rol": "Fichas sin memorización + Copies sin hashtags + Plan CapCut y Alto Volumen",
+      "estado": "entregado",
+      "progreso": 100,
+      "color": "#fb923c",
+      "posicion_3d": [-4.5, 0, 3.0],
+      "lee_de": ["estacion-1", "estacion-2", "estacion-4", "estacion-5"],
+      "envia_a": ["maestro", "estacion-7"],
+      "analisis_respaldo": "Estandarizó 18–24s (V6 15–18s), Montserrat ExtraBold arriba (0 puntuación) + Helvetica Bold subtítulos, 1.05x, cero ASMR, cero hashtags y reparto diario multi-plataforma.",
+      "tarea_actual": "Entregó JSON pulido de 6 videos y plan completo de edición, copies y alto volumen.",
+      "entregables": [
+        "clientes/chiche/produccion/semanas/2026-semana-02/hoja_rodaje_chiche_sem2.json",
+        "clientes/chiche/produccion/semanas/2026-semana-02/plan_edicion_y_alto_volumen.md"
+      ],
+      "reporte_al_maestro": "Guiones en formato pregunta-respuesta y copies limpios aprobados por el CEO."
+    },
+    {
+      "id": "subagente-4",
+      "nombre": "Estación 7 · Constructor PDF 2 Páginas + Drive + GitHub",
+      "rol": "Compilación PDF exacto 2 hojas, carga a Drive y respaldo Git",
+      "estado": "entregado",
+      "progreso": 100,
+      "color": "#a78bfa",
+      "posicion_3d": [4.5, 0, -2.5],
+      "lee_de": ["estacion-6", "maestro"],
+      "envia_a": ["maestro"],
+      "analisis_respaldo": "Compiló Hoja_Facil_Rodaje_Semana_02_Chiche.pdf validando exactamente 2 páginas y checklist arriba de Hoja 1; verificó carga en Drive y push limpio a main.",
+      "tarea_actual": "Entregados PDF 2 páginas y plan_edicion_y_alto_volumen.md en Google Drive y GitHub.",
+      "entregables": [
+        "clientes/chiche/produccion/semanas/2026-semana-02/Hoja_Facil_Rodaje_Semana_02_Chiche.pdf",
+        "https://drive.google.com/file/d/1PXk2-cfdzhB48RGosLNc14Uss2gqu2qC/view",
+        "https://drive.google.com/file/d/1OPafJkCPdR5IfEazkgGqe1IxM2ikr1dt/view"
+      ],
+      "reporte_al_maestro": "PDF de 2 páginas exactas y plan de edición subidos y verificados en Drive + respaldo limpio en GitHub."
     }
   ]
 }
