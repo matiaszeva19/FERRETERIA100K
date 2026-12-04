@@ -19,8 +19,8 @@ Al trabajar cada producto o categoría, clasificarlo en una de estas 3 cubetas:
 
 | Prioridad | Categoría / Producto | Marca / Detalle | Tipo (Gancho / Combo / Pesado) | Dolor o Duda que Resuelve (para Hook) |
 | :- | :--- | :--- | :--- | :--- |
-| **#1 (YA)** | **Productos de Pileta** | Químicos, tratamiento de agua/sarro, accesorios | **Gancho + Combo** *(Retiro Campana)* | **Duda #1 repetida en mostrador:** agua verde, qué tirar primero, dosis sin quemar la pileta. |
+| **#1 (YA)** | **Productos de Pileta (Línea MAK + Accesorios)** | **MAK Bio + Boya Power 6** (1 mes), **MAK Killer** (hongo negro 15 días), **MAK Oxi Power** (`$15.000` bidón/1L), cepillo curvo, media luna, barrefondo triangular | **Gancho + Combo** *(Retiro Campana)* | **Duda #1 repetida en mostrador (hits `2.683v` y `2.188v`):** agua verde, cloro todos los días vs. 1 vez al mes, hongo negro, orden de limpieza. |
 | **#2** | **Herramientas & Maquinaria** | **Línea fuerte Lüsqtoff** + herramientas varias | **Gancho + Combo** | Potencia real, durabilidad en taller/obra, qué máquina conviene según uso. |
 | **#3** | **Corte y Soldadura** | **Discos de corte** (varias medidas) + **Electrodos** | **Combo Mayorista/Taller** | Discos que vuelan rápido vs. rendimiento real; promos por caja/pack para herreros. |
-| **#4** | **Fijaciones y Alambre** | **Bulonería** + **Alambre** (muy buen precio) | **Gancho Precio / Mayorista** | Stock completo de medidas y mejor precio en alambre para obra/alambrado. |
-| **#5** | **Consumibles de Promo / Combos** | **Siliconas**, **Cintas de papel**, **Cintas métricas** | **Combo / Gancho** | Ideales para armar combos ("Kit pintura", "Kit sellado", "Combo instalador") y traccionar consultas. |
+| **#4** | **Fijaciones, Alambre y Seguridad Vial VTV** | **Bulonería**, **Alambre** (muy buen precio) y **Cintas reflectivas homologadas De Pascale** (cebrada y blanca, distribuidor oficial) | **Gancho Precio / VTV / Obra** | Stock completo de medidas, buen precio en alambre y equipamiento reglamentario VTV/ruta. |
+| **#5** | **Selladores y Consumibles** | **Siliconas** (acética con fungicida Lüsqtoff, neutra espejos/aluminio, zinguería y **PU 44 para pileta**), **Cintas de papel**, **Cintas métricas** | **Gancho / Solución** | Elegir el sellador exacto para que no junte hongos ni se despegue (y PU 44 para pileta). |
