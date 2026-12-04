@@ -23,6 +23,11 @@
 ### 4. Despensa Gancho para Videos Rápidos (Flash)
 - **Bebidas frías y despensa diaria:** Productos de alta rotación e impulso diario (debates cotidianos de mostrador con precios a mano, ej. salame picado fino vs. grueso, qué queso no puede faltar). **Aclaración confirmada en local:** **NO hay alfajores en heladera** (nunca proponer videos de alfajores fríos de heladera).
 
+### 5. Sándwiches y Pizzas (NUEVO — Confirmado 04/12/2026)
+- **Sándwichitos de miga:** Ya se elaboran/venden en el local (ideales para reuniones, mates, despedidas de fin de año y almuerzos rápidos).
+- **Sándwiches hechos en el momento a pedido:** Armados al instante en el mostrador con el fiambre y queso fresco que elija el cliente (cero sándwich aplastado de heladera; almuerzo/cena resuelto en 2 minutos).
+- **Pizzas hechas, prepizzas y pizzetas:** Solución completa para cena rápida hasta las `21:00 hs` o juntadas en casa (combinables con queso recién cortado, jamón, salame, bebidas frías y hielo en una sola parada).
+
 ---
 
 ## Reglas Comerciales para Guiones y Rentabilidad

@@ -1,84 +1,83 @@
-# Arquitectura Real: Fábrica de Hojas de Rodaje para Negocios Locales (3–5 Clientes · USD 0 Extra)
+# Empresa de Contenido Lineal — CEO (Agente Maestro) + 7 Estaciones (`jefe fiambreria` / `jefe ferreteria`)
 
-> **Un solo trabajo claro (Use Case #1):** Cada semana, transformar métricas reales + videos virales `+500K` (TikTok/IG) + datos del local en **1 PDF de exactamente 2 hojas ("Hoja Fácil de Rodaje")** listo en Google Drive y Google Docs para grabar 4–6 videos en 20 minutos sin memorizar nada.
->
-> **Stack real (USD 0 extra):** **Antigravity** (orquestación y subagentes) + **Apify** (plan gratis) + **Python + Chrome Headless** (PDF validado) + **Google Drive/Docs** + **GitHub**.
+> **Filosofía Operativa (04/12/2026):** Esto funciona como una **empresa real** donde el **Agente Maestro es el CEO**. Tiene libertad total para decidir, modificar, cortar lo innecesario y exigir cambios a cualquier estación con un solo norte: **generar vistas, guardados, compartidos, consultas por WhatsApp y ventas reales en el local**, entregando siempre un **PDF limpio de 2 hojas** al final.
 
 ---
 
-## 1. Mapa del Equipo (1 Jefe + 4 Agentes Especializados)
+## 1. Comandos Disparadores Oficiales (1 Sola Frase)
+
+| Comando de Matías | Cliente activado (Aislamiento 100%) | Carpeta única | Tema PDF | Reglas Exclusivas Innegociables |
+| :--- | :--- | :--- | :--- | :--- |
+| **`jefe fiambreria`** | **Chiche Fiambrería y Despensa** (`@chichefiambres` / `@chiche.campana`) | `clientes/chiche/` | `chiche` | Cara visible: **Cristina** · Av. Perón 525 (al lado del Día) · WA `3489 55-7613` · Solo retiro (sin envíos) · **Cero críticas al Día** · No hay alfajores en heladera · Incluye **fiambre al corte, picadas, bebidas/hielo, sándwichitos de miga, sándwiches hechos en el momento a pedido, pizzas hechas, prepizzas y pizzetas**. |
+| **`jefe ferreteria`** | **Indunor Ferretería** (`@indunorferreteria`) | `clientes/indunor/` | `indunor` | San Martín 468 · WA `3489 31-3131` · Mix `60–70%` oficio/obra + `30–40%` hogar · **Solo habla la clienta** (sin Matías preguntando atrás ni mirando el celular) · **Formato Menú de Temas** con mini-guía (*cómo arranca + hacia dónde llevarlo*) · **Prohibido inventar combos, ofertas o productos** · **Prohibido prometer "mayor y menor"** sin confirmar. |
+
+---
+
+## 2. Flujo Lineal Obligatorio (De Punta a Punta — 7 Estaciones + Poda Final del CEO)
 
 ```text
-[Matías pide la semana del Cliente X]
-                 │
-                 ▼
-     ┌───────────────────────┐
-     │  JEFE DE PRODUCCIÓN   │  ← Coordina, valida Quality Gate, controla máx. 2 reintentos
-     └───────────┬───────────┘
-                 │ (EN PARALELO)
-       ┌─────────┴─────────┐
-       ▼                   ▼
-[1. CAZADOR +500K]   [2. AUDITOR LOCAL]
-(Apify TikTok/IG)    (Métricas + Cerebro)
-       └─────────┬─────────┘
-                 ▼
-       [3. GUIONISTA CERO MEMORIA]
-       (6 Fichas fáciles + Filtro Anti-IA)
-                 │
-                 ▼
-       [4. CONSTRUCTOR 2 HOJAS]
-       (PDF 2 págs exactas + Drive + Docs)
-                 │
-                 ▼
-     [JEFE aprueba y entrega link]
+  [ Matías dice: "jefe fiambreria"  o  "jefe ferreteria" ]
+                             │
+                             ▼
+            ┌─────────────────────────────────┐
+            │    CEO / AGENTE MAESTRO         │
+            │  Fija objetivos y abre la línea │
+            └────────────────┬────────────────┘
+                             ▼
+   1. [planificador-ideas]           → Propone ideas base SOLO con productos reales del cerebro/
+                             ▼
+   2. [radar-tendencias-macro-micro] → Tendencias macro y micro de otros negocios + qué productos potenciar
+                             ▼
+   3. [scroller-formatos-edicion]    → Hace scroll por vos: formatos nuevos, tipografías CapCut, qué hacer y qué NO
+                             ▼
+   4. [auditor-metricas-propias]     → Lee nuestras métricas reales (vistas/guardados/compartidos/WA): qué repetir y qué cortar
+                             ▼
+   5. [espia-competencia]            → Estudia competencia en IG/TikTok (+500K y Campana) y pide cambios a las líneas 1–4
+                             ▼
+   6. [guionista-ensamblador]        → Baja todo a piezas grabables (Chiche: Fichas | Indunor: Menú) + copies SIN hashtags
+                             ▼
+            ┌─────────────────────────────────┐
+            │   CEO / AGENTE MAESTRO (PODA)   │ ← Libertad total: limpia relleno, exige calidad, aprueba versión final
+            └────────────────┬────────────────┘
+                             ▼
+   7. [constructor-pdf-drive]        → Genera PDF limpio de 2 hojas exactas + sube a Drive + backup GitHub (máx. 2 reintentos)
 ```
 
 ---
 
-## 2. Ficha Exacta de Cada Agente
+## 3. Ficha Exacta de Cada Estación (Input · Trabajo · Entregable · Límites)
 
-### JEFE DE PRODUCCIÓN (`Agente Maestro Orquestador` — vos solo hablás con él)
-- **Trabajo único:** Recibir tu pedido (*"Armame la semana de Indunor"* o *"Armame la semana de Chiche"*), lanzar en paralelo a los Agentes 1 y 2, unir sus insumos, pasarlos al Agente 3 y luego al Agente 4, revisar el **Quality Gate** y entregarte el link del PDF.
-- **Regla de Reintentos (LOOPS):** Si un agente falla (ej. Apify se corta o el PDF sale de 3 hojas), el Jefe lee el error, ajusta y ordena reintento. **Máximo 2 reintentos por agente.** Si tras 2 reintentos sigue fallando, avisa claro el error exacto en vez de disimularlo.
+### CEO — `Agente Maestro Orquestador`
+- **Misión:** Dirigir la empresa con criterio propio y objetivos comerciales (visitas al local, WhatsApp, retención `18–24s`, Compartidos + Guardados).
+- **Libertad total:** Puede podar ideas flojas, fusionar temas, cambiar ángulos, devolver trabajo a cualquier estación (**máx. 2 reintentos**) y eliminar todo lo que haga ruido antes de mandar a PDF.
 
-### AGENTE 1 — `cazador-virales` (Radar `+500K` en TikTok e Instagram)
-- **Trabajo único:** Ejecutar `scripts/cazar_virales.py` para traer videos probados arriba de `+500K` vistas del nicho y de comercios de mostrador, ordenados por **Guardados + Compartidos**.
-- **Herramientas:** `scripts/cazar_virales.py` (Apify), `inputs/referentes/banco_outliers_500k.md`.
-- **Input:** Hashtags del rubro + cuentas referentes del cliente.
-- **Definition of Done (Entregable):** Lista de 3 a 5 links reales `+500K` con vistas, guardados, compartidos y 1 línea de qué idea clonar.
-- **Estándar de Calidad:** 100% links reales y verificados por Apify; mínimo 2 ideas aplicables a mostrador en 20s.
-- **LO QUE NUNCA HACE:** Nunca inventa números ni links; **NUNCA incluye ASMR**; nunca trae memes genéricos que no venden.
+### Estación 1 — `planificador-ideas` (Planificador de Videos)
+- **Trabajo:** Leer únicamente `clientes/<cliente>/cerebro/` y proponer el borrador inicial de ideas de la semana usando **100% productos confirmados** y evitando repeticiones recientes.
+- **Nunca hace:** Nunca inventa productos, combos ni ofertas que no estén en `cerebro/`.
 
-### AGENTE 2 — `auditor-local` (Cerebro, Métricas y Elección de Temas)
-- **Trabajo único:** Leer el `cerebro/` del cliente + sus últimas métricas (`inputs/metricas/` + qué funcionó en Trial Reels) para definir qué productos rotan esta semana y cuáles NO repetir.
-- **Herramientas:** `cerebro/`, `inputs/metricas/`, `produccion/grillas/`.
-- **Input:** Carpeta del cliente + métricas de la semana pasada (vistas, guardados, compartidos, mensajes de WhatsApp).
-- **Definition of Done (Entregable):** Diagnóstico de 5 líneas ("qué repetir / qué cortar") + lista cerrada de 4–6 productos/temas sin repetición con la semana anterior.
-- **Estándar de Calidad:** Todo producto y precio/promo debe existir en `cerebro/`; respeta el mix del negocio (en Indunor: 60–70% mayorista/oficio + 30–40% minorista).
-- **LO QUE NUNCA HACE:** Nunca inventa precios ni stock; nunca promete "venta por mayor" si `cerebro/` no confirma ese producto; nunca repite el mismo producto dos semanas seguidas.
+### Estación 2 — `radar-tendencias-macro-micro` (Tendencias Macro y Micro)
+- **Trabajo:** Analizar qué tendencias **macro** (temporada, fecha del año, hábitos de consumo, bolsillo) y **micro** (formatos virales en otros negocios locales de mostrador: carnicerías, panaderías, talleres, bazares) están traccionando clientes ahora mismo, y marcar **qué productos del cliente conviene potenciar** esta semana.
+- **Nunca hace:** Nunca propone tendencias genéricas de memes que no empujen venta ni tráfico local en Campana.
 
-### AGENTE 3 — `guionista-cero-memoria` (Redactor de Fichas de Mostrador)
-- **Trabajo único:** Combinar los temas del Agente 2 + los 2 mejores formatos `+500K` del Agente 1 en un JSON cerrado listo para armar las 4–6 tarjetas de la Hoja Fácil de Rodaje.
-- **Herramientas:** `MEMORY.md`, `cerebro/03_estilo_creador_y_produccion.md`, skills de hooks/guiones.
-- **Input:** Lista cerrada de temas (Agente 2) + top 2 estructuras virales (Agente 1).
-- **Definition of Done (Entregable):** Archivo JSON estructurado (`titulo_capcut` ≤12 palabras, `seg0`, 2 preguntas desde atrás de cámara, `mostra`, 3 pastillas cortas de datos, `cierre` para compartidos/guardados/WhatsApp) + checklist de mostrador.
-- **Estándar de Calidad:** Cero párrafos largos para memorizar, cero palabras de bot (Filtro Anti-IA), 1 sola decisión final (cero opciones A/B/C), y etiquetado claro de qué va a **Reel de Prueba (Trial)** vs. **Directo al perfil**.
-- **LO QUE NUNCA HACE:** Nunca escribe monólogos para estudiar de memoria; nunca mete carteles gigantes de precio en pantalla; nunca incluye ASMR.
+### Estación 3 — `scroller-formatos-edicion` (El que Hace Scroll por Vos)
+- **Trabajo:** Estar atento a todo lo nuevo en TikTok e Instagram Reels: formatos de cámara, ritmos de corte (`2–3s`), **tipografías funcionales y legibles para CapCut** (sin tapar zonas seguras), estilos de subtítulos/títulos y una lista clara de **qué hacer y qué NO hacer en edición** esta semana.
+- **Nunca hace:** **Cero ASMR**, cero ediciones sobrecargadas estilo anuncio comercial, cero carteles gigantes de precio en portada.
 
-### AGENTE 4 — `constructor-pdf-drive` (Empaquetador 2 Hojas + Drive/Docs)
-- **Trabajo único:** Correr `scripts/generar_hoja_2_paginas.py` con el JSON del Agente 3, verificar que el PDF tenga **EXACTAMENTE 2 páginas**, subirlo a Google Drive, actualizar la pestaña del Google Doc vivo y hacer commit/push a GitHub.
-- **Herramientas:** `scripts/generar_hoja_2_paginas.py`, `gdrive`, `gdocs`, `git`.
-- **Input:** JSON aprobado del Agente 3 + IDs de carpeta Drive y Google Doc del cliente.
-- **Definition of Done (Entregable):** PDF validado de 2 páginas exactas + link clickable en Drive + Google Doc actualizado + backup en GitHub.
-- **Estándar de Calidad:** `EXACT PAGE COUNT == 2` obligatorio; checklist arriba de todo en Hoja 1; link verificado.
-- **LO QUE NUNCA HACE:** Nunca entrega un PDF de 3+ páginas (si se pasa, devuelve el JSON al Agente 3 para acortar — máx. 2 reintentos); nunca sube `.env` ni claves a GitHub.
+### Estación 4 — `auditor-metricas-propias` (Lector de Métricas Propias)
+- **Trabajo:** Leer el historial real del cliente (y correr Apify sobre sus cuentas si hace falta actualizar) para auditar vistas, retención, **guardados, compartidos, comentarios y leads WhatsApp**, entregando dos listas claras: **qué repetir/remixar** (ej. `"Finito o grueso"` o `"hasta las 21hs"` en Chiche; `"Pileta verde"` en Indunor) y **qué cortar ya** (ej. videos >30s o 2 posts seguidos al feed el mismo día).
+- **Nunca hace:** Nunca inventa métricas ni opina sin respaldo en datos reales.
 
----
+### Estación 5 — `espia-competencia` (Espía de Competencia Multired)
+- **Trabajo:** Investigar vía `scripts/cazar_virales.py` (Apify) y el dossier local (`agentes/INTELIGENCIA_COMPETENCIA_CAMPANA.md`) tanto a la competencia de Campana (rubro directo + agencia rival `@entreasteriscoss` / `@losalebrijesfoodtruck`) como a outliers `+500K` en TikTok e Instagram. Emite **pedidos concretos de modificación** a las Estaciones 1, 2, 3 y 4 (duración `18–24s`, anclaje "Campana", oportunidades de IG Collab, huecos libres de la competencia).
+- **Nunca hace:** Nunca copia literal; nunca incluye ASMR; nunca inventa links.
 
-## 3. Cómo Replicar Este Equipo para 3 a 5 Clientes Locales (En 10 Minutos)
+### Estación 6 — `guionista-ensamblador` (Bajada Final a Rodaje + Alto Volumen)
+- **Trabajo:** Tomar el paquete ajustado por las Estaciones 1 a 5 y bajarlo al formato grabable exacto del cliente:
+  - En **Chiche:** Fichas de Mostrador Cero Memorización para Cristina + ideas de remixes para sostener `3–6 videos/día` (1 Feed IG + 2–3 Trial Reels + TikTok).
+  - En **Indunor:** Menú de Temas (10–12 temas reales) donde **solo habla la clienta**, con mini-guía de arranque y dirección + remixes `18–22s`.
+  - En **ambos:** Filtro Anti-IA y **CERO HASHTAGS** en todos los copies.
+- **Nunca hace:** Nunca redacta guiones largos para memorizar; nunca incluye hashtags.
 
-Cuando sumes un nuevo negocio (ej. **Chiche**, una **pinturería**, un **taller** o una **dietética**):
-1. Creás una carpeta nueva o repo con 3 archivos cortos en `cerebro/` (identidad/dirección/WA, productos clave, estilo del encargado).
-2. Copiás `scripts/cazar_virales.py`, `scripts/generar_hoja_2_paginas.py` y `MEMORY.md`.
-3. Cambiás solo el parámetro `--tema` (`indunor`, `chiche`, etc.) y los hashtags del rubro en Apify.
-4. En **15 minutos por cliente por semana** les entregás su PDF de 2 hojas respaldado por virales reales `+500K` y cobrás un abono mensual recurrente.
+### Estación 7 — `constructor-pdf-drive` (PDF Limpio + Drive + GitHub)
+- **Trabajo:** Recibir la versión final pulida por el **CEO**, generar el **PDF limpio de exactamente 2 hojas A4** (`scripts/generar_hoja_2_paginas.py` o plantilla Menú de Temas en Indunor), verificar **`EXACT PAGE COUNT == 2`**, subirlo a la carpeta de Google Drive del cliente y hacer backup en GitHub (sin subir `.env`).
+- **Reintentos:** Máximo 2 reintentos automáticos si falla el conteo de páginas o la subida; si persiste, reporta el error exacto al CEO.

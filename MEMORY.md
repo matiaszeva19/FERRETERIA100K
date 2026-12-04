@@ -1,8 +1,8 @@
 # MEMORY.md — Memoria Operativa Permanente (Agencia Local 100K: Indunor + Chiche + Clientes #3–#5)
 
-> Registro de estructuras validadas y estándares obligatorios para todas las corridas del Agente Orquestador y sus 4 subagentes.
-> - **Indunor Ferretería (`clientes/indunor/`, `tema: indunor`):** **Solo habla la clienta** (sin Matías hablando atrás ni mirando el celular). Entregar **Menú de Temas (2 hojas)** con **mini-guía al lado** (*Cómo arranca* + *Hacia dónde llevarlo*) para elegir allá. **PROHIBIDO inventar productos, combos u ofertas** que no estén confirmados en `cerebro/`.
-> - **Chiche Fiambrería y Despensa (`clientes/chiche/`, `tema: chiche`):** Regla exclusiva: **cero críticas al Supermercado Día** (solo referencia de ubicación).
+> Registro de estructuras validadas y estándares obligatorios para todas las corridas del **CEO (Agente Maestro)** y su **Empresa Lineal de 7 Estaciones** (`agentes/EQUIPO_AGENCIA_LOCAL.md`).
+> - **`jefe ferreteria` — Indunor Ferretería (`clientes/indunor/`, `tema: indunor`):** **Solo habla la clienta** (sin Matías hablando atrás ni mirando el celular). Entregar **Menú de Temas (2 hojas)** con **mini-guía al lado** (*Cómo arranca* + *Hacia dónde llevarlo*) para elegir allá. **PROHIBIDO inventar productos, combos u ofertas** que no estén confirmados en `cerebro/`.
+> - **`jefe fiambreria` — Chiche Fiambrería y Despensa (`clientes/chiche/`, `tema: chiche`):** **Cero críticas al Supermercado Día** (solo referencia de ubicación), sin envíos, no hay alfajores en heladera. Catálogo ampliado (04/12/2026): fiambre al corte, picadas, bebidas frías/hielo + **sándwichitos de miga, sándwiches hechos en el momento a pedido, pizzas hechas, prepizzas y pizzetas**.
 > - **Regla global de Copies (desde 30/11/2026):** **OMITIR HASHTAGS** en todos los copies y descripciones (usar solo palabras clave naturales en el texto).
 > - **Nuevo cliente:** copiar `clientes/_plantilla_nuevo_cliente/`
 
