@@ -22,3 +22,8 @@
 ## 3. Regla de Corrección Inmediata con los Clips de `Semana 2` (`IMG_0457.MOV`–`IMG_0469.MOV` en Drive)
 - **Máximo 1 Reel/día al Feed normal de IG** (siempre el más fuerte; priorizar **Pileta / MAK** y conectar **Silicona PU 44 con pileta** para aprovechar el *Audience Matching* ya encendido).
 - **Las variantes 2 y 3 NUNCA van al Feed ni con el mismo copy:** van como **Reel de Prueba (Trial)** espaciados `3–4h` con copy y arranque distintos (o a **TikTok**).
+
+## 4. Validación Real del 05/12/2026 — NUEVO RÉCORD COMPROBADO (`DgidICEhjQK`)
+- **Video:** `MAK Oxi Power` re-editado el `04/12` siguiendo la receta exacta del CEO (**`23.0s`** + edición ganadora del de 3K + hook *"¿Llenaste la pileta, pusiste cloro y se puso verde o marrón? No la vacíes: el agua se oxidó"*).
+- **Resultado en <24h:** **`3.517+` vistas públicas en IG** (`26 likes`, `1 com.`) y **`~8K` reportadas en Insights/total** → **x5 a x12 más vistas** que exactamente el mismo tema en `37.8s` (`674v` el `02/12`).
+- **Fórmula oficial validada de Indunor:** `20–24s secos` + `edición ganadora 3K` + `dolor urgente real` + `solución en 1 dato concreto`. Replicar esta misma plantilla en **MAK Bio + Boya**, **MAK Killer (hongo negro)** y **Silicona PU 44 para pileta**.
