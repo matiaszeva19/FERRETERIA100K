@@ -34,4 +34,18 @@
 - **TikTok:** máximo **2–3 videos por día**, espaciados **mínimo 4 horas**, **NUNCA** con el mismo copy.
 - **Instagram:** máximo **1 Reel/día al Feed** + **2–3 Trial Reels** espaciados 3–4h.
 - **Duración ganadora en Chiche:** `6–14s` para tips/productos directos y `18–24s` para historias de mostrador con Cristina.
-- **Estado de Drive (`Semana 3`):** al `05/12` no aparecen todavía archivos nuevos de crudos de Semana 3 en Google Drive (`DESPENSA 100K` / raíz). Pendiente de que terminen de subir o compartir carpeta para inspeccionar clip por clip con `ffmpeg`.
+- **Carpeta Drive `Semana 3` (`1j1WT1y53B2OdDuw1ydsVevsWwAIQx4Xu`) — 8 crudos inspeccionados (video + audio):**
+
+## 4. Mapa de Recortes — Crudos `Semana 3` (ordenados por potencial)
+
+| Prioridad | Archivo | Duración | Recorte objetivo | Qué hay adentro (visual + audio) | Gancho CapCut (0–3s, sin puntuación) | Ajuste clave de edición |
+| :--- | :--- | :---: | :---: | :--- | :--- | :--- |
+| **#1 TOP** | `20261204_183627.mp4` | `46.5s` | **`18–20s`** (+ micro-clip `8s`) | Queso picero gigante en mostrador. Cristina cuenta que es el más vendido de la semana y derrite mejor si no te gusta la muzzarella. | `EL QUESO MAS VENDIDO` / `DE LA SEMANA` | Borrar primeros ~15s muertos ("agarró cuchillo" + "Ya") y borrar el "Ya" antes de Perón 525. Sacar un 2° clip de `8s`: `NO COMPRES MUZZARELLA` / `SIN PROBAR ESTE`. |
+| **#2 TOP** | `20261204_184009.mp4` | `23.3s` | **`16–18s`** | Cristina muestra 2 prepizzas tremendas frente a cámara ("si te agarra viernes o sábado y no querés amasar..."). | `NO AMASES HOY` / `CENA EN 10 MINUTOS` | Arrancar los primeros 2s con el plano de las 2 prepizzas apoyándose en el mostrador sobre la voz de Cristina. |
+| **#3 DEBATE** | `20261204_184155.mp4` | `31.5s` | **`12–14s`** | 3 tomas de debate: "¿Qué elegís, prepizzas listas o prepizza sola? Comentá abajo... Perón 525". | `PIZZA LISTA O PREPIZZA` / `VOS CUAL ELEGIS` | **Borrar toma 2** (se traba con "no tenés poco tiempo") y borrar los 3 "Ya". Pegar toma 1 + toma 3 y pisar con planos de las prepizzas de `184009`. |
+| **#4 DICIEMBRE** | `20261204_184722.mp4` | `21.1s` | **`14–15s`** | 3 Pan Dulce Valente en fila (chips, frutas, clásico sin frutas). | `CON FRUTAS O CON CHIPS` / `VOS DE QUE EQUIPO SOS` | Cortar el "Ya" inicial y la traba ("el tip... el clásico"). Ideal para comentarios por debate navideño. |
+| **#5 SÁNGUCHES** | `20261204_182310.mp4` | `17.0s` | **`13–14s`** | Cristina detrás de balanza azul: "Vení, vení... ¿compraste un sánguche envasado aplastado? Acá te lo hacemos en el momento". | `BASTA DE SANGUCHES` / `APLASTADOS` | Como la balanza está vacía, pisar 3–4s del medio con B-roll de fiambre/sándwich cortándose. |
+| **#6 REMATADOR** | `20261204_182337.mp4` | `11.0s` | **`8–9s`** | "Te preparamos el sánguche con el fiambre que más te guste: salame, queso, jamón, bondiola..." | `EL SANGUCHE COMO` / `A VOS TE GUSTA` | Borrar el "Ya" inicial. Sirve como remate pegado al final de `182310` o como micro-clip `8s` con B-roll encima. |
+| **#7 DROP** | `20261204_181857.mp4` | `22.0s` | **`7–8s`** | Cristina haciendo gesto de X (negando) y luego pulgares arriba detrás del mostrador. | `SALISTE TARDE EN CAMPANA` / `CENAS EN 2 MINUTOS` | **Mutear 100% audio original** (se escucha a Matías dirigiendo). Dejar 1 negación (`2.5s`) + cambio al drop (`5s`). |
+| **#8 BACKUP** | `20261204_182205.mp4` | `17.5s` | **`13s`** | Versión más lenta de sándwiches al paso ("Si te pasó que estás por la calle..."). | `SIN TIEMPO PARA COMER` / `PASA POR CHICHE` | Usar solo como versión B para **Instagram Trial Reel** (con B-roll de fiambre encima). |
+
