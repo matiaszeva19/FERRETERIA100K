@@ -78,6 +78,11 @@
   - En **ambos:** Filtro Anti-IA y **CERO HASHTAGS** en todos los copies.
 - **Nunca hace:** Nunca redacta guiones largos para memorizar; nunca incluye hashtags.
 
+### Estación 6B (Exclusiva `jefe ferreteria`) — `editor-capcut-indunor` (Editor de CapCut Indunor)
+- **Alcance:** Activo **solo para Indunor Ferretería** (`clientes/indunor/agentes/editor-capcut-indunor.md`). No interviene en Chiche.
+- **Trabajo:** Tomar los crudos de Drive de Indunor (`INDUNOR/Semana X`) o las piezas del Menú de Temas y bajar la **hoja de edición exacta para CapCut**: cortes quirúrgicos (`seg→seg`) eliminando silencios y cualquier voz/indicación de Matías, Gancho de Texto (`0–3s`, ≤2 líneas, sin puntuación), micro-resets cada `2–3s` (`zoom 105–112%`), subtítulos en Safe Zones con acento amarillo/naranja Indunor, mezcla limpia (`~-16 LUFS`, **cero ASMR**) y 1–2 remixes rápidos para Trial Reels/TikTok.
+- **Nunca hace:** Nunca inventa precios/combos/ofertas; nunca mete ASMR ni hashtags; nunca deja voz de Matías en el audio final.
+
 ### Estación 7 — `constructor-pdf-drive` (PDF Limpio + Drive + GitHub)
 - **Trabajo:** Recibir la versión final pulida por el **CEO**, generar el **PDF limpio de exactamente 2 hojas A4** (`scripts/generar_hoja_2_paginas.py` o plantilla Menú de Temas en Indunor), verificar **`EXACT PAGE COUNT == 2`**, subirlo a la carpeta de Google Drive del cliente y hacer backup en GitHub (sin subir `.env`).
 - **Reintentos:** Máximo 2 reintentos automáticos si falla el conteo de páginas o la subida; si persiste, reporta el error exacto al CEO.

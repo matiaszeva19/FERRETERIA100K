@@ -25,6 +25,7 @@ Cada vez que se dispara **`jefe fiambreria`** o **`jefe ferreteria`**, el **CEO*
 4. **`auditor-metricas-propias`** → Lee métricas propias del cliente para marcar qué funcionó/repetir y qué cortar.
 5. **`espia-competencia`** → Estudia competencia en IG y TikTok (Campana + outliers `+500K`) y pide modificaciones concretas a las líneas anteriores.
 6. **`guionista-ensamblador`** → Consolida todo en las fichas/menú grabables y copies limpios (**sin hashtags**, **cero memorización**).
+   - **Estación exclusiva `jefe ferreteria` — `editor-capcut-indunor`** (`clientes/indunor/agentes/editor-capcut-indunor.md`) → Baja los crudos o piezas de Indunor a **hoja de edición segundo a segundo en CapCut** (cortes exactos, gancho de texto sin puntuación, zooms/ritmo cada 2–3s, subtítulos en Safe Zones, audio limpio sin ASMR y variantes remix para Trial Reels/TikTok). *De momento activo solo para Indunor Ferretería.*
 7. **Poda Libre del CEO → `constructor-pdf-drive`** → El CEO limpia todo lo innecesario, valida objetivos y entrega el **PDF limpio de 2 hojas exactas** en Google Drive + backup en GitHub (sin `.env`).
 
 ---
