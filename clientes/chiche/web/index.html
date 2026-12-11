@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chiche Fiambrería — Menú Retiro sin Fila</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>:root{--background:#faf8f5;--card:#ffffff;--foreground:#1c1917;--muted-foreground:#57534e;--border:#e7e5e4;}
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-lg mx-auto min-h-screen pb-28">
+    <!-- Header Chiche -->
+    <header class="bg-[var(--card)] border-b border-[var(--border)] px-4 pt-5 pb-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <div class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400 mb-1.5">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Abierto hoy hasta las 21:00 hs
+          </div>
+          <h1 class="text-xl font-extrabold tracking-tight leading-tight">Chiche Fiambrería y Despensa</h1>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">
+            Av. Perón 525 (al lado del Día), Campana · <strong>Solo retiro en local</strong>
+          </p>
+        </div>
+        <a
+          href="https://wa.me/5493489557613?text=Hola%20Chiche!%20Vi%20el%20men%C3%BA%20en%20redes%20y%20quiero%20hacer%20una%20consulta."
+          target="_blank"
+          rel="noopener"
+          class="shrink-0 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white transition"
+        >
+          WA 55-7613
+        </a>
+      </div>
+
+      <!-- Banner Retiro sin fila -->
+      <div class="mt-3 p-3 rounded-xl bg-amber-500/10 border border-amber-500/25 text-xs leading-relaxed">
+        <strong>Armá tu pedido acá en 30 segundos:</strong> elegí lo que necesitás, indicá a qué hora pasás y lo mandás directo por WhatsApp para <strong>retirar sin hacer fila</strong>.
+        <span class="block text-[var(--muted-foreground)] mt-1">Pagás al retirar: Efectivo · Débito · Transferencia · Mercado Pago.</span>
+      </div>
+    </header>
+
+    <!-- Categorías (tabs scroll horizontal) -->
+    <nav class="sticky top-0 z-20 bg-[var(--background)]/95 backdrop-blur border-b border-[var(--border)] px-4 py-2.5">
+      <div id="tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar whitespace-nowrap"></div>
+    </nav>
+
+    <!-- Lista de Productos -->
+    <main id="catalog" class="px-4 py-4 space-y-6"></main>
+
+    <!-- Footer informativo -->
+    <footer class="px-4 pt-2 pb-6 text-center text-xs text-[var(--muted-foreground)] space-y-1">
+      <p><strong>Chiche Fiambrería y Despensa</strong> · @chichefiambres</p>
+      <p>Av. Perón 525 (al lado del Día), Campana · WhatsApp 3489 55-7613</p>
+      <p class="opacity-80">Prototipo interactivo · Precios actualizables al instante según mostrador.</p>
+    </footer>
+  </div>
+
+  <!-- Barra fija inferior del carrito -->
+  <div id="cartBar" class="fixed bottom-0 inset-x-0 z-30 p-3 bg-[var(--card)]/95 backdrop-blur border-t border-[var(--border)] hidden">
+    <div class="max-w-lg mx-auto flex items-center justify-between gap-3">
+      <div>
+        <div class="text-xs text-[var(--muted-foreground)]">Tu pedido para retirar</div>
+        <div id="cartSummary" class="text-sm font-extrabold">0 productos</div>
+      </div>
+      <button
+        id="openCheckoutBtn"
+        class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition cursor-pointer"
+      >
+        Ver pedido y pedir →
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal / Hoja de Confirmación de Retiro -->
+  <div id="checkoutModal" class="fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4">
+    <div class="w-full max-w-lg bg-[var(--card)] border border-[var(--border)] rounded-t-2xl sm:rounded-2xl max-h-[90vh] flex flex-col overflow-hidden">
+      <div class="flex items-center justify-between px-4 py-3.5 border-b border-[var(--border)]">
+        <div>
+          <h2 class="text-base font-extrabold">Confirmar pedido para retiro</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Se envía directo al WhatsApp de Chiche (3489 55-7613)</p>
+        </div>
+        <button id="closeModalBtn" class="text-xs font-bold px-2.5 py-1.5 rounded-lg border border-[var(--border)] hover:bg-[var(--background)] cursor-pointer">
+          Cerrar
+        </button>
+      </div>
+
+      <div class="p-4 space-y-4 overflow-y-auto">
+        <!-- Items seleccionados -->
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wide text-[var(--muted-foreground)] mb-2">Detalle de tu pedido</div>
+          <div id="modalItems" class="space-y-2"></div>
+        </div>
+
+        <!-- Horario de retiro -->
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wide text-[var(--muted-foreground)] mb-2">¿A qué hora pasás a retirar?</div>
+          <div id="timeSlots" class="flex flex-wrap gap-2"></div>
+        </div>
+
+        <!-- Nombre y aclaración -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-[var(--muted-foreground)] mb-1">Tu nombre (opcional)</label>
+            <input
+              id="customerName"
+              type="text"
+              placeholder="Ej: Lucas"
+              class="w-full px-3 py-2 text-sm rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-amber-500"
+            />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-[var(--muted-foreground)] mb-1">Aclaración (opcional)</label>
+            <input
+              id="customerNote"
+              type="text"
+              placeholder="Ej: Salame picado grueso, bien finito"
+              class="w-full px-3 py-2 text-sm rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] focus:outline-none focus:ring-2 focus:ring-amber-500"
+            />
+          </div>
+        </div>
+
+        <!-- Vista previa del mensaje -->
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-xs font-bold uppercase tracking-wide text-[var(--muted-foreground)]">Mensaje que llega a WhatsApp</span>
+            <span class="text-xs text-emerald-600 dark:text-emerald-400 font-semibold">100% trazable</span>
+          </div>
+          <pre id="waPreview" class="text-xs whitespace-pre-wrap p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] text-[var(--foreground)] font-sans leading-relaxed"></pre>
+        </div>
+      </div>
+
+      <!-- Botones de acción -->
+      <div class="p-4 border-t border-[var(--border)] bg-[var(--card)] flex flex-col sm:flex-row gap-2">
+        <a
+          id="sendWaLink"
+          href="#"
+          target="_blank"
+          rel="noopener"
+          class="flex-1 text-center px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-extrabold transition"
+        >
+          Enviar pedido por WhatsApp
+        </a>
+        <button
+          id="copyMsgBtn"
+          class="px-4 py-3 rounded-xl border border-[var(--border)] hover:bg-[var(--background)] text-xs font-bold cursor-pointer transition"
+        >
+          Copiar texto
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WA_NUMBER = "5493489557613";
+
+    const CATEGORIES = [
+      { id: "todos", label: "Todo" },
+      { id: "picadas", label: "Picadas y Combos" },
+      { id: "cena", label: "Pizzas y Sándwiches" },
+      { id: "corte", label: "Al Corte" },
+      { id: "bebidas", label: "Bebidas, Hielo y Fiestas" },
+    ];
+
+    const PRODUCTS = [
+      // PICADAS Y COMBOS (Motor principal de WhatsApp)
+      {
+        id: "picada-2",
+        cat: "picadas",
+        badge: "MÁS PEDIDA",
+        name: "Picada Chiche para 2 personas",
+        desc: "Fiambres y quesos recién cortados en el momento, armada fresca para llevar.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "picada-4",
+        cat: "picadas",
+        badge: "IDEAL JUNTADAS",
+        name: "Picada Chiche para 4 personas",
+        desc: "Selección completa al corte para resolver la previa o la cena sin cocinar.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "picada-6",
+        cat: "picadas",
+        badge: "FIESTAS / REUNIONES",
+        name: "Picada Chiche para 6 a 8 personas",
+        desc: "Ideal despedidas, cumpleaños y mesa de Fiestas. Reservala con tiempo y retirá sin fila.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "combo-1parada",
+        cat: "picadas",
+        badge: "1 SOLA PARADA",
+        name: "Combo Picada + Bebida Fría + Hielo",
+        desc: "Te llevás la picada fresca, la bebida helada y la bolsa de hielo juntas en Av. Perón 525.",
+        priceLabel: "Consultar precio del día",
+      },
+
+      // CENA RÁPIDA (Pizzas y Sándwiches)
+      {
+        id: "pizza-hecha",
+        cat: "cena",
+        badge: "CENA EN 10 MIN",
+        name: "Pizza hecha lista para hornear",
+        desc: "Llegás a casa, la metés al horno y tenés la cena resuelta sin esperar delivery.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "prepizza",
+        cat: "cena",
+        badge: "NO AMASES",
+        name: "Prepizza lista para armar a tu gusto",
+        desc: "Sumale nuestro queso picero recién cortado y jamón para armarla en minutos.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "pizzetas",
+        cat: "cena",
+        badge: "PARA COMPARTIR",
+        name: "Pizzetas para juntadas",
+        desc: "Prácticas para previas, cumples o picoteo rápido de fin de semana.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "sandwich-pedido",
+        cat: "cena",
+        badge: "EN EL MOMENTO",
+        name: "Sándwich armado en el momento a pedido",
+        desc: "Elegís el fiambre y queso que quieras (jamón, salame, bondiola, queso). Cero sándwich aplastado.",
+        priceLabel: "Consultar precio del día",
+      },
+
+      // AL CORTE
+      {
+        id: "queso-picero",
+        cat: "corte",
+        badge: "FAVORITO DE LA SEMANA",
+        name: "Queso Picero al corte (x 200g / 500g)",
+        desc: "Se derrite parejo y levanta cualquier pizza casera. Cortado fresco en mostrador.",
+        priceLabel: "Al peso en mostrador",
+      },
+      {
+        id: "fiambre-corte",
+        cat: "corte",
+        badge: "FRESCO DEL DÍA",
+        name: "Fiambres al corte (Jamón / Bondiola / Mortadela)",
+        desc: "Finito o grueso, en la cantidad exacta que necesitás hoy. Indicá en aclaración.",
+        priceLabel: "Al peso en mostrador",
+      },
+      {
+        id: "salame-corte",
+        cat: "corte",
+        badge: "PICADO FINO O GRUESO",
+        name: "Salame al corte (Picado fino o grueso)",
+        desc: "Cortado en el momento para tu picada o sándwich. Aclaranos cuál preferís.",
+        priceLabel: "Al peso en mostrador",
+      },
+
+      // BEBIDAS, HIELO Y FIESTAS
+      {
+        id: "bebidas-frias",
+        cat: "bebidas",
+        badge: "BIEN FRÍAS",
+        name: "Bebidas frías de heladera",
+        desc: "Gaseosas, cervezas y aguas listas para llevar heladas (aclará cuál querés).",
+        priceLabel: "Consultar stock frío",
+      },
+      {
+        id: "hielo",
+        cat: "bebidas",
+        badge: "VERANO",
+        name: "Bolsa de Hielo",
+        desc: "Sumala a tu pedido y ahorrate dar vueltas por otro negocio.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "pan-dulce",
+        cat: "bebidas",
+        badge: "DICIEMBRE",
+        name: "Pan Dulce Valente (Chips / Frutas / Clásico)",
+        desc: "Variedades para el mate o la mesa de Fiestas. Aclará si querés con chips, frutas o clásico.",
+        priceLabel: "Consultar precio del día",
+      },
+      {
+        id: "budines",
+        cat: "bebidas",
+        badge: "DICIEMBRE",
+        name: "Budines (variedades de temporada)",
+        desc: "Ideales para llevar a una reunión o resolver la merienda.",
+        priceLabel: "Consultar precio del día",
+      },
+    ];
+
+    const TIME_SLOTS = [
+      "Paso en 15–20 min",
+      "Hoy 19:00 hs",
+      "Hoy 20:00 hs",
+      "Hoy 20:30 hs (antes del cierre)",
+      "Reservar para el finde / Fiestas",
+    ];
+
+    let activeCat = "todos";
+    let selectedTime = TIME_SLOTS[0];
+    const cart = {}; // { productId: qty }
+
+    const tabsEl = document.getElementById("tabs");
+    const catalogEl = document.getElementById("catalog");
+    const cartBarEl = document.getElementById("cartBar");
+    const cartSummaryEl = document.getElementById("cartSummary");
+    const modalEl = document.getElementById("checkoutModal");
+    const modalItemsEl = document.getElementById("modalItems");
+    const timeSlotsEl = document.getElementById("timeSlots");
+    const customerNameEl = document.getElementById("customerName");
+    const customerNoteEl = document.getElementById("customerNote");
+    const waPreviewEl = document.getElementById("waPreview");
+    const sendWaLinkEl = document.getElementById("sendWaLink");
+    const copyMsgBtn = document.getElementById("copyMsgBtn");
+
+    function renderTabs() {
+      tabsEl.innerHTML = CATEGORIES.map((c) => {
+        const active = c.id === activeCat;
+        return `
+          <button
+            data-cat="${c.id}"
+            class="px-3.5 py-1.5 rounded-full text-xs font-bold transition cursor-pointer border ${
+              active
+                ? "bg-amber-600 text-white border-amber-600"
+                : "bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] hover:border-amber-500/50"
+            }"
+          >${c.label}</button>
+        `;
+      }).join("");
+
+      tabsEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCat = btn.dataset.cat;
+          renderTabs();
+          renderCatalog();
+        });
+      });
+    }
+
+    function updateQty(id, delta) {
+      const next = (cart[id] || 0) + delta;
+      if (next <= 0) delete cart[id];
+      else cart[id] = next;
+      renderCatalog();
+      renderCartBar();
+      if (!modalEl.classList.contains("hidden")) renderModal();
+    }
+
+    function renderCatalog() {
+      const visibleCats = activeCat === "todos"
+        ? CATEGORIES.filter((c) => c.id !== "todos")
+        : CATEGORIES.filter((c) => c.id === activeCat);
+
+      catalogEl.innerHTML = visibleCats.map((cat) => {
+        const items = PRODUCTS.filter((p) => p.cat === cat.id);
+        return `
+          <section>
+            <h2 class="text-xs font-extrabold uppercase tracking-wider text-[var(--muted-foreground)] mb-2.5">${cat.label}</h2>
+            <div class="space-y-2.5">
+              ${items.map((p) => {
+                const qty = cart[p.id] || 0;
+                return `
+                  <div class="p-3.5 rounded-xl bg-[var(--card)] border ${qty > 0 ? "border-amber-500 ring-1 ring-amber-500/30" : "border-[var(--border)]"} flex items-center justify-between gap-3">
+                    <div class="min-w-0">
+                      <span class="inline-block text-[11px] font-extrabold uppercase tracking-wide px-2 py-0.5 rounded bg-amber-500/15 text-amber-600 dark:text-amber-400 mb-1">${p.badge}</span>
+                      <div class="text-sm font-bold leading-snug">${p.name}</div>
+                      <p class="text-xs text-[var(--muted-foreground)] mt-0.5 leading-relaxed">${p.desc}</p>
+                      <div class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 mt-1.5">${p.priceLabel}</div>
+                    </div>
+                    <div class="shrink-0 flex items-center gap-2">
+                      ${
+                        qty === 0
+                          ? `<button data-add="${p.id}" class="px-3.5 py-2 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-xs font-extrabold cursor-pointer transition">+ Sumar</button>`
+                          : `
+                            <div class="inline-flex items-center gap-2 bg-[var(--background)] border border-[var(--border)] rounded-lg p-1">
+                              <button data-dec="${p.id}" class="w-7 h-7 rounded-md font-extrabold text-sm hover:bg-[var(--card)] cursor-pointer">−</button>
+                              <span class="w-5 text-center text-sm font-extrabold tabular-nums">${qty}</span>
+                              <button data-inc="${p.id}" class="w-7 h-7 rounded-md bg-amber-600 text-white font-extrabold text-sm hover:bg-amber-700 cursor-pointer">+</button>
+                            </div>
+                          `
+                      }
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </section>
+        `;
+      }).join("");
+
+      catalogEl.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => updateQty(b.dataset.add, 1)));
+      catalogEl.querySelectorAll("[data-inc]").forEach((b) => b.addEventListener("click", () => updateQty(b.dataset.inc, 1)));
+      catalogEl.querySelectorAll("[data-dec]").forEach((b) => b.addEventListener("click", () => updateQty(b.dataset.dec, -1)));
+    }
+
+    function getTotalItems() {
+      return Object.values(cart).reduce((a, b) => a + b, 0);
+    }
+
+    function renderCartBar() {
+      const total = getTotalItems();
+      if (total === 0) {
+        cartBarEl.classList.add("hidden");
+        return;
+      }
+      cartBarEl.classList.remove("hidden");
+      cartSummaryEl.textContent = `${total} ${total === 1 ? "producto elegido" : "productos elegidos"}`;
+    }
+
+    function buildWhatsAppMessage() {
+      const lines = ["Hola Chiche! Armé este pedido desde el Menú de Redes para retirar en Av. Perón 525:"];
+      lines.push("");
+      Object.entries(cart).forEach(([id, qty]) => {
+        const p = PRODUCTS.find((x) => x.id === id);
+        if (p) lines.push(`• ${qty}x ${p.name}`);
+      });
+      lines.push("");
+      lines.push(`Horario estimado de retiro: ${selectedTime}`);
+      const name = customerNameEl.value.trim();
+      if (name) lines.push(`Nombre: ${name}`);
+      const note = customerNoteEl.value.trim();
+      if (note) lines.push(`Aclaración: ${note}`);
+      lines.push("");
+      lines.push("¿Me confirmás si lo tienen listo y el total? ¡Gracias!");
+      return lines.join("\n");
+    }
+
+    function renderModal() {
+      const entries = Object.entries(cart);
+      if (entries.length === 0) {
+        modalEl.classList.add("hidden");
+        modalEl.classList.remove("flex");
+        return;
+      }
+
+      modalItemsEl.innerHTML = entries.map(([id, qty]) => {
+        const p = PRODUCTS.find((x) => x.id === id);
+        return `
+          <div class="flex items-center justify-between gap-2 p-2.5 rounded-lg bg-[var(--background)] border border-[var(--border)]">
+            <div class="text-xs font-bold leading-snug">${p.name}</div>
+            <div class="inline-flex items-center gap-1.5 shrink-0">
+              <button data-mdec="${id}" class="w-6 h-6 rounded border border-[var(--border)] text-xs font-bold cursor-pointer">−</button>
+              <span class="w-5 text-center text-xs font-extrabold tabular-nums">${qty}</span>
+              <button data-minc="${id}" class="w-6 h-6 rounded bg-amber-600 text-white text-xs font-bold cursor-pointer">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      modalItemsEl.querySelectorAll("[data-mdec]").forEach((b) => b.addEventListener("click", () => updateQty(b.dataset.mdec, -1)));
+      modalItemsEl.querySelectorAll("[data-minc]").forEach((b) => b.addEventListener("click", () => updateQty(b.dataset.minc, 1)));
+
+      timeSlotsEl.innerHTML = TIME_SLOTS.map((slot) => {
+        const active = slot === selectedTime;
+        return `
+          <button
+            data-slot="${slot}"
+            class="px-3 py-1.5 rounded-lg text-xs font-semibold border cursor-pointer transition ${
+              active
+                ? "bg-amber-600 text-white border-amber-600"
+                : "bg-[var(--background)] text-[var(--foreground)] border-[var(--border)]"
+            }"
+          >${slot}</button>
+        `;
+      }).join("");
+
+      timeSlotsEl.querySelectorAll("[data-slot]").forEach((b) => {
+        b.addEventListener("click", () => {
+          selectedTime = b.dataset.slot;
+          renderModal();
+        });
+      });
+
+      const msg = buildWhatsAppMessage();
+      waPreviewEl.textContent = msg;
+      sendWaLinkEl.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+    }
+
+    document.getElementById("openCheckoutBtn").addEventListener("click", () => {
+      modalEl.classList.remove("hidden");
+      modalEl.classList.add("flex");
+      renderModal();
+    });
+
+    document.getElementById("closeModalBtn").addEventListener("click", () => {
+      modalEl.classList.add("hidden");
+      modalEl.classList.remove("flex");
+    });
+
+    modalEl.addEventListener("click", (e) => {
+      if (e.target === modalEl) {
+        modalEl.classList.add("hidden");
+        modalEl.classList.remove("flex");
+      }
+    });
+
+    customerNameEl.addEventListener("input", renderModal);
+    customerNoteEl.addEventListener("input", renderModal);
+
+    copyMsgBtn.addEventListener("click", async () => {
+      const msg = buildWhatsAppMessage();
+      try {
+        await navigator.clipboard.writeText(msg);
+        copyMsgBtn.textContent = "¡Copiado!";
+        setTimeout(() => (copyMsgBtn.textContent = "Copiar texto"), 1800);
+      } catch {
+        copyMsgBtn.textContent = "Seleccioná arriba";
+      }
+    });
+
+    renderTabs();
+    renderCatalog();
+    renderCartBar();
+  </script>
+</body>
+</html>
