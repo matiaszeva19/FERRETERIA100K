@@ -140,25 +140,32 @@ def get_tagger(cliente):
     return tag_indunor if cliente == "indunor" else tag_chiche
 
 
+def pick(d, *keys):
+    for k in keys:
+        if k in d and d[k] not in (None, ""):
+            return d[k]
+    return ""
+
+
 def load_meta_csv(path, cliente):
     rows = []
     tagger = get_tagger(cliente)
     with open(path, encoding="utf-8-sig") as f:
         for x in csv.DictReader(f):
-            cap = (x.get("Descripción") or "").replace("\r", " ").replace("\n", " ").strip()
-            ts = parse_meta_dt(x.get("Hora de publicación"))
-            views = to_int(x.get("Visualizaciones"))
-            reach = to_int(x.get("Alcance"))
-            likes = to_int(x.get("Me gusta"))
-            shares = to_int(x.get("Veces que se ha compartido"))
-            saves = to_int(x.get("Veces guardado"))
-            follows = to_int(x.get("Seguidores"))
-            comms = to_int(x.get("Comentarios"))
-            dur = to_int(x.get("Duración (segundos)"))
+            cap = str(pick(x, "Descripción", "Description")).replace("\r", " ").replace("\n", " ").strip()
+            ts = parse_meta_dt(pick(x, "Hora de publicación", "Publish time"))
+            views = to_int(pick(x, "Visualizaciones", "Views"))
+            reach = to_int(pick(x, "Alcance", "Reach"))
+            likes = to_int(pick(x, "Me gusta", "Likes"))
+            shares = to_int(pick(x, "Veces que se ha compartido", "Shares"))
+            saves = to_int(pick(x, "Veces guardado", "Saves"))
+            follows = to_int(pick(x, "Seguidores", "Follows"))
+            comms = to_int(pick(x, "Comentarios", "Comments"))
+            dur = to_int(pick(x, "Duración (segundos)", "Duration (sec)"))
             replay = round(views / reach, 2) if reach > 0 else None
             rows.append({
                 "platform": "instagram_privado",
-                "id": x.get("identificador de la publicación") or "",
+                "id": pick(x, "identificador de la publicación", "Post ID"),
                 "timestamp": ts.isoformat() if ts else "",
                 "_dt": ts,
                 "views": views,
