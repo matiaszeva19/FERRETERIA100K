@@ -1,19 +1,29 @@
 #!/usr/bin/env python3
 """
-Memoria Cuantitativa Viva — Agencia Local 100K (v2.0)
-Calcula scores reales por formato, duración, canibalización por ráfagas y lista negra
-a partir de datos live (Apify) + métricas privadas opcionales (Meta Insights / TikTok Studio).
+Memoria Cuantitativa Viva — Agencia Local 100K (v2.1)
+Soporta datos live (Apify JSON) Y exports oficiales privados:
+  - Meta Business Suite CSV (--meta-csv): Visualizaciones, Alcance, Likes, Compartidos, Guardados, Seguidores nuevos.
+  - TikTok Studio CSV (--tt-csv): Total views, likes, comments, shares.
 
 Uso:
-  python3 scripts/memoria_cuantitativa.py --cliente indunor --ig /tmp/indunor_12dic/ig_reels.json
-  python3 scripts/memoria_cuantitativa.py --cliente chiche --ig /tmp/chiche_11dic/ig.json --tt /tmp/chiche_11dic/tt.json
+  python3 scripts/memoria_cuantitativa.py --cliente chiche \
+    --meta-csv /ruta/meta.csv --tt-csv /ruta/Content.csv
+  python3 scripts/memoria_cuantitativa.py --cliente indunor \
+    --ig /tmp/indunor_12dic/ig_reels.json
 """
 import argparse
+import csv
 import datetime as dt
 import json
 import os
+import re
 import statistics
 from collections import defaultdict
+
+MESES_ES = {
+    "enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6,
+    "julio": 7, "agosto": 8, "septiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12,
+}
 
 
 def parse_iso(s):
@@ -24,6 +34,36 @@ def parse_iso(s):
         return dt.datetime.fromisoformat(s)
     except Exception:
         return None
+
+
+def parse_meta_dt(s):
+    if not s:
+        return None
+    for fmt in ("%m/%d/%Y %H:%M", "%d/%m/%Y %H:%M", "%Y-%m-%d %H:%M"):
+        try:
+            return dt.datetime.strptime(s.strip(), fmt)
+        except Exception:
+            pass
+    return None
+
+
+def parse_tt_es_date(s):
+    # Ej: "11 de diciembre" -> asume 2026
+    m = re.search(r"(\d{1,2})\s+de\s+([a-záéíóú]+)", (s or "").lower())
+    if not m:
+        return None
+    day = int(m.group(1))
+    mes = MESES_ES.get(m.group(2), 12)
+    return dt.datetime(2026, mes, day, 12, 0)
+
+
+def to_int(val):
+    if val is None or val == "":
+        return 0
+    try:
+        return int(float(str(val).replace(",", "").strip()))
+    except Exception:
+        return 0
 
 
 def dur_bucket(d):
@@ -81,7 +121,7 @@ def tag_chiche(cap):
         return "producto_queso_picero"
     if any(k in c for k in ["prepizza", "amasar", "pizza"]):
         return "cena_pizzas_prepizzas"
-    if any(k in c for k in ["sánguche", "sanguche", "sándwich", "sandwich"]):
+    if any(k in c for k in ["sánguche", "sanguche", "sándwich", "sandwich", "jamón querés"]):
         return "almuerzo_sandwiches"
     if any(k in c for k in ["pan dulce", "sidra", "24", "diciembre", "fiestas"]):
         return "estacional_fiestas"
@@ -96,9 +136,83 @@ def tag_chiche(cap):
     return "otros"
 
 
-def load_ig(path, cliente):
+def get_tagger(cliente):
+    return tag_indunor if cliente == "indunor" else tag_chiche
+
+
+def load_meta_csv(path, cliente):
+    rows = []
+    tagger = get_tagger(cliente)
+    with open(path, encoding="utf-8-sig") as f:
+        for x in csv.DictReader(f):
+            cap = (x.get("Descripción") or "").replace("\r", " ").replace("\n", " ").strip()
+            ts = parse_meta_dt(x.get("Hora de publicación"))
+            views = to_int(x.get("Visualizaciones"))
+            reach = to_int(x.get("Alcance"))
+            likes = to_int(x.get("Me gusta"))
+            shares = to_int(x.get("Veces que se ha compartido"))
+            saves = to_int(x.get("Veces guardado"))
+            follows = to_int(x.get("Seguidores"))
+            comms = to_int(x.get("Comentarios"))
+            dur = to_int(x.get("Duración (segundos)"))
+            replay = round(views / reach, 2) if reach > 0 else None
+            rows.append({
+                "platform": "instagram_privado",
+                "id": x.get("identificador de la publicación") or "",
+                "timestamp": ts.isoformat() if ts else "",
+                "_dt": ts,
+                "views": views,
+                "reach": reach,
+                "replay_ratio": replay,
+                "likes": likes,
+                "comments": comms,
+                "saves": saves,
+                "shares": shares,
+                "new_followers": follows,
+                "duration": dur,
+                "dur_bucket": dur_bucket(dur),
+                "tema": tagger(cap),
+                "caption_preview": cap[:100],
+            })
+    return rows
+
+
+def load_tt_csv(path, cliente):
+    rows = []
+    tagger = get_tagger(cliente)
+    with open(path, encoding="utf-8-sig") as f:
+        for x in csv.DictReader(f):
+            cap = (x.get("Video title") or "").replace("\r", " ").replace("\n", " ").strip()
+            ts = parse_tt_es_date(x.get("Post time"))
+            views = to_int(x.get("Total views"))
+            likes = to_int(x.get("Total likes"))
+            comms = to_int(x.get("Total comments"))
+            shares = to_int(x.get("Total shares"))
+            rows.append({
+                "platform": "tiktok_studio",
+                "id": (x.get("Video link") or "").split("/")[-1],
+                "timestamp": ts.isoformat() if ts else "",
+                "_dt": ts,
+                "views": views,
+                "reach": None,
+                "replay_ratio": None,
+                "likes": likes,
+                "comments": comms,
+                "saves": None,
+                "shares": shares,
+                "new_followers": None,
+                "duration": 0,
+                "dur_bucket": "desconocida",
+                "tema": tagger(cap),
+                "caption_preview": cap[:100],
+            })
+    return rows
+
+
+def load_ig_json(path, cliente):
     items = json.load(open(path, encoding="utf-8"))
     rows = []
+    tagger = get_tagger(cliente)
     for x in items:
         cap = (x.get("caption") or "").replace("\r", " ").replace("\n", " ").strip()
         ts = parse_iso(x.get("timestamp"))
@@ -106,19 +220,19 @@ def load_ig(path, cliente):
         likes = int(x.get("likesCount") or 0)
         comms = int(x.get("commentsCount") or 0)
         dur = int(round(float(x.get("videoDuration") or 0)))
-        tagger = tag_indunor if cliente == "indunor" else tag_chiche
         rows.append({
             "platform": "instagram",
             "id": x.get("shortCode") or x.get("id") or "",
             "timestamp": ts.isoformat() if ts else "",
             "_dt": ts,
             "views": views,
+            "reach": None,
+            "replay_ratio": None,
             "likes": likes,
             "comments": comms,
             "saves": None,
             "shares": None,
-            "avg_watch_sec": None,
-            "wa_clicks": None,
+            "new_followers": None,
             "duration": dur,
             "dur_bucket": dur_bucket(dur),
             "tema": tagger(cap),
@@ -127,9 +241,10 @@ def load_ig(path, cliente):
     return rows
 
 
-def load_tt(path, cliente):
+def load_tt_json(path, cliente):
     items = json.load(open(path, encoding="utf-8"))
     rows = []
+    tagger = get_tagger(cliente)
     for x in items:
         cap = (x.get("text") or "").replace("\r", " ").replace("\n", " ").strip()
         ts = parse_iso(x.get("createTimeISO"))
@@ -139,19 +254,19 @@ def load_tt(path, cliente):
         saves = int(x.get("collectCount") or 0)
         shares = int(x.get("shareCount") or 0)
         dur = int(round(float(x.get("videoMeta", {}).get("duration") or 0)))
-        tagger = tag_indunor if cliente == "indunor" else tag_chiche
         rows.append({
             "platform": "tiktok",
             "id": str(x.get("id") or ""),
             "timestamp": ts.isoformat() if ts else "",
             "_dt": ts,
             "views": views,
+            "reach": None,
+            "replay_ratio": None,
             "likes": likes,
             "comments": comms,
             "saves": saves,
             "shares": shares,
-            "avg_watch_sec": None,
-            "wa_clicks": None,
+            "new_followers": None,
             "duration": dur,
             "dur_bucket": dur_bucket(dur),
             "tema": tagger(cap),
@@ -163,7 +278,7 @@ def load_tt(path, cliente):
 def detect_bursts(rows, gap_minutes=15):
     by_plat = defaultdict(list)
     for r in rows:
-        if r["_dt"]:
+        if r["_dt"] and r["platform"] != "tiktok_studio":
             by_plat[r["platform"]].append(r)
     for plat, arr in by_plat.items():
         arr.sort(key=lambda a: a["_dt"])
@@ -172,7 +287,7 @@ def detect_bursts(rows, gap_minutes=15):
             near_next = i + 1 < len(arr) and (arr[i + 1]["_dt"] - r["_dt"]).total_seconds() <= gap_minutes * 60
             r["en_rafaga"] = bool(near_prev or near_next)
     for r in rows:
-        r.setdefault("en_rafaga", False)
+        r.setdefault("en_rafaga", None if r["platform"] == "tiktok_studio" else False)
 
 
 def summarize(cliente, rows):
@@ -181,25 +296,38 @@ def summarize(cliente, rows):
     mediana = int(statistics.median(all_views)) if all_views else 0
     promedio = int(sum(all_views) / len(all_views)) if all_views else 0
 
+    total_new_followers = sum(r["new_followers"] or 0 for r in rows)
+    total_saves = sum(r["saves"] or 0 for r in rows)
+    total_shares = sum(r["shares"] or 0 for r in rows)
+
     by_tema = defaultdict(list)
     by_dur = defaultdict(list)
     by_burst = {"turno_limpio": [], "en_rafaga": []}
     for r in rows:
-        by_tema[r["tema"]].append(r["views"])
-        by_dur[r["dur_bucket"]].append(r["views"])
-        by_burst["en_rafaga" if r["en_rafaga"] else "turno_limpio"].append(r["views"])
+        by_tema[r["tema"]].append(r)
+        if r["duration"] > 0:
+            by_dur[r["dur_bucket"]].append(r["views"])
+        if r["en_rafaga"] is not None:
+            by_burst["en_rafaga" if r["en_rafaga"] else "turno_limpio"].append(r["views"])
 
     tema_stats = {}
     blacklist = []
     winners = []
-    for t, vs in sorted(by_tema.items(), key=lambda kv: sum(kv[1]) / max(1, len(kv[1])), reverse=True):
+    for t, arr in sorted(by_tema.items(), key=lambda kv: sum(x["views"] for x in kv[1]) / max(1, len(kv[1])), reverse=True):
+        vs = [x["views"] for x in arr]
         avg = int(sum(vs) / len(vs))
         mx = max(vs)
-        tema_stats[t] = {"videos": len(vs), "avg_views": avg, "max_views": mx}
-        if len(vs) >= 2 and avg < max(300, int(mediana * 0.65)):
-            blacklist.append({"tema": t, "videos": len(vs), "avg_views": avg, "motivo": "Falló >=2 veces muy por debajo de la mediana"})
+        fols = sum(x["new_followers"] or 0 for x in arr)
+        svs = sum(x["saves"] or 0 for x in arr)
+        shs = sum(x["shares"] or 0 for x in arr)
+        tema_stats[t] = {
+            "videos": len(arr), "avg_views": avg, "max_views": mx,
+            "new_followers": fols, "saves": svs, "shares": shs
+        }
+        if len(arr) >= 2 and avg < max(300, int(mediana * 0.65)):
+            blacklist.append({"tema": t, "videos": len(arr), "avg_views": avg, "motivo": "Falló >=2 veces bajo la mediana"})
         if mx >= max(1200, int(mediana * 2)):
-            winners.append({"tema": t, "videos": len(vs), "avg_views": avg, "max_views": mx})
+            winners.append({"tema": t, "videos": len(arr), "avg_views": avg, "max_views": mx, "new_followers": fols, "saves": svs, "shares": shs})
 
     dur_stats = {
         k: {"videos": len(v), "avg_views": int(sum(v) / len(v)), "max_views": max(v)}
@@ -222,22 +350,33 @@ def summarize(cliente, rows):
         "total_videos_auditados": len(rows),
         "promedio_global_vistas": promedio,
         "mediana_global_vistas": mediana,
+        "metricas_privadas_acumuladas": {
+            "seguidores_nuevos_ig": total_new_followers,
+            "guardados_totales": total_saves,
+            "compartidos_totales": total_shares,
+        },
         "impacto_canibalizacion": burst_stats,
         "rendimiento_por_duracion": dur_stats,
         "rendimiento_por_tema": tema_stats,
         "temas_ganadores": winners,
         "lista_negra_automatica": blacklist,
         "top_5_videos": sorted(clean_rows, key=lambda x: x["views"], reverse=True)[:5],
+        "top_conversores_seguidores_ig": sorted(
+            [c for c in clean_rows if (c.get("new_followers") or 0) > 0],
+            key=lambda x: (x.get("new_followers") or 0, x.get("saves") or 0),
+            reverse=True
+        )[:5],
         "historial": clean_rows,
     }
 
 
 def write_md(data, path):
+    mp = data["metricas_privadas_acumuladas"]
     lines = [
         f"# Memoria Cuantitativa Viva — `{data['cliente'].upper()}`",
-        f"> Última actualización: `{data['updated_at']}` · Videos auditados: **`{data['total_videos_auditados']}`** · Mediana: **`{data['mediana_global_vistas']:,}v`** · Promedio: **`{data['promedio_global_vistas']:,}v`**",
+        f"> Actualizado: `{data['updated_at']}` · Videos: **`{data['total_videos_auditados']}`** · Mediana: **`{data['mediana_global_vistas']:,}v`** · Seguidores nuevos IG: **`+{mp['seguidores_nuevos_ig']}`** · Guardados: **`{mp['guardados_totales']}`** · Compartidos: **`{mp['compartidos_totales']}`**",
         "",
-        "## 1. Impacto Real de Canibalización (Turno Limpio vs. Ráfaga <=15 min)",
+        "## 1. Impacto de Canibalización (Turno Limpio vs. Ráfaga <=15 min)",
         "| Modo de subida | Videos | Promedio vistas |",
         "| :--- | ---: | ---: |",
     ]
@@ -258,11 +397,19 @@ def write_md(data, path):
         "## 3. Temas Ganadores (Repetir / Escalar)",
     ]
     for w in data["temas_ganadores"]:
-        lines.append(f"- **`{w['tema']}`**: {w['videos']} vids · promedio **{w['avg_views']:,}v** · pico **{w['max_views']:,}v**")
+        extra = f" · +{w['new_followers']} seg · {w['saves']}G · {w['shares']}C"
+        lines.append(f"- **`{w['tema']}`**: {w['videos']} vids · prom **{w['avg_views']:,}v** · pico **{w['max_views']:,}v**{extra}")
 
     lines += [
         "",
-        "## 4. Lista Negra Automática (NO repetir sin rediseño)",
+        "## 4. Top Videos que Traen Seguidores y Guardados (Insights Privados IG)",
+    ]
+    for c in data["top_conversores_seguidores_ig"]:
+        lines.append(f"- **+{c['new_followers']} seg · {c['saves']}G** ({c['views']:,}v, alc {c['reach']:,}, replay {c['replay_ratio']}x, `{c['duration']}s`) — {c['caption_preview']}")
+
+    lines += [
+        "",
+        "## 5. Lista Negra Automática (NO repetir sin rediseño)",
     ]
     if data["lista_negra_automatica"]:
         for b in data["lista_negra_automatica"]:
@@ -272,10 +419,10 @@ def write_md(data, path):
 
     lines += [
         "",
-        "## 5. Top 5 Videos Históricos en Memoria",
+        "## 6. Top 5 Videos Históricos",
     ]
     for t in data["top_5_videos"]:
-        lines.append(f"- `[{t['platform']}]` **{t['views']:,}v** ({t['likes']}L, `{t['duration']}s`, `{t['tema']}`) — {t['caption_preview']}")
+        lines.append(f"- `[{t['platform']}]` **{t['views']:,}v** ({t['likes']}L, {t['shares'] or 0}C, `{t['tema']}`) — {t['caption_preview']}")
 
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
@@ -286,13 +433,20 @@ def main():
     p.add_argument("--cliente", required=True, choices=["indunor", "chiche"])
     p.add_argument("--ig", help="Ruta JSON Apify Instagram")
     p.add_argument("--tt", help="Ruta JSON Apify TikTok")
+    p.add_argument("--meta-csv", help="Ruta CSV oficial Meta Business Suite")
+    p.add_argument("--tt-csv", help="Ruta CSV oficial TikTok Studio")
     args = p.parse_args()
 
     rows = []
-    if args.ig and os.path.exists(args.ig):
-        rows.extend(load_ig(args.ig, args.cliente))
-    if args.tt and os.path.exists(args.tt):
-        rows.extend(load_tt(args.tt, args.cliente))
+    if args.meta_csv and os.path.exists(args.meta_csv):
+        rows.extend(load_meta_csv(args.meta_csv, args.cliente))
+    elif args.ig and os.path.exists(args.ig):
+        rows.extend(load_ig_json(args.ig, args.cliente))
+
+    if args.tt_csv and os.path.exists(args.tt_csv):
+        rows.extend(load_tt_csv(args.tt_csv, args.cliente))
+    elif args.tt and os.path.exists(args.tt):
+        rows.extend(load_tt_json(args.tt, args.cliente))
 
     data = summarize(args.cliente, rows)
     base_dir = f"clientes/{args.cliente}/cerebro"
@@ -303,8 +457,9 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=2)
     write_md(data, mpath)
     print(f"[OK] {args.cliente}: {len(rows)} videos -> {jpath} y {mpath}")
+    print("  Privadas:", data["metricas_privadas_acumuladas"])
     print("  Canibalización:", data["impacto_canibalizacion"])
-    print("  Blacklist:", [b["tema"] for b in data["lista_negra_automatica"]])
+    print("  Top Seguidores IG:", [(x["new_followers"], x["saves"], x["views"], x["tema"]) for x in data["top_conversores_seguidores_ig"]])
 
 
 if __name__ == "__main__":
