@@ -19,13 +19,8 @@ Convertir los crudos de Google Drive (`INDUNOR/Semana X`) o las piezas aprobadas
    - Tipografías CapCut recomendadas: **Montserrat Bold**, **Anton** o **Proxima Nova Bold** (blanca con contorno negro suave o caja de alto contraste).
 3. **Ritmo visual (`cada 2–3s`):** Jumpcuts limpiando silencios + zooms leves (`105%–112%`) en datos clave + B-roll de producto en mano si existe en el crudo. Regla *Idea > Edición* (sin efectos recargados).
 4. **Subtítulos:** Tercio medio-bajo (encima de caption/íconos), destacando en **amarillo/naranja Indunor (`#F59E0B` / `#FACC15`)** solo palabras de dolor, producto o zona (*Campana*, *San Martín 468*, *pileta verde*, *Lüsqtoff*).
-5. **Audio y Estabilización OBLIGATORIOS directamente en CapCut:**
-   - **Extraer el audio** del video a pista separada antes de procesar.
-   - Aplicar **`Mejorar la voz`** + **`Reducir el ruido`** directamente desde CapCut sobre el audio extraído.
-   - Aplicar **`Estabilización`** directamente desde CapCut (nivel recomendado/mínimo recorte) a los clips de video.
-   - **Música de fondo:** tomar una pista limpia desde la carpeta **`MUSICA_FONDO`** (`INDUNOR / MUSICA_FONDO`, Drive ID `1gn5KrkOuT5fH9rpBX1P9z00hcmNBks8v`) y mezclarla bien suave (`-24 dB` a `-28 dB`, nunca tapa la voz, cero ASMR).
-   - Exportar sobre crudo original en `1080x1920` (`9:16`), `30fps`, **Bitrate Alto** (y entregar en **Proyecto Editable de CapCut**).
+5. **Exportación y entregable:** Trabajar siempre sobre el crudo original de Drive (`1080x1920`, `30fps`, **Bitrate Alto**) y entregar en **Proyecto Editable de CapCut**. Cero ASMR.
 6. **Variantes Anti-Canibalización:** Para cada pieza principal, diseñar **1–2 remixes CapCut** cambiando los primeros `0–3s`, el zoom inicial y el Gancho de Texto para **Trial Reels IG** y **TikTok** espaciados 3–4h.
 
 ## 4. Entregable por Video
-`Proyecto Editable CapCut · Archivo · Corte exacto (seg→seg) · Gancho CapCut (0–3s) · Ritmo/Zooms · Subtítulos/Acento · Audio (Extraído + Mejorar voz + Reducir ruido + Música MUSICA_FONDO) · Estabilización · Remix B`.
+`Proyecto Editable CapCut · Archivo · Corte exacto (seg→seg) · Gancho CapCut (0–3s) · Ritmo/Zooms · Subtítulos/Acento · Remix B`.
