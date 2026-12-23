@@ -21,6 +21,7 @@ import tempfile
 PALETTES = {
     "indunor": {"primary": "#0f172a", "accent": "#0097DB", "sub": "#38bdf8"},
     "chiche":  {"primary": "#2e1a12", "accent": "#d97706", "sub": "#fbbf24"},
+    "buddhi":  {"primary": "#18181b", "accent": "#dc2626", "sub": "#fbbf24"},
     "default": {"primary": "#111827", "accent": "#2563eb", "sub": "#60a5fa"},
 }
 CARD_COLORS = [

@@ -1,4 +1,4 @@
-# Empresa de Contenido Lineal — CEO (Agente Maestro) + 7 Estaciones (`jefe fiambreria` / `jefe ferreteria`)
+# Empresa de Contenido Lineal — CEO (Agente Maestro) + 7 Estaciones (`jefe fiambreria` / `jefe ferreteria` / `jefe burger`)
 
 > **Filosofía Operativa (04/12/2026):** Esto funciona como una **empresa real** donde el **Agente Maestro es el CEO**. Tiene libertad total para decidir, modificar, cortar lo innecesario y exigir cambios a cualquier estación con un solo norte: **generar vistas, guardados, compartidos, consultas por WhatsApp y ventas reales en el local**, entregando siempre un **PDF limpio de 2 hojas** al final.
 
@@ -10,13 +10,14 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **`jefe fiambreria`** | **Chiche Fiambrería y Despensa** (`@chichefiambres` / `@chiche.campana`) | `clientes/chiche/` | `chiche` | Cara visible: **Cristina** · Av. Perón 525 (al lado del Día) · WA `3489 55-7613` · Solo retiro (sin envíos) · **Cero críticas al Día** · No hay alfajores en heladera · Incluye **fiambre al corte, picadas, bebidas/hielo, sándwichitos de miga, sándwiches hechos en el momento a pedido, pizzas hechas, prepizzas y pizzetas**. |
 | **`jefe ferreteria`** | **Indunor Ferretería** (`@indunorferreteria`) | `clientes/indunor/` | `indunor` | San Martín 468 · WA `3489 31-3131` · Mix `60–70%` oficio/obra + `30–40%` hogar · **Solo habla la clienta** (sin Matías preguntando atrás ni mirando el celular) · **Formato Menú de Temas** con mini-guía (*cómo arranca + hacia dónde llevarlo*) · **Prohibido inventar combos, ofertas o productos** · **Prohibido prometer "mayor y menor"** sin confirmar. |
+| **`jefe burger`** | **Buddhi Burgers** (`@buddhiburgers.ok`) | `clientes/buddhi/` | `buddhi` | San Martín 436, Campana · WA `3489 336958` · Lunes a Domingos `11:00–15:00` y `19:00–00:30` · Delivery & Take Away · **100% Founder-Led** (cara real del dueño/planchero en cámara, cero actuación/bailes, cero guiones de memoria) · Carta confirmada de **6 burgers** (`120g`, pan de papa) + adicionales · **Prohibido inventar promos o precios** sin confirmar en caja. |
 
 ---
 
 ## 2. Flujo Lineal Obligatorio (De Punta a Punta — 7 Estaciones + Poda Final del CEO)
 
 ```text
-  [ Matías dice: "jefe fiambreria"  o  "jefe ferreteria" ]
+  [ Matías dice: "jefe fiambreria", "jefe ferreteria" o "jefe burger" ]
                              │
                              ▼
             ┌─────────────────────────────────┐

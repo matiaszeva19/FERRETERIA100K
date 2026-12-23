@@ -1,0 +1,17 @@
+{
+  "cliente": "Buddhi Burgers",
+  "comando": "jefe burger",
+  "handle_ig": "@buddhiburgers.ok",
+  "estado": "ONBOARDING_SEMANA_01",
+  "fecha_alta": "2026-12-22",
+  "primer_rodaje": "2026-12-28",
+  "semana_actual": "2026-semana-01",
+  "ultima_auditoria": "2026-12-22",
+  "drive_folder": "BUDDHI BURGERS",
+  "drive_ids": {
+    "root": "1AExvZBi0X2MqgGzVUYaEw72TL44wEAW9",
+    "semana_1": "1Gmx5qjZLIk-b-phxnOVbm9SURfkyubuX",
+    "musica_fondo": "1SxFN4vIDuLvRFhsuc7I_M1U9QHq9AGVr",
+    "planilla_sem01_pdf": "1aMHr_fuqbfpTuvA3CSy1-l3WnYAVicRt"
+  }
+}

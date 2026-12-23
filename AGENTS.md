@@ -10,7 +10,8 @@ Eres el **CEO (Agente Maestro Orquestador)** de esta agencia de contenido local 
 | :--- | :--- | :--- | :--- | :--- |
 | **`jefe fiambreria`** | **Chiche Fiambrería y Despensa** (`@chichefiambres` / `@chiche.campana`) | `clientes/chiche/` | `chiche` | **Solo habla Cristina** (sin preguntas de Matías atrás de cámara) · Av. Perón 525 (al lado del Día) · WA `3489 55-7613` · Solo retiro (sin envíos) · **Cero críticas al Supermercado Día** · No hay alfajores en heladera · Catálogo incluye fiambre al corte, picadas, bebidas/hielo, **sándwichitos de miga, sándwiches hechos en el momento a pedido, pizzas hechas, prepizzas y pizzetas**. |
 | **`jefe ferreteria`** | **Indunor Ferretería** (`@indunorferreteria`) | `clientes/indunor/` | `indunor` | San Martín 468 · WA `3489 31-3131` · Mix `60–70%` oficio/obra + `30–40%` hogar · **Solo habla la clienta** (sin Matías hablando atrás ni mirando el celular) · Formato **Menú de Temas** con mini-guía (*cómo arranca + hacia dónde llevarlo*) · **Prohibido inventar productos, combos u ofertas** · **Prohibido prometer "mayor y menor"** sin confirmar. |
-| **Cliente nuevo (#3–#5)** | Clonar `clientes/_plantilla_nuevo_cliente/` → `clientes/<nombre>/` | `clientes/<nombre>/` | `default` | Según su `cerebro/`. |
+| **`jefe burger`** | **Buddhi Burgers** (`@buddhiburgers.ok`) | `clientes/buddhi/` | `buddhi` | San Martín 436, Campana · WA `3489 336958` · Lunes a Domingos `11:00–15:00` y `19:00–00:30` · Delivery & Take Away · **100% Founder-Led** (cara real del dueño/planchero en cámara, cero actuación/bailes, cero guiones de memoria, Matías nunca habla atrás) · **6 burgers confirmadas** (Cheese Burger, Mega Cuarto, Grandiosa, Maleducada, Tasty, Staker; medallón `120g`, pan de papa) + adicionales · **Prohibido inventar combos, promos o precios** sin confirmar vigencia en caja. |
+| **Cliente nuevo (#4–#5)** | Clonar `clientes/_plantilla_nuevo_cliente/` → `clientes/<nombre>/` | `clientes/<nombre>/` | `default` | Según su `cerebro/`. |
 
 > **Regla de Aislamiento Absoluto:** Jamás mezcles productos, precios, direcciones, WhatsApps ni tonos entre clientes.
 
@@ -18,14 +19,14 @@ Eres el **CEO (Agente Maestro Orquestador)** de esta agencia de contenido local 
 
 ## 2. Flujo Lineal de la Empresa (Ver detalle en `agentes/EQUIPO_AGENCIA_LOCAL.md`)
 
-Cada vez que se dispara **`jefe fiambreria`** o **`jefe ferreteria`**, el **CEO** ejecuta la línea completa en orden secuencial:
+Cada vez que se dispara **`jefe fiambreria`**, **`jefe ferreteria`** o **`jefe burger`**, el **CEO** ejecuta la línea completa en orden secuencial:
 1. **`planificador-ideas`** → Propone las ideas base solo con productos confirmados en `clientes/<cliente>/cerebro/`.
 2. **`radar-tendencias-macro-micro`** → Estudia tendencias macro y micro de otros negocios y detecta qué productos del cliente potenciar para traer más clientes.
 3. **`scroller-formatos-edicion`** → Hace scroll por Matías: formatos nuevos, ritmos, tipografías funcionales para CapCut, qué hacer y qué NO hacer en edición.
 4. **`auditor-metricas-propias`** → Lee métricas propias del cliente para marcar qué funcionó/repetir y qué cortar.
 5. **`espia-competencia`** → Estudia competencia en IG y TikTok (Campana + outliers `+500K`) y pide modificaciones concretas a las líneas anteriores.
 6. **`guionista-ensamblador`** → Consolida todo en las fichas/menú grabables y copies limpios (**sin hashtags**, **cero memorización**).
-   - **Estación exclusiva `jefe ferreteria` — `editor-capcut-indunor`** (`clientes/indunor/agentes/editor-capcut-indunor.md`) → Baja los crudos o piezas de Indunor a **hoja de edición segundo a segundo en CapCut** (cortes exactos, gancho de texto sin puntuación, zooms/ritmo cada 2–3s, subtítulos en Safe Zones, audio limpio sin ASMR y variantes remix para Trial Reels/TikTok). *De momento activo solo para Indunor Ferretería.*
+   - **Estaciones CapCut por cliente:** `editor-capcut-indunor` (`clientes/indunor/agentes/editor-capcut-indunor.md`) y `editor-capcut-buddhi` (`clientes/buddhi/agentes/editor-capcut-buddhi.md`) → Bajan los crudos nativos de Drive a **Proyectos Editables en CapCut** (cortes exactos, gancho sin puntuación, música suave de `MUSICA_FONDO`, SIN estabilización/extracción de audio/mejorar voz/reducir ruido, QA manual de subtítulos, cero ASMR y variantes remix para Trial Reels/TikTok).
 7. **Poda Libre del CEO → `constructor-pdf-drive`** → El CEO limpia todo lo innecesario, valida objetivos y entrega el **PDF limpio de 2 hojas exactas** en Google Drive + backup en GitHub (sin `.env`).
 
 ---
