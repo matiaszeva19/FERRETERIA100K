@@ -14,7 +14,7 @@ Bajar los crudos nativos de Google Drive (`BUDDHI BURGERS / Semana X`) a **Proye
 ## 3. Estándar Técnico en CapCut (Actualizado 22/12/2026)
 1. **Calidad nativa y entregable:** Trabajar directo sobre los archivos originales de Google Drive (`BUDDHI BURGERS / Semana X`). Exportar `1080x1920`, `30 fps`, **Bitrate Alto** y entregar el **Proyecto Editable de CapCut**.
 2. **Audio y Música:**
-   - Agregar música suave de `BUDDHI BURGERS / MUSICA_FONDO` bien baja debajo de la voz.
+   - Agregar música de `BUDDHI BURGERS / MUSICA_FONDO` con **presencia audible y equilibrada debajo de la voz (`15–25%` / `-16 a -12 dB`, NO tan baja)** sin tapar las palabras.
    - **OMITIR por completo:** NO aplicar estabilización, NO extraer audio, NO aplicar *"Mejorar voz"* ni *"Reducir ruido"*.
 3. **Corte seco y duración:** `18–24s` (explicación/armado Founder-Led) o `12–16s` (gancho rápido de horario/burger). Cero silencios al inicio (`0:00–0:00.5`).
 4. **Gancho de Texto (`0:00–0:03`):**

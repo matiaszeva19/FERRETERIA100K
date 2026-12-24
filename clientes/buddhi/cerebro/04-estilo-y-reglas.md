@@ -21,7 +21,7 @@
 ## 4. Estándar del Editor de CapCut (Vigente)
 - Trabajar directo sobre **crudos nativos de Google Drive (`BUDDHI BURGERS / Semana X`)** — nunca sobre copias comprimidas de WhatsApp.
 - Entregar en **Proyectos Editables de CapCut** (`1080x1920`, `30 fps`, Bitrate Alto).
-- **Música de fondo:** Agregar música suave de `BUDDHI BURGERS / MUSICA_FONDO` bien baja debajo de la voz.
+- **Música de fondo:** Agregar música de `BUDDHI BURGERS / MUSICA_FONDO` con **presencia audible y equilibrada (`15–25%` / `-16 a -12 dB`, NO tan baja)** sin tapar la voz.
 - **OMITIR por completo:** NO aplicar estabilización, NO extraer audio, NO aplicar "Mejorar voz" ni "Reducir ruido".
 - **Gancho de texto fijo arriba (`0–3s`):** Máximo 2 líneas, **SIN signos de puntuación**.
 - **QA manual de subtítulos:** 0 palabras cortadas, 0 "Ya", nombres bien escritos (*Buddhi Burgers*, *San Martín 436*, *Staker*, *Maleducada*, *Mega Cuarto*, *Grandiosa*, *Tasty*, *Campana*).
