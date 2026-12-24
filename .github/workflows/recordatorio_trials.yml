@@ -1,0 +1,25 @@
+name: Recordatorio Diario Capturas Trial Reels
+
+on:
+  schedule:
+    # 23:30 UTC = 20:30 hs Argentina (30 min antes de la auditoría automática de las 21:00 hs AR)
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+jobs:
+  recordatorio:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enviar recordatorio por Telegram (si están configurados los Secrets)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Faltan TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID en GitHub Secrets. Saltando envío."
+            exit 0
+          fi
+          MSG="📸 Recordatorio Agencia 100K: subí la captura de los Reels de Prueba antes de las 21:00 hs AR para incluirlos en la auditoría diaria."
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            -d "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=${MSG}"
