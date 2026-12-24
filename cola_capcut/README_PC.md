@@ -4,7 +4,8 @@
 1. **CEO en la nube** audita las últimas 24hs de `Indunor`, `Chiche` y `Buddhi`, y deja la orden del día siguiente en `COLA_CAPCUT/PENDIENTES/`.
 2. **Matías responde `OK`** en el chat (30 segundos).
 3. El CEO mueve la orden a `COLA_CAPCUT/APROBADOS/`.
-4. **En tu PC**, `scripts/capcut_watcher.py` detecta el archivo nuevo (vía Google Drive para Escritorio), dispara tu agente CapCut local automáticamente y mueve la orden terminada a `COLA_CAPCUT/HECHOS/` con su log.
+4. **En tu PC**, `scripts/capcut_watcher.py` detecta el archivo nuevo (vía Google Drive para Escritorio), dispara tu agente CapCut local automáticamente, que **arma el Proyecto Editable + exporta el MP4 final (`1080x1920`, `30fps`, Bitrate Alto) a `COLA_CAPCUT/LISTOS_PARA_REVISAR/`** y mueve la orden terminada a `COLA_CAPCUT/HECHOS/` con su log.
+5. **Si querés cambiar algo:** le avisás al CEO en 1 línea (*"cambiá X en el video 2"*), el CEO manda una orden `REVISION` a `COLA_CAPCUT/APROBADOS/` y tu agente local **abre ese mismo proyecto editable, aplica el cambio y re-exporta `_v2.mp4`** a `LISTOS_PARA_REVISAR/`.
 
 ## Setup único en Windows (5 minutos)
 1. Instalar **Google Drive para Escritorio** y confirmar la ruta de `COLA_CAPCUT` (ej: `G:\Mi unidad\COLA_CAPCUT`).
