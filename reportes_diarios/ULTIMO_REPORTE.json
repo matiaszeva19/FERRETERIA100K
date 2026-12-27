@@ -1,50 +1,30 @@
 {
-  "timestamp_utc": "2026-12-26T05:23:43Z",
-  "fecha_ar": "2026-12-26",
+  "timestamp_utc": "2026-12-27T05:03:43Z",
+  "fecha_ar": "2026-12-27",
   "clientes": {
     "indunor": {
       "ig": {
         "handle": "@indunorferreteria",
-        "followers": 2722,
+        "followers": 2787,
         "externalUrl": "https://indunor.mitiendanube.com",
         "posts": [
           {
-            "fecha": "2026-12-24T23:00",
-            "shortCode": "DhWVUCIzUUH",
+            "fecha": "2026-12-25T23:03",
+            "shortCode": "DhY6cNxOMRA",
             "type": "Video",
-            "views": 2948,
+            "views": 4463,
             "likes": 23,
-            "comments": 0,
-            "dur": 19.4,
-            "caption": "Si le tirás cloro todos los días y la pileta igual sigue verde, el problema casi seguro no"
-          },
-          {
-            "fecha": "2026-12-24T22:06",
-            "shortCode": "DhWPG5Iujch",
-            "type": "Video",
-            "views": 1981,
-            "likes": 14,
-            "comments": 2,
+            "comments": 5,
             "dur": 15.5,
-            "caption": "¿Te vas unos días de vacaciones y no querés volver a encontrarte la pileta hecha un desast"
-          },
-          {
-            "fecha": "2026-12-23T19:58",
-            "shortCode": "DhTbpjJBqcn",
-            "type": "Video",
-            "views": 3149,
-            "likes": 25,
-            "comments": 3,
-            "dur": 15.5,
-            "caption": "Si pintaste la pileta, le pasaste ácido, la cepillaste y el hongo negro igual vuelve, fren"
+            "caption": "El error más común con el gel para pileta es sacarlo del envase: ahí se gasta rapidísimo. "
           },
           {
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 36935,
-            "likes": 284,
-            "comments": 187,
+            "views": 39777,
+            "likes": 311,
+            "comments": 220,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -52,9 +32,9 @@
             "fecha": "2026-12-22T01:54",
             "shortCode": "DhO60jkPsx7",
             "type": "Video",
-            "views": 2222,
-            "likes": 24,
-            "comments": 7,
+            "views": 2301,
+            "likes": 25,
+            "comments": 14,
             "dur": 22.0,
             "caption": "Se acercan las Fiestas y si la bomba de la pileta no chupa bien, muchas veces el problema "
           },
@@ -62,8 +42,8 @@
             "fecha": "2026-12-20T00:35",
             "shortCode": "DhJoKFahExW",
             "type": "Video",
-            "views": 5297,
-            "likes": 40,
+            "views": 5530,
+            "likes": 44,
             "comments": 1,
             "dur": 16.1,
             "caption": "El error que comete casi todo el mundo con el gel para pileta: sacarlo entero del envase y"
@@ -72,8 +52,8 @@
             "fecha": "2026-12-20T00:34",
             "shortCode": "DhJoEe0OXe9",
             "type": "Video",
-            "views": 8137,
-            "likes": 83,
+            "views": 8651,
+            "likes": 88,
             "comments": 0,
             "dur": 15.5,
             "caption": "¿Te vas unos días por las Fiestas o te cansaste de estar pendiente del cloro todos los día"
@@ -82,8 +62,8 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 41376,
-            "likes": 242,
+            "views": 42589,
+            "likes": 249,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
@@ -92,8 +72,8 @@
             "fecha": "2026-12-18T14:20",
             "shortCode": "DhF9B9CME-O",
             "type": "Video",
-            "views": 1996,
-            "likes": 37,
+            "views": 2030,
+            "likes": 38,
             "comments": 9,
             "dur": 24.6,
             "caption": "Contratamos nuevo vendedor en el mostrador y nos salió cero insistente: \"si querés venir, "
@@ -102,9 +82,9 @@
             "fecha": "2026-12-17T21:02",
             "shortCode": "DhEGK9gNkW1",
             "type": "Video",
-            "views": 131459,
-            "likes": 774,
-            "comments": 67,
+            "views": 133751,
+            "likes": 788,
+            "comments": 68,
             "dur": 15.5,
             "caption": "Si llenaste la pileta, le pusiste cloro y el agua se puso marrón o verde al instante, NO l"
           },
@@ -112,9 +92,9 @@
             "fecha": "2026-12-14T21:18",
             "shortCode": "Dg8ZsvqpiKY",
             "type": "Video",
-            "views": 36083,
-            "likes": 314,
-            "comments": 18,
+            "views": 37482,
+            "likes": 333,
+            "comments": 19,
             "dur": 52.4,
             "caption": "Si le echás cloro todos los días y la pileta sigue verde, el problema casi seguro es el pH"
           },
@@ -122,11 +102,31 @@
             "fecha": "2026-12-08T16:35",
             "shortCode": "DgsckdKhS5A",
             "type": "Video",
-            "views": 6361,
-            "likes": 40,
+            "views": 6498,
+            "likes": 41,
             "comments": 2,
             "dur": 23.1,
             "caption": "Venís a buscar el cloro de siempre y te llevás el producto de $6.000 que te deja la pileta"
+          },
+          {
+            "fecha": "2026-12-07T02:07",
+            "shortCode": "DgoUc_1m0qo",
+            "type": "Image",
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "dur": 0.0,
+            "caption": ""
+          },
+          {
+            "fecha": "2026-12-04T19:28",
+            "shortCode": "DgidICEhjQK",
+            "type": "Video",
+            "views": 7188,
+            "likes": 60,
+            "comments": 5,
+            "dur": 23.0,
+            "caption": "¿Llenaste la pileta, pusiste cloro y se puso verde o marrón? 👀 No la vacíes ni gastes en c"
           }
         ]
       },
@@ -136,18 +136,28 @@
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 36935,
-            "likes": 284,
-            "comments": 187,
+            "views": 39777,
+            "likes": 311,
+            "comments": 220,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
+          },
+          {
+            "fecha": "2026-12-22T01:54",
+            "shortCode": "DhO60jkPsx7",
+            "type": "Video",
+            "views": 2301,
+            "likes": 25,
+            "comments": 14,
+            "dur": 22.0,
+            "caption": "Se acercan las Fiestas y si la bomba de la pileta no chupa bien, muchas veces el problema "
           },
           {
             "fecha": "2026-12-20T00:35",
             "shortCode": "DhJoKFahExW",
             "type": "Video",
-            "views": 5297,
-            "likes": 40,
+            "views": 5530,
+            "likes": 44,
             "comments": 1,
             "dur": 16.1,
             "caption": "El error que comete casi todo el mundo con el gel para pileta: sacarlo entero del envase y"
@@ -156,8 +166,8 @@
             "fecha": "2026-12-20T00:34",
             "shortCode": "DhJoEe0OXe9",
             "type": "Video",
-            "views": 8137,
-            "likes": 83,
+            "views": 8651,
+            "likes": 88,
             "comments": 0,
             "dur": 15.5,
             "caption": "¿Te vas unos días por las Fiestas o te cansaste de estar pendiente del cloro todos los día"
@@ -166,11 +176,21 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 41376,
-            "likes": 242,
+            "views": 42589,
+            "likes": 249,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
+          },
+          {
+            "fecha": "2026-12-17T21:02",
+            "shortCode": "DhEGK9gNkW1",
+            "type": "Video",
+            "views": 133751,
+            "likes": 788,
+            "comments": 68,
+            "dur": 15.5,
+            "caption": "Si llenaste la pileta, le pusiste cloro y el agua se puso marrón o verde al instante, NO l"
           }
         ],
         "remixes": [
@@ -178,9 +198,9 @@
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 36935,
-            "likes": 284,
-            "comments": 187,
+            "views": 39777,
+            "likes": 311,
+            "comments": 220,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -188,11 +208,21 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 41376,
-            "likes": 242,
+            "views": 42589,
+            "likes": 249,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
+          },
+          {
+            "fecha": "2026-12-17T21:02",
+            "shortCode": "DhEGK9gNkW1",
+            "type": "Video",
+            "views": 133751,
+            "likes": 788,
+            "comments": 68,
+            "dur": 15.5,
+            "caption": "Si llenaste la pileta, le pusiste cloro y el agua se puso marrón o verde al instante, NO l"
           }
         ],
         "flops": []
@@ -201,15 +231,15 @@
     "chiche": {
       "ig": {
         "handle": "@chichefiambres",
-        "followers": 107,
+        "followers": 108,
         "externalUrl": "https://wa.link/udmuqd",
         "posts": [
           {
             "fecha": "2026-12-23T20:01",
             "shortCode": "DhTcBltyzpa",
             "type": "Video",
-            "views": 1951,
-            "likes": 32,
+            "views": 1954,
+            "likes": 33,
             "comments": 0,
             "dur": 19.7,
             "caption": "¿Ya sabés qué resolver hoy antes de las corridas del 24? En Chiche te armamos el sándwich "
@@ -218,8 +248,8 @@
             "fecha": "2026-12-23T00:55",
             "shortCode": "DhRY4TZIy6Q",
             "type": "Video",
-            "views": 2976,
-            "likes": 27,
+            "views": 2992,
+            "likes": 28,
             "comments": 2,
             "dur": 19.5,
             "caption": "Cuando el fiambre lleva días cortado en bandeja pierde sabor, pierde color y se seca. En C"
@@ -228,8 +258,8 @@
             "fecha": "2026-12-21T23:41",
             "shortCode": "DhOrk66x5je",
             "type": "Video",
-            "views": 2364,
-            "likes": 17,
+            "views": 2376,
+            "likes": 18,
             "comments": 1,
             "dur": 19.0,
             "caption": "¿En qué fiambrería de Campana pedís un sándwich y elegís hasta qué jamón querés que le pon"
@@ -238,7 +268,7 @@
             "fecha": "2026-12-20T00:43",
             "shortCode": "DhJpDbtxz8_",
             "type": "Video",
-            "views": 7264,
+            "views": 7310,
             "likes": 103,
             "comments": 3,
             "dur": 23.7,
@@ -248,7 +278,7 @@
             "fecha": "2026-12-18T09:23",
             "shortCode": "DhFbBEHtTPR",
             "type": "Video",
-            "views": 1805,
+            "views": 1807,
             "likes": 8,
             "comments": 0,
             "dur": 7.6,
@@ -258,7 +288,7 @@
             "fecha": "2026-12-18T00:40",
             "shortCode": "DhEfH2VtcDq",
             "type": "Video",
-            "views": 2472,
+            "views": 2490,
             "likes": 49,
             "comments": 0,
             "dur": 16.2,
@@ -268,7 +298,7 @@
             "fecha": "2026-12-16T11:31",
             "shortCode": "DhAgGuZRSci",
             "type": "Video",
-            "views": 1570,
+            "views": 1574,
             "likes": 7,
             "comments": 0,
             "dur": 11.4,
@@ -278,7 +308,7 @@
             "fecha": "2026-12-16T11:30",
             "shortCode": "DhAgAq1REWk",
             "type": "Video",
-            "views": 1639,
+            "views": 1644,
             "likes": 13,
             "comments": 2,
             "dur": 8.5,
@@ -292,8 +322,8 @@
           {
             "fecha": "2026-12-23T20:22",
             "id": "7722597399436299526",
-            "views": 449,
-            "likes": 16,
+            "views": 516,
+            "likes": 18,
             "shares": 0,
             "saves": 1,
             "dur": 18,
@@ -302,18 +332,18 @@
           {
             "fecha": "2026-12-23T20:21",
             "id": "7722597155097152769",
-            "views": 1349,
-            "likes": 39,
+            "views": 1496,
+            "likes": 47,
             "shares": 0,
-            "saves": 1,
+            "saves": 5,
             "dur": 15,
             "text": "Mirá la diferencia entre el fiambre envasado y una feta cortada en el momento delante tuyo"
           },
           {
             "fecha": "2026-12-23T01:22",
             "id": "7722303684553526534",
-            "views": 3160,
-            "likes": 71,
+            "views": 3307,
+            "likes": 75,
             "shares": 0,
             "saves": 6,
             "dur": 18,
@@ -322,7 +352,7 @@
           {
             "fecha": "2026-12-23T01:21",
             "id": "7722303353019059457",
-            "views": 372,
+            "views": 390,
             "likes": 15,
             "shares": 0,
             "saves": 0,
@@ -332,8 +362,8 @@
           {
             "fecha": "2026-12-23T01:20",
             "id": "7722303250908597510",
-            "views": 2750,
-            "likes": 113,
+            "views": 2837,
+            "likes": 117,
             "shares": 0,
             "saves": 8,
             "dur": 19,
@@ -342,8 +372,8 @@
           {
             "fecha": "2026-12-21T23:32",
             "id": "7721904320878349569",
-            "views": 1441,
-            "likes": 42,
+            "views": 1484,
+            "likes": 44,
             "shares": 0,
             "saves": 3,
             "dur": 14,
@@ -352,7 +382,7 @@
           {
             "fecha": "2026-12-21T23:32",
             "id": "7721904235222256914",
-            "views": 928,
+            "views": 943,
             "likes": 20,
             "shares": 0,
             "saves": 1,
@@ -362,7 +392,7 @@
           {
             "fecha": "2026-12-21T23:31",
             "id": "7721904032582749492",
-            "views": 724,
+            "views": 736,
             "likes": 31,
             "shares": 0,
             "saves": 2,
@@ -372,8 +402,8 @@
           {
             "fecha": "2026-12-20T01:35",
             "id": "7721193810448895233",
-            "views": 14100,
-            "likes": 252,
+            "views": 14300,
+            "likes": 255,
             "shares": 15,
             "saves": 10,
             "dur": 19,
@@ -382,7 +412,7 @@
           {
             "fecha": "2026-12-20T01:35",
             "id": "7721193737023524097",
-            "views": 1547,
+            "views": 1562,
             "likes": 41,
             "shares": 0,
             "saves": 2,
@@ -392,8 +422,8 @@
           {
             "fecha": "2026-12-20T01:34",
             "id": "7721193623039135028",
-            "views": 1229,
-            "likes": 48,
+            "views": 1245,
+            "likes": 49,
             "shares": 0,
             "saves": 2,
             "dur": 15,
@@ -402,7 +432,7 @@
           {
             "fecha": "2026-11-25T20:20",
             "id": "7712206607517601045",
-            "views": 1066,
+            "views": 1070,
             "likes": 25,
             "shares": 0,
             "saves": 1,
@@ -416,8 +446,8 @@
           {
             "fecha": "2026-12-23T01:22",
             "id": "7722303684553526534",
-            "views": 3160,
-            "likes": 71,
+            "views": 3307,
+            "likes": 75,
             "shares": 0,
             "saves": 6,
             "dur": 18,
@@ -426,8 +456,8 @@
           {
             "fecha": "2026-12-23T01:20",
             "id": "7722303250908597510",
-            "views": 2750,
-            "likes": 113,
+            "views": 2837,
+            "likes": 117,
             "shares": 0,
             "saves": 8,
             "dur": 19,
@@ -436,8 +466,8 @@
           {
             "fecha": "2026-12-20T01:35",
             "id": "7721193810448895233",
-            "views": 14100,
-            "likes": 252,
+            "views": 14300,
+            "likes": 255,
             "shares": 15,
             "saves": 10,
             "dur": 19,
@@ -448,8 +478,8 @@
           {
             "fecha": "2026-12-23T20:22",
             "id": "7722597399436299526",
-            "views": 449,
-            "likes": 16,
+            "views": 516,
+            "likes": 18,
             "shares": 0,
             "saves": 1,
             "dur": 18,
@@ -458,7 +488,7 @@
           {
             "fecha": "2026-12-23T01:21",
             "id": "7722303353019059457",
-            "views": 372,
+            "views": 390,
             "likes": 15,
             "shares": 0,
             "saves": 0,
@@ -471,7 +501,7 @@
     "buddhi": {
       "ig": {
         "handle": "@buddhiburgers.ok",
-        "followers": 4617,
+        "followers": 4610,
         "externalUrl": null,
         "posts": [
           {
@@ -499,7 +529,7 @@
             "shortCode": "DYQX-KFt9_l",
             "type": "Image",
             "views": 0,
-            "likes": 94,
+            "likes": 96,
             "comments": 3,
             "dur": 0.0,
             "caption": "Esta es nuestra Carta  Las 6 mas elegidas por nuestros clientes !  Una para cada ocasión."
