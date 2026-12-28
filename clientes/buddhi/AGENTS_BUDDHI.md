@@ -22,7 +22,7 @@
 | `agentes/editor-capcut-buddhi.md` | Estándar técnico para el editor de CapCut (proyectos editables, música, QA). |
 
 ## 2. Reglas Innegociables de `jefe burger`
-1. **100% Founder-Led:** Siempre hay una cara humana real del local en cámara (dueño o planchero/encargado). Cero cuentas catálogo sin personas, cero actuación forzada, cero bailes, cero guiones de memoria. Matías nunca habla atrás de cámara.
+1. **100% Founder-Led:** Siempre sale **Alejandro** (cara real de Buddhi Burgers) hablando natural en cámara. Cero cuentas catálogo sin personas, cero actuación forzada, cero bailes, cero guiones de memoria. Matías nunca habla atrás de cámara.
 2. **Cero Inventos:** Prohibido inventar hamburguesas, combos, descuentos o envíos gratis que no estén confirmados vigentes en caja antes de grabar.
 3. **Cero ASMR y Cero Hashtags:** Prohibido en edición y en copys (tanto IG como TikTok).
 4. **Duración ganadora:** `18–24 segundos` (corte seco, sin silencios).

@@ -12,7 +12,7 @@
   - **Mediodía:** `11:00 a 15:00 hs`
   - **Noche / Bajón:** `19:00 a 00:30 hs`
 - **Modalidad:** Delivery y Take Away (retiro en local).
-- **Cara visible frente a cámara (Founder-Led):** Dueño / encargado en plancha o mostrador *(completar nombre exacto y rol el lunes 28/12 en el primer rodaje)*.
+- **Cara visible frente a cámara (Founder-Led):** **Alejandro** (dueño / cara principal de Buddhi Burgers).
 - **Paleta oficial PDF (`generar_hoja_2_paginas.py`):** `buddhi` (`#18181b` carbón, `#dc2626` rojo fuego, `#fbbf24` cheddar).
 
 ## Diferenciales Reales en Campana
