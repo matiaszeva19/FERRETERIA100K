@@ -24,4 +24,4 @@ Bajar los crudos nativos de Google Drive (`BUDDHI BURGERS / Semana X`) a **Proye
 5. **Subtítulos dinámicos + QA manual:**
    - Abajo en Safe Zone (sin etiquetas ni nombres de quién habla).
    - Revisar a mano palabra por palabra: 0 palabras cortadas, 0 *"Ya"*, nombres exactos (*Buddhi Burgers*, *San Martín 436*, *Staker*, *Maleducada*, *Mega Cuarto*, *Grandiosa*, *Tasty*, *Campana*, *00:30*).
-6. **Variantes Anti-Canibalización:** Para piezas ganadoras, generar remixes cambiando los primeros `0–3s`, el zoom/encuadre inicial, velocidad `1.03x` y otra canción de `MUSICA_FONDO` para Trial Reels y TikTok.
+6. **PROHIBIDO hacer videos iguales con el mismo crudo (Regla Permanente 28/12):** Prohibido entregar un remix usando el mismo video/crudo sin cambiar nada y solo cambiando el texto de arriba. Toda variante para **Trial Reels IG** o **TikTok** debe cambiar de verdad el tramo/corte, el plano/encuadre de arranque (`0–3s`), el ángulo y la música de `MUSICA_FONDO` (o usar otra toma/crudo distinto).

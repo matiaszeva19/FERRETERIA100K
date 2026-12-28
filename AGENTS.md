@@ -34,5 +34,6 @@ Cada vez que se dispara **`jefe fiambreria`**, **`jefe ferreteria`** o **`jefe b
 ## 3. Reglas Globales Innegociables (`MEMORY.md`)
 - **Cero ASMR** y **Cero Hashtags** en todos los clientes.
 - **Duración ganadora:** `18–24 segundos` (corte seco, sin silencios).
-- **4 piezas obligatorias por día (mínimo estándar desde 24/12):** **1 Reel/día al Feed IG** + **3 Trial Reels IG** (espaciados 3–4h, mirar Compartidos + Guardados a las 24–48h) + remixes a **TikTok** cuando aplique (cambiando seg 0–3, ángulo, corte y exportación).
+- **4 piezas obligatorias por día (mínimo estándar desde 24/12):** **1 Reel/día al Feed IG** + **3 Trial Reels IG** (espaciados 3–4h, mirar Compartidos + Guardados a las 24–48h) + remixes a **TikTok** cuando aplique.
+- **PROHIBIDO hacer videos iguales con el mismo crudo (Regla Permanente 28/12):** Prohibido repetir el mismo video/crudo sin cambiar nada y solo cambiar el texto de arriba. Para reutilizar un crudo o hacer una variante válida **deben cambiar de verdad** el tramo/corte, el plano/encuadre inicial (`0–3s`), el ángulo del guion/idea o usar una toma distinta. El algoritmo detecta moldes repetidos y frena el alcance.
 - **Reintentos (LOOPS):** Si una estación o script falla, el CEO diagnostica y reintenta **máximo 2 veces**; si persiste, reporta el error real con transparencia.
