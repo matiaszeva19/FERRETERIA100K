@@ -4,15 +4,15 @@
 - **Rubro:** Hamburguesería artesanal (smash / medallones de 120g en pan de papa)
 - **Instagram oficial:** `@buddhiburgers.ok` (4.618 seguidores al 22/12/2026)
 - **TikTok:** A confirmar / abrir desde cero para laboratorio de volumen diario (modelo Chiche)
-- **Dirección actual:** **San Martín 436, Campana** *(centro de Campana)*
-  - *Nota histórica (NO usar en videos):* Antes estuvieron en Castelli 321 (2024) y Jean Jaures 474 (abril 2025). Hoy es **San Martín 436**.
+- **Dirección de cocina (solo retiro previo pedido):** **San Martín 436, Campana** *(NO hay salón ni mostrador para caer a pedir en persona)*
+  - *Nota histórica (NO usar en videos):* Antes estuvieron en Castelli 321 (2024) y Jean Jaures 474 (abril 2025). Hoy la cocina está en **San Martín 436**.
 - **WhatsApp oficial actual:** **3489 336958** (`https://wa.me/5493489336958`)
   - *Nota histórica (NO usar):* En 2024–2025 figuraba `3489 651139`. El vigente en bio es `3489 336958`.
 - **Horarios de atención:** **Lunes a Domingos**
   - **Mediodía:** `11:00 a 15:00 hs`
   - **Noche / Bajón:** `19:00 a 00:30 hs`
-- **Modalidad:** Delivery y Take Away (retiro en local).
-- **Cara visible frente a cámara (Founder-Led):** **Alejandro** (dueño / cara principal de Buddhi Burgers).
+- **Modalidad (INNEGOCIABLE):** **Cocina cerrada (dark kitchen).** Todo pedido se hace **primero por WhatsApp (`3489 336958`)** y luego sale por **Delivery** o el cliente pasa por San Martín 436 y **retira de una sin esperar**. Evitar siempre invitar a ir a pedir en persona.
+- **Cara visible frente a cámara (Founder-Led):** **Alejandro** (dueño / cocinero principal de Buddhi Burgers).
 - **Paleta oficial PDF (`generar_hoja_2_paginas.py`):** `buddhi` (`#18181b` carbón, `#dc2626` rojo fuego, `#fbbf24` cheddar).
 
 ## Diferenciales Reales en Campana
