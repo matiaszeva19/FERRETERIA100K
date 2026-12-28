@@ -1,20 +1,30 @@
 {
-  "timestamp_utc": "2026-12-27T05:03:43Z",
-  "fecha_ar": "2026-12-27",
+  "timestamp_utc": "2026-12-28T05:37:58Z",
+  "fecha_ar": "2026-12-28",
   "clientes": {
     "indunor": {
       "ig": {
         "handle": "@indunorferreteria",
-        "followers": 2787,
+        "followers": 2822,
         "externalUrl": "https://indunor.mitiendanube.com",
         "posts": [
+          {
+            "fecha": "2026-12-26T23:02",
+            "shortCode": "DhbfItpRgl-",
+            "type": "Video",
+            "views": 3096,
+            "likes": 14,
+            "comments": 8,
+            "dur": 16.7,
+            "caption": "Si la bomba de la pileta no chupa bien, antes de renegar revisá la manguera: muchas veces "
+          },
           {
             "fecha": "2026-12-25T23:03",
             "shortCode": "DhY6cNxOMRA",
             "type": "Video",
-            "views": 4463,
-            "likes": 23,
-            "comments": 5,
+            "views": 4844,
+            "likes": 26,
+            "comments": 8,
             "dur": 15.5,
             "caption": "El error más común con el gel para pileta es sacarlo del envase: ahí se gasta rapidísimo. "
           },
@@ -22,9 +32,9 @@
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 39777,
-            "likes": 311,
-            "comments": 220,
+            "views": 42982,
+            "likes": 341,
+            "comments": 231,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -32,9 +42,9 @@
             "fecha": "2026-12-22T01:54",
             "shortCode": "DhO60jkPsx7",
             "type": "Video",
-            "views": 2301,
-            "likes": 25,
-            "comments": 14,
+            "views": 2374,
+            "likes": 26,
+            "comments": 16,
             "dur": 22.0,
             "caption": "Se acercan las Fiestas y si la bomba de la pileta no chupa bien, muchas veces el problema "
           },
@@ -42,7 +52,7 @@
             "fecha": "2026-12-20T00:35",
             "shortCode": "DhJoKFahExW",
             "type": "Video",
-            "views": 5530,
+            "views": 5665,
             "likes": 44,
             "comments": 1,
             "dur": 16.1,
@@ -52,8 +62,8 @@
             "fecha": "2026-12-20T00:34",
             "shortCode": "DhJoEe0OXe9",
             "type": "Video",
-            "views": 8651,
-            "likes": 88,
+            "views": 8916,
+            "likes": 91,
             "comments": 0,
             "dur": 15.5,
             "caption": "¿Te vas unos días por las Fiestas o te cansaste de estar pendiente del cloro todos los día"
@@ -62,8 +72,8 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 42589,
-            "likes": 249,
+            "views": 43152,
+            "likes": 252,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
@@ -72,7 +82,7 @@
             "fecha": "2026-12-18T14:20",
             "shortCode": "DhF9B9CME-O",
             "type": "Video",
-            "views": 2030,
+            "views": 2054,
             "likes": 38,
             "comments": 9,
             "dur": 24.6,
@@ -82,8 +92,8 @@
             "fecha": "2026-12-17T21:02",
             "shortCode": "DhEGK9gNkW1",
             "type": "Video",
-            "views": 133751,
-            "likes": 788,
+            "views": 135786,
+            "likes": 803,
             "comments": 68,
             "dur": 15.5,
             "caption": "Si llenaste la pileta, le pusiste cloro y el agua se puso marrón o verde al instante, NO l"
@@ -92,8 +102,8 @@
             "fecha": "2026-12-14T21:18",
             "shortCode": "Dg8ZsvqpiKY",
             "type": "Video",
-            "views": 37482,
-            "likes": 333,
+            "views": 38905,
+            "likes": 352,
             "comments": 19,
             "dur": 52.4,
             "caption": "Si le echás cloro todos los días y la pileta sigue verde, el problema casi seguro es el pH"
@@ -102,8 +112,8 @@
             "fecha": "2026-12-08T16:35",
             "shortCode": "DgsckdKhS5A",
             "type": "Video",
-            "views": 6498,
-            "likes": 41,
+            "views": 6613,
+            "likes": 43,
             "comments": 2,
             "dur": 23.1,
             "caption": "Venís a buscar el cloro de siempre y te llevás el producto de $6.000 que te deja la pileta"
@@ -117,16 +127,6 @@
             "comments": 0,
             "dur": 0.0,
             "caption": ""
-          },
-          {
-            "fecha": "2026-12-04T19:28",
-            "shortCode": "DgidICEhjQK",
-            "type": "Video",
-            "views": 7188,
-            "likes": 60,
-            "comments": 5,
-            "dur": 23.0,
-            "caption": "¿Llenaste la pileta, pusiste cloro y se puso verde o marrón? 👀 No la vacíes ni gastes en c"
           }
         ]
       },
@@ -136,9 +136,9 @@
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 39777,
-            "likes": 311,
-            "comments": 220,
+            "views": 42982,
+            "likes": 341,
+            "comments": 231,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -146,9 +146,9 @@
             "fecha": "2026-12-22T01:54",
             "shortCode": "DhO60jkPsx7",
             "type": "Video",
-            "views": 2301,
-            "likes": 25,
-            "comments": 14,
+            "views": 2374,
+            "likes": 26,
+            "comments": 16,
             "dur": 22.0,
             "caption": "Se acercan las Fiestas y si la bomba de la pileta no chupa bien, muchas veces el problema "
           },
@@ -156,7 +156,7 @@
             "fecha": "2026-12-20T00:35",
             "shortCode": "DhJoKFahExW",
             "type": "Video",
-            "views": 5530,
+            "views": 5665,
             "likes": 44,
             "comments": 1,
             "dur": 16.1,
@@ -166,8 +166,8 @@
             "fecha": "2026-12-20T00:34",
             "shortCode": "DhJoEe0OXe9",
             "type": "Video",
-            "views": 8651,
-            "likes": 88,
+            "views": 8916,
+            "likes": 91,
             "comments": 0,
             "dur": 15.5,
             "caption": "¿Te vas unos días por las Fiestas o te cansaste de estar pendiente del cloro todos los día"
@@ -176,21 +176,11 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 42589,
-            "likes": 249,
+            "views": 43152,
+            "likes": 252,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
-          },
-          {
-            "fecha": "2026-12-17T21:02",
-            "shortCode": "DhEGK9gNkW1",
-            "type": "Video",
-            "views": 133751,
-            "likes": 788,
-            "comments": 68,
-            "dur": 15.5,
-            "caption": "Si llenaste la pileta, le pusiste cloro y el agua se puso marrón o verde al instante, NO l"
           }
         ],
         "remixes": [
@@ -198,9 +188,9 @@
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 39777,
-            "likes": 311,
-            "comments": 220,
+            "views": 42982,
+            "likes": 341,
+            "comments": 231,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -208,21 +198,11 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 42589,
-            "likes": 249,
+            "views": 43152,
+            "likes": 252,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
-          },
-          {
-            "fecha": "2026-12-17T21:02",
-            "shortCode": "DhEGK9gNkW1",
-            "type": "Video",
-            "views": 133751,
-            "likes": 788,
-            "comments": 68,
-            "dur": 15.5,
-            "caption": "Si llenaste la pileta, le pusiste cloro y el agua se puso marrón o verde al instante, NO l"
           }
         ],
         "flops": []
@@ -231,15 +211,15 @@
     "chiche": {
       "ig": {
         "handle": "@chichefiambres",
-        "followers": 108,
+        "followers": 110,
         "externalUrl": "https://wa.link/udmuqd",
         "posts": [
           {
             "fecha": "2026-12-23T20:01",
             "shortCode": "DhTcBltyzpa",
             "type": "Video",
-            "views": 1954,
-            "likes": 33,
+            "views": 1961,
+            "likes": 34,
             "comments": 0,
             "dur": 19.7,
             "caption": "¿Ya sabés qué resolver hoy antes de las corridas del 24? En Chiche te armamos el sándwich "
@@ -248,8 +228,8 @@
             "fecha": "2026-12-23T00:55",
             "shortCode": "DhRY4TZIy6Q",
             "type": "Video",
-            "views": 2992,
-            "likes": 28,
+            "views": 3018,
+            "likes": 29,
             "comments": 2,
             "dur": 19.5,
             "caption": "Cuando el fiambre lleva días cortado en bandeja pierde sabor, pierde color y se seca. En C"
@@ -258,8 +238,8 @@
             "fecha": "2026-12-21T23:41",
             "shortCode": "DhOrk66x5je",
             "type": "Video",
-            "views": 2376,
-            "likes": 18,
+            "views": 2424,
+            "likes": 19,
             "comments": 1,
             "dur": 19.0,
             "caption": "¿En qué fiambrería de Campana pedís un sándwich y elegís hasta qué jamón querés que le pon"
@@ -268,8 +248,8 @@
             "fecha": "2026-12-20T00:43",
             "shortCode": "DhJpDbtxz8_",
             "type": "Video",
-            "views": 7310,
-            "likes": 103,
+            "views": 7343,
+            "likes": 105,
             "comments": 3,
             "dur": 23.7,
             "caption": "Si salís tarde de trabajar en Campana y cuando llegás ya cerraron todas las fiambrerías a "
@@ -278,7 +258,7 @@
             "fecha": "2026-12-18T09:23",
             "shortCode": "DhFbBEHtTPR",
             "type": "Video",
-            "views": 1807,
+            "views": 1812,
             "likes": 8,
             "comments": 0,
             "dur": 7.6,
@@ -288,7 +268,7 @@
             "fecha": "2026-12-18T00:40",
             "shortCode": "DhEfH2VtcDq",
             "type": "Video",
-            "views": 2490,
+            "views": 2519,
             "likes": 49,
             "comments": 0,
             "dur": 16.2,
@@ -298,8 +278,8 @@
             "fecha": "2026-12-16T11:31",
             "shortCode": "DhAgGuZRSci",
             "type": "Video",
-            "views": 1574,
-            "likes": 7,
+            "views": 1580,
+            "likes": 8,
             "comments": 0,
             "dur": 11.4,
             "caption": "Mirá cómo sale un sándwich hecho en el momento cuando se corta todo delante tuyo.\r \r Nada "
@@ -308,8 +288,8 @@
             "fecha": "2026-12-16T11:30",
             "shortCode": "DhAgAq1REWk",
             "type": "Video",
-            "views": 1644,
-            "likes": 13,
+            "views": 1651,
+            "likes": 14,
             "comments": 2,
             "dur": 8.5,
             "caption": "Guardate este dato para tu próxima pizza casera: si la muzzarella común no te convence, pr"
@@ -322,18 +302,18 @@
           {
             "fecha": "2026-12-23T20:22",
             "id": "7722597399436299526",
-            "views": 516,
-            "likes": 18,
+            "views": 586,
+            "likes": 21,
             "shares": 0,
-            "saves": 1,
+            "saves": 2,
             "dur": 18,
             "text": "Si hoy salís tarde de trabajar en Campana y pensás que ya cerró todo, en Chiche todavía ll"
           },
           {
             "fecha": "2026-12-23T20:21",
             "id": "7722597155097152769",
-            "views": 1496,
-            "likes": 47,
+            "views": 1566,
+            "likes": 51,
             "shares": 0,
             "saves": 5,
             "dur": 15,
@@ -342,8 +322,8 @@
           {
             "fecha": "2026-12-23T01:22",
             "id": "7722303684553526534",
-            "views": 3307,
-            "likes": 75,
+            "views": 3423,
+            "likes": 77,
             "shares": 0,
             "saves": 6,
             "dur": 18,
@@ -352,8 +332,8 @@
           {
             "fecha": "2026-12-23T01:21",
             "id": "7722303353019059457",
-            "views": 390,
-            "likes": 15,
+            "views": 406,
+            "likes": 16,
             "shares": 0,
             "saves": 0,
             "dur": 13,
@@ -362,8 +342,8 @@
           {
             "fecha": "2026-12-23T01:20",
             "id": "7722303250908597510",
-            "views": 2837,
-            "likes": 117,
+            "views": 2900,
+            "likes": 120,
             "shares": 0,
             "saves": 8,
             "dur": 19,
@@ -372,9 +352,9 @@
           {
             "fecha": "2026-12-21T23:32",
             "id": "7721904320878349569",
-            "views": 1484,
+            "views": 1512,
             "likes": 44,
-            "shares": 0,
+            "shares": 1,
             "saves": 3,
             "dur": 14,
             "text": "Guardate este dato para tu próxima pizza casera en Campana: si la muzzarella común no te c"
@@ -382,7 +362,7 @@
           {
             "fecha": "2026-12-21T23:32",
             "id": "7721904235222256914",
-            "views": 943,
+            "views": 954,
             "likes": 20,
             "shares": 0,
             "saves": 1,
@@ -392,8 +372,8 @@
           {
             "fecha": "2026-12-21T23:31",
             "id": "7721904032582749492",
-            "views": 736,
-            "likes": 31,
+            "views": 751,
+            "likes": 32,
             "shares": 0,
             "saves": 2,
             "dur": 15,
@@ -402,9 +382,9 @@
           {
             "fecha": "2026-12-20T01:35",
             "id": "7721193810448895233",
-            "views": 14300,
-            "likes": 255,
-            "shares": 15,
+            "views": 14500,
+            "likes": 257,
+            "shares": 16,
             "saves": 10,
             "dur": 19,
             "text": "¿En qué fiambrería de Campana pedís un sándwich y elegís hasta qué jamón querés que le pon"
@@ -412,7 +392,7 @@
           {
             "fecha": "2026-12-20T01:35",
             "id": "7721193737023524097",
-            "views": 1562,
+            "views": 1570,
             "likes": 41,
             "shares": 0,
             "saves": 2,
@@ -422,8 +402,8 @@
           {
             "fecha": "2026-12-20T01:34",
             "id": "7721193623039135028",
-            "views": 1245,
-            "likes": 49,
+            "views": 1261,
+            "likes": 51,
             "shares": 0,
             "saves": 2,
             "dur": 15,
@@ -432,7 +412,7 @@
           {
             "fecha": "2026-11-25T20:20",
             "id": "7712206607517601045",
-            "views": 1070,
+            "views": 1087,
             "likes": 25,
             "shares": 0,
             "saves": 1,
@@ -446,8 +426,8 @@
           {
             "fecha": "2026-12-23T01:22",
             "id": "7722303684553526534",
-            "views": 3307,
-            "likes": 75,
+            "views": 3423,
+            "likes": 77,
             "shares": 0,
             "saves": 6,
             "dur": 18,
@@ -456,8 +436,8 @@
           {
             "fecha": "2026-12-23T01:20",
             "id": "7722303250908597510",
-            "views": 2837,
-            "likes": 117,
+            "views": 2900,
+            "likes": 120,
             "shares": 0,
             "saves": 8,
             "dur": 19,
@@ -466,9 +446,9 @@
           {
             "fecha": "2026-12-20T01:35",
             "id": "7721193810448895233",
-            "views": 14300,
-            "likes": 255,
-            "shares": 15,
+            "views": 14500,
+            "likes": 257,
+            "shares": 16,
             "saves": 10,
             "dur": 19,
             "text": "¿En qué fiambrería de Campana pedís un sándwich y elegís hasta qué jamón querés que le pon"
@@ -478,18 +458,18 @@
           {
             "fecha": "2026-12-23T20:22",
             "id": "7722597399436299526",
-            "views": 516,
-            "likes": 18,
+            "views": 586,
+            "likes": 21,
             "shares": 0,
-            "saves": 1,
+            "saves": 2,
             "dur": 18,
             "text": "Si hoy salís tarde de trabajar en Campana y pensás que ya cerró todo, en Chiche todavía ll"
           },
           {
             "fecha": "2026-12-23T01:21",
             "id": "7722303353019059457",
-            "views": 390,
-            "likes": 15,
+            "views": 406,
+            "likes": 16,
             "shares": 0,
             "saves": 0,
             "dur": 13,
@@ -501,7 +481,7 @@
     "buddhi": {
       "ig": {
         "handle": "@buddhiburgers.ok",
-        "followers": 4610,
+        "followers": 4614,
         "externalUrl": null,
         "posts": [
           {
