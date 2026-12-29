@@ -1,19 +1,29 @@
 {
-  "timestamp_utc": "2026-12-28T05:37:58Z",
-  "fecha_ar": "2026-12-28",
+  "timestamp_utc": "2026-12-29T06:37:34Z",
+  "fecha_ar": "2026-12-29",
   "clientes": {
     "indunor": {
       "ig": {
         "handle": "@indunorferreteria",
-        "followers": 2822,
+        "followers": 2869,
         "externalUrl": "https://indunor.mitiendanube.com",
         "posts": [
+          {
+            "fecha": "2026-12-29T02:46",
+            "shortCode": "DhhCUbyPKpi",
+            "type": "Video",
+            "views": 350,
+            "likes": 6,
+            "comments": 1,
+            "dur": 30.9,
+            "caption": "Si querés mantener el agua de la pileta azulada y sin sarro sin renegar, mirá estos tres.\r"
+          },
           {
             "fecha": "2026-12-26T23:02",
             "shortCode": "DhbfItpRgl-",
             "type": "Video",
-            "views": 3096,
-            "likes": 14,
+            "views": 3221,
+            "likes": 16,
             "comments": 8,
             "dur": 16.7,
             "caption": "Si la bomba de la pileta no chupa bien, antes de renegar revisá la manguera: muchas veces "
@@ -22,9 +32,9 @@
             "fecha": "2026-12-25T23:03",
             "shortCode": "DhY6cNxOMRA",
             "type": "Video",
-            "views": 4844,
-            "likes": 26,
-            "comments": 8,
+            "views": 5128,
+            "likes": 31,
+            "comments": 10,
             "dur": 15.5,
             "caption": "El error más común con el gel para pileta es sacarlo del envase: ahí se gasta rapidísimo. "
           },
@@ -32,9 +42,9 @@
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 42982,
-            "likes": 341,
-            "comments": 231,
+            "views": 47341,
+            "likes": 373,
+            "comments": 255,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -42,7 +52,7 @@
             "fecha": "2026-12-22T01:54",
             "shortCode": "DhO60jkPsx7",
             "type": "Video",
-            "views": 2374,
+            "views": 2409,
             "likes": 26,
             "comments": 16,
             "dur": 22.0,
@@ -52,7 +62,7 @@
             "fecha": "2026-12-20T00:35",
             "shortCode": "DhJoKFahExW",
             "type": "Video",
-            "views": 5665,
+            "views": 5799,
             "likes": 44,
             "comments": 1,
             "dur": 16.1,
@@ -62,8 +72,8 @@
             "fecha": "2026-12-20T00:34",
             "shortCode": "DhJoEe0OXe9",
             "type": "Video",
-            "views": 8916,
-            "likes": 91,
+            "views": 9310,
+            "likes": 92,
             "comments": 0,
             "dur": 15.5,
             "caption": "¿Te vas unos días por las Fiestas o te cansaste de estar pendiente del cloro todos los día"
@@ -72,8 +82,8 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 43152,
-            "likes": 252,
+            "views": 43821,
+            "likes": 256,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
@@ -82,7 +92,7 @@
             "fecha": "2026-12-18T14:20",
             "shortCode": "DhF9B9CME-O",
             "type": "Video",
-            "views": 2054,
+            "views": 2078,
             "likes": 38,
             "comments": 9,
             "dur": 24.6,
@@ -92,9 +102,9 @@
             "fecha": "2026-12-17T21:02",
             "shortCode": "DhEGK9gNkW1",
             "type": "Video",
-            "views": 135786,
-            "likes": 803,
-            "comments": 68,
+            "views": 137343,
+            "likes": 814,
+            "comments": 69,
             "dur": 15.5,
             "caption": "Si llenaste la pileta, le pusiste cloro y el agua se puso marrón o verde al instante, NO l"
           },
@@ -102,8 +112,8 @@
             "fecha": "2026-12-14T21:18",
             "shortCode": "Dg8ZsvqpiKY",
             "type": "Video",
-            "views": 38905,
-            "likes": 352,
+            "views": 40013,
+            "likes": 361,
             "comments": 19,
             "dur": 52.4,
             "caption": "Si le echás cloro todos los días y la pileta sigue verde, el problema casi seguro es el pH"
@@ -112,33 +122,33 @@
             "fecha": "2026-12-08T16:35",
             "shortCode": "DgsckdKhS5A",
             "type": "Video",
-            "views": 6613,
-            "likes": 43,
+            "views": 6744,
+            "likes": 44,
             "comments": 2,
             "dur": 23.1,
             "caption": "Venís a buscar el cloro de siempre y te llevás el producto de $6.000 que te deja la pileta"
-          },
-          {
-            "fecha": "2026-12-07T02:07",
-            "shortCode": "DgoUc_1m0qo",
-            "type": "Image",
-            "views": 0,
-            "likes": 0,
-            "comments": 0,
-            "dur": 0.0,
-            "caption": ""
           }
         ]
       },
       "clasificacion": {
         "winners": [
           {
+            "fecha": "2026-12-25T23:03",
+            "shortCode": "DhY6cNxOMRA",
+            "type": "Video",
+            "views": 5128,
+            "likes": 31,
+            "comments": 10,
+            "dur": 15.5,
+            "caption": "El error más común con el gel para pileta es sacarlo del envase: ahí se gasta rapidísimo. "
+          },
+          {
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 42982,
-            "likes": 341,
-            "comments": 231,
+            "views": 47341,
+            "likes": 373,
+            "comments": 255,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -146,7 +156,7 @@
             "fecha": "2026-12-22T01:54",
             "shortCode": "DhO60jkPsx7",
             "type": "Video",
-            "views": 2374,
+            "views": 2409,
             "likes": 26,
             "comments": 16,
             "dur": 22.0,
@@ -156,7 +166,7 @@
             "fecha": "2026-12-20T00:35",
             "shortCode": "DhJoKFahExW",
             "type": "Video",
-            "views": 5665,
+            "views": 5799,
             "likes": 44,
             "comments": 1,
             "dur": 16.1,
@@ -166,8 +176,8 @@
             "fecha": "2026-12-20T00:34",
             "shortCode": "DhJoEe0OXe9",
             "type": "Video",
-            "views": 8916,
-            "likes": 91,
+            "views": 9310,
+            "likes": 92,
             "comments": 0,
             "dur": 15.5,
             "caption": "¿Te vas unos días por las Fiestas o te cansaste de estar pendiente del cloro todos los día"
@@ -176,8 +186,8 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 43152,
-            "likes": 252,
+            "views": 43821,
+            "likes": 256,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
@@ -188,9 +198,9 @@
             "fecha": "2026-12-22T01:55",
             "shortCode": "DhO65dysrNf",
             "type": "Video",
-            "views": 42982,
-            "likes": 341,
-            "comments": 231,
+            "views": 47341,
+            "likes": 373,
+            "comments": 255,
             "dur": 14.8,
             "caption": "Antes de seguir tirando clarificador si el agua se te puso marrón o verde, frená y mirá es"
           },
@@ -198,27 +208,38 @@
             "fecha": "2026-12-18T14:21",
             "shortCode": "DhF9IlSN9ZK",
             "type": "Video",
-            "views": 43152,
-            "likes": 252,
+            "views": 43821,
+            "likes": 256,
             "comments": 26,
             "dur": 16.4,
             "caption": "¿Cepillás la pileta, le pasás ácido, la pintás y el hongo negro vuelve a salir siempre en "
           }
         ],
-        "flops": []
+        "flops": [
+          {
+            "fecha": "2026-12-29T02:46",
+            "shortCode": "DhhCUbyPKpi",
+            "type": "Video",
+            "views": 350,
+            "likes": 6,
+            "comments": 1,
+            "dur": 30.9,
+            "caption": "Si querés mantener el agua de la pileta azulada y sin sarro sin renegar, mirá estos tres.\r"
+          }
+        ]
       }
     },
     "chiche": {
       "ig": {
         "handle": "@chichefiambres",
-        "followers": 110,
+        "followers": 113,
         "externalUrl": "https://wa.link/udmuqd",
         "posts": [
           {
             "fecha": "2026-12-23T20:01",
             "shortCode": "DhTcBltyzpa",
             "type": "Video",
-            "views": 1961,
+            "views": 1978,
             "likes": 34,
             "comments": 0,
             "dur": 19.7,
@@ -228,8 +249,8 @@
             "fecha": "2026-12-23T00:55",
             "shortCode": "DhRY4TZIy6Q",
             "type": "Video",
-            "views": 3018,
-            "likes": 29,
+            "views": 3040,
+            "likes": 30,
             "comments": 2,
             "dur": 19.5,
             "caption": "Cuando el fiambre lleva días cortado en bandeja pierde sabor, pierde color y se seca. En C"
@@ -238,8 +259,8 @@
             "fecha": "2026-12-21T23:41",
             "shortCode": "DhOrk66x5je",
             "type": "Video",
-            "views": 2424,
-            "likes": 19,
+            "views": 2470,
+            "likes": 21,
             "comments": 1,
             "dur": 19.0,
             "caption": "¿En qué fiambrería de Campana pedís un sándwich y elegís hasta qué jamón querés que le pon"
@@ -248,7 +269,7 @@
             "fecha": "2026-12-20T00:43",
             "shortCode": "DhJpDbtxz8_",
             "type": "Video",
-            "views": 7343,
+            "views": 7423,
             "likes": 105,
             "comments": 3,
             "dur": 23.7,
@@ -258,7 +279,7 @@
             "fecha": "2026-12-18T09:23",
             "shortCode": "DhFbBEHtTPR",
             "type": "Video",
-            "views": 1812,
+            "views": 1817,
             "likes": 8,
             "comments": 0,
             "dur": 7.6,
@@ -268,7 +289,7 @@
             "fecha": "2026-12-18T00:40",
             "shortCode": "DhEfH2VtcDq",
             "type": "Video",
-            "views": 2519,
+            "views": 2529,
             "likes": 49,
             "comments": 0,
             "dur": 16.2,
@@ -278,7 +299,7 @@
             "fecha": "2026-12-16T11:31",
             "shortCode": "DhAgGuZRSci",
             "type": "Video",
-            "views": 1580,
+            "views": 1584,
             "likes": 8,
             "comments": 0,
             "dur": 11.4,
@@ -288,7 +309,7 @@
             "fecha": "2026-12-16T11:30",
             "shortCode": "DhAgAq1REWk",
             "type": "Video",
-            "views": 1651,
+            "views": 1662,
             "likes": 14,
             "comments": 2,
             "dur": 8.5,
@@ -300,10 +321,40 @@
         "handle": "@chichefiambres",
         "videos": [
           {
+            "fecha": "2026-12-29T03:32",
+            "id": "7724563650509425972",
+            "views": 3191,
+            "likes": 95,
+            "shares": 0,
+            "saves": 2,
+            "dur": 32,
+            "text": "Si solo necesitás 100 o 150 gramos de fiambre, no hace falta que pagues de más por una ban"
+          },
+          {
+            "fecha": "2026-12-29T03:31",
+            "id": "7724563517839346996",
+            "views": 135,
+            "likes": 8,
+            "shares": 0,
+            "saves": 1,
+            "dur": 32,
+            "text": "¿Tenés juntada este Fin de Año en Campana y no querés dar vueltas por cinco lugares distin"
+          },
+          {
+            "fecha": "2026-12-29T03:31",
+            "id": "7724563299060223233",
+            "views": 61,
+            "likes": 5,
+            "shares": 0,
+            "saves": 0,
+            "dur": 28,
+            "text": "Si ya estás armando la picada de Año Nuevo en Campana, mirá los quesos que tenemos cortado"
+          },
+          {
             "fecha": "2026-12-23T20:22",
             "id": "7722597399436299526",
-            "views": 586,
-            "likes": 21,
+            "views": 637,
+            "likes": 23,
             "shares": 0,
             "saves": 2,
             "dur": 18,
@@ -312,8 +363,8 @@
           {
             "fecha": "2026-12-23T20:21",
             "id": "7722597155097152769",
-            "views": 1566,
-            "likes": 51,
+            "views": 1617,
+            "likes": 53,
             "shares": 0,
             "saves": 5,
             "dur": 15,
@@ -322,18 +373,18 @@
           {
             "fecha": "2026-12-23T01:22",
             "id": "7722303684553526534",
-            "views": 3423,
-            "likes": 77,
+            "views": 3539,
+            "likes": 81,
             "shares": 0,
-            "saves": 6,
+            "saves": 7,
             "dur": 18,
             "text": "Con las corridas de diciembre en Campana salís tarde y ya cerraron casi todos. En Chiche s"
           },
           {
             "fecha": "2026-12-23T01:21",
             "id": "7722303353019059457",
-            "views": 406,
-            "likes": 16,
+            "views": 424,
+            "likes": 17,
             "shares": 0,
             "saves": 0,
             "dur": 13,
@@ -342,8 +393,8 @@
           {
             "fecha": "2026-12-23T01:20",
             "id": "7722303250908597510",
-            "views": 2900,
-            "likes": 120,
+            "views": 2942,
+            "likes": 121,
             "shares": 0,
             "saves": 8,
             "dur": 19,
@@ -352,7 +403,7 @@
           {
             "fecha": "2026-12-21T23:32",
             "id": "7721904320878349569",
-            "views": 1512,
+            "views": 1525,
             "likes": 44,
             "shares": 1,
             "saves": 3,
@@ -362,9 +413,9 @@
           {
             "fecha": "2026-12-21T23:32",
             "id": "7721904235222256914",
-            "views": 954,
+            "views": 989,
             "likes": 20,
-            "shares": 0,
+            "shares": 1,
             "saves": 1,
             "dur": 15,
             "text": "Debate serio a días de Navidad en Campana: en tu mesa del 24, ¿pan dulce con frutas, con c"
@@ -372,47 +423,17 @@
           {
             "fecha": "2026-12-21T23:31",
             "id": "7721904032582749492",
-            "views": 751,
-            "likes": 32,
+            "views": 765,
+            "likes": 33,
             "shares": 0,
             "saves": 2,
             "dur": 15,
             "text": "Con este calor y las corridas de diciembre, ni se te ocurra ponerte a amasar. Pasá por Chi"
           },
           {
-            "fecha": "2026-12-20T01:35",
-            "id": "7721193810448895233",
-            "views": 14500,
-            "likes": 257,
-            "shares": 16,
-            "saves": 10,
-            "dur": 19,
-            "text": "¿En qué fiambrería de Campana pedís un sándwich y elegís hasta qué jamón querés que le pon"
-          },
-          {
-            "fecha": "2026-12-20T01:35",
-            "id": "7721193737023524097",
-            "views": 1570,
-            "likes": 41,
-            "shares": 0,
-            "saves": 2,
-            "dur": 9,
-            "text": "Salame, queso, jamón, bondiola… vos elegís exactamente con qué fiambre querés tu sándwich "
-          },
-          {
-            "fecha": "2026-12-20T01:34",
-            "id": "7721193623039135028",
-            "views": 1261,
-            "likes": 51,
-            "shares": 0,
-            "saves": 2,
-            "dur": 15,
-            "text": "Basta de comprar sándwiches envasados, aplastados y secos que llevan días en heladera.    "
-          },
-          {
             "fecha": "2026-11-25T20:20",
             "id": "7712206607517601045",
-            "views": 1087,
+            "views": 1110,
             "likes": 25,
             "shares": 0,
             "saves": 1,
@@ -424,42 +445,62 @@
       "clasificacion_tt": {
         "winners": [
           {
+            "fecha": "2026-12-29T03:32",
+            "id": "7724563650509425972",
+            "views": 3191,
+            "likes": 95,
+            "shares": 0,
+            "saves": 2,
+            "dur": 32,
+            "text": "Si solo necesitás 100 o 150 gramos de fiambre, no hace falta que pagues de más por una ban"
+          },
+          {
             "fecha": "2026-12-23T01:22",
             "id": "7722303684553526534",
-            "views": 3423,
-            "likes": 77,
+            "views": 3539,
+            "likes": 81,
             "shares": 0,
-            "saves": 6,
+            "saves": 7,
             "dur": 18,
             "text": "Con las corridas de diciembre en Campana salís tarde y ya cerraron casi todos. En Chiche s"
           },
           {
             "fecha": "2026-12-23T01:20",
             "id": "7722303250908597510",
-            "views": 2900,
-            "likes": 120,
+            "views": 2942,
+            "likes": 121,
             "shares": 0,
             "saves": 8,
             "dur": 19,
             "text": "En Chiche te armamos el sándwich en el momento y elegís hasta qué jamón querés que le pong"
-          },
-          {
-            "fecha": "2026-12-20T01:35",
-            "id": "7721193810448895233",
-            "views": 14500,
-            "likes": 257,
-            "shares": 16,
-            "saves": 10,
-            "dur": 19,
-            "text": "¿En qué fiambrería de Campana pedís un sándwich y elegís hasta qué jamón querés que le pon"
           }
         ],
         "flops": [
           {
+            "fecha": "2026-12-29T03:31",
+            "id": "7724563517839346996",
+            "views": 135,
+            "likes": 8,
+            "shares": 0,
+            "saves": 1,
+            "dur": 32,
+            "text": "¿Tenés juntada este Fin de Año en Campana y no querés dar vueltas por cinco lugares distin"
+          },
+          {
+            "fecha": "2026-12-29T03:31",
+            "id": "7724563299060223233",
+            "views": 61,
+            "likes": 5,
+            "shares": 0,
+            "saves": 0,
+            "dur": 28,
+            "text": "Si ya estás armando la picada de Año Nuevo en Campana, mirá los quesos que tenemos cortado"
+          },
+          {
             "fecha": "2026-12-23T20:22",
             "id": "7722597399436299526",
-            "views": 586,
-            "likes": 21,
+            "views": 637,
+            "likes": 23,
             "shares": 0,
             "saves": 2,
             "dur": 18,
@@ -468,8 +509,8 @@
           {
             "fecha": "2026-12-23T01:21",
             "id": "7722303353019059457",
-            "views": 406,
-            "likes": 16,
+            "views": 424,
+            "likes": 17,
             "shares": 0,
             "saves": 0,
             "dur": 13,
@@ -481,7 +522,7 @@
     "buddhi": {
       "ig": {
         "handle": "@buddhiburgers.ok",
-        "followers": 4614,
+        "followers": 4611,
         "externalUrl": null,
         "posts": [
           {
