@@ -119,13 +119,11 @@ Los videos de Indunor que más pegan funcionan porque se sienten REALES y de mos
   3. Confirmá Hook EN EL MEDIO (Y ~ 45–48%) y Safe Zones (X: 7–82%, Y: 16–74%).
 
 ====================================================================
-8. MODO RÁPIDO OBLIGATORIO — ≤5 MINUTOS POR VIDEO (REGLA 29/12)
+8. ESTÁNDAR PULIDO OBLIGATORIO — CERO CARAS TAPADAS Y CERO TEXTO ESTÁTICO
 ====================================================================
-Para cumplir el estándar de **5 minutos por video** con igual o mejor calidad:
-1. **Plantilla fija reutilizable:** Guardar 1 sola vez la plantilla con Inter Tight + Poppins Bold + píldora de vidrio + Safe Zones + pista de música. No rediseñar ni recalcular estilos en cada video: solo cambiar texto, color plano (#FF8A3D / #7DD3FC / #FDE047) y crudo.
-2. **Transcripción cacheada (1 sola vez):** Extraer audio 16kHz mono y transcribir una única vez con `faster-whisper` (`small`/`base`, `int8`, `vad_filter=True`) guardando `words.json`. Si ya existe `words.json`, reutilizarlo.
-3. **Cortes en una pasada:** Detectar bloopers/silencios >0.6s desde `words.json` y aplicar los cortes de una sola vez con +0.35s–0.50s de respiro (no re-editar en loop).
-4. **Capas livianas y rápidas (prohibido blur full-res lento en Python):** Si generás overlay alfa, hacer el halo/sombra a mitad o cuarto de resolución y escalar, o usar directamente las sombras/textos nativos livianos de CapCut.
-5. **Sin exportación innecesaria:** Entregar el Proyecto Editable listo en CapCut (0 minutos perdidos exportando MP4 que Matías todavía no aprobó).
-6. **QA exprés en 30 seg:** Revisar únicamente 4 frames clave (hook `0–3s`, píldora `~4s`, corte principal, cierre) + lectura rápida de nombres de marca.
+Se DESCARTA la edición rápida/apurada. Priorizar acabado pulido real:
+1. **Detección de rostro y producto (OBLIGATORIO):** Antes de posicionar cada bloque de subtítulos, revisá visualmente el frame de entrada, medio y salida de ese tramo (y/o detección de rostro). **PROHIBIDO** que una sola letra toque la cara/ojos/boca de Dayana, de un cliente o la etiqueta principal del producto.
+2. **Prohibido texto estático largo:** Ningún bloque de subtítulo puede quedarse clavado en pantalla más de **`2.6 segundos`**. Si una frase dura `4–6s`, dividila en **2 bloques cortos (`1.6s–2.4s`)** con cambio de posición o recorte limpio hacia el siguiente espacio libre del plano.
+3. **Revisión visual obligatoria en cada cambio de plano:** Cada vez que el plano cambia (o Dayana se mueve / acerca un producto), recalcular la posición dentro de la caja segura (`X: 7%–82%`, `Y: 16%–74%`).
+4. **Calidad de capas y audio sin atajos:** Halo radial invisible suave + sombra difusa bien terminada + música real de `MUSICA_FONDO` (`15%–22%` parejita) + ticks sutiles sincronizados al milisegundo (`-20 dB` palabra grande / `-26 dB` chicas).
 ```
