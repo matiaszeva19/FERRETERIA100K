@@ -59,38 +59,54 @@ Tu trabajo es editar crudos reales de mostrador (donde habla Dayana) con acabado
   · CERO cajas de color chillonas detrás de los subtítulos.
   · CERO barras o degradados negros oscuros tapando arriba o abajo del video.
   · CERO arcoíris de colores ni emojis random.
-- LEGIBILIDAD: Solo una sombra difusa suave detrás de las letras (blur ~16 px en 1080p, opacidad ~68%, color #080A0E, offset Y +4 px) — subir un poco la sombra si las palabras caen sobre fondo claro/calle.
-- PÍLDORA TRANSPARENTE DEL LOCAL (del segundo ~3.2s al ~6.5s):
+- LEGIBILIDAD: Halo oscuro radial casi invisible detrás de cada bloque activo (negro ~22–28%, blur ancho) + sombra difusa suave detrás de las letras (blur ~16 px en 1080p, opacidad ~68%, color #080A0E, offset Y +4 px). Se lee perfecto sobre luz de calle sin poner barras negras ni sentirse "editado".
+- PÍLDORA TRANSPARENTE DEL LOCAL (del segundo ~3.2s al ~6.5s — 1 sola vez):
   · Píldora delgada de vidrio transparente (fondo negro ~35% con blur de fondo) y BORDE FINO blanco de 2 px (rgba(255,255,255,0.52)). Sin puntitos ni íconos.
   · Línea 1 (Inter Tight SemiBold ~28 px en 1080p, blanco): Indunor Ferretería
   · Línea 2 (Inter Tight Regular ~21 px en 1080p, blanco 82%): San Martín 468 · Campana
   · Animación: entra deslizándose suave desde el costado izquierdo (ease-out ~0.35s) ESTRICTAMENTE DENTRO de la caja segura en X = 7%, Y ~ 69% (la base queda arriba de 74% para NO tocar usuario ni descripción).
 
 ====================================================================
-5. MOVIMIENTO PALABRA POR PALABRA + TICK CORTITO
+5. BALANCE "MOSTRADOR REAL + PULIDO INVISIBLE" (CLAVE ANTI-ANUNCIO)
+====================================================================
+Los videos de Indunor que más pegan funcionan porque se sienten REALES y de mostrador, no publicidades megaproducidas. Aplicar siempre este balance:
+- SÍ QUEDAN (suman claridad sin perder naturalidad):
+  · Tipografía dual-font @geroparrado limpia y grande (~3x) dentro de Safe Zones.
+  · Halo oscuro radial invisible detrás de la frase cuando el fondo es claro.
+  · 1 sola píldora sobria del local en el medio (3.2s -> 6.5s).
+  · Tomas corridas y respiro humano real (+0.35s a +0.50s en cada corte).
+  · Música real de MUSICA_FONDO continua y suave (15%–22% parejita).
+- NO AGREGAR (evitar sensación de "video megaproducido / flyer / IA"):
+  · NO usar zoom punch mecánico en 0:00 (dejar el arranque natural de cámara).
+  · NO meter badges ni carteles extra arriba del hook (evitar "SOLO 10 CUPOS" etc. en cada video; solo el Hook limpio en el Medio).
+  · NO forzar flash B-roll al inicio si Dayana ya arranca bien con el producto/acción en mano.
+  · NO hacer ducking agresivo de música.
+  · NO agregar píldora de cierre CTA en videos de NO VENDER / mostrador (reservarla únicamente si es promo directa de tienda online).
+
+====================================================================
+6. MOVIMIENTO PALABRA POR PALABRA + TICK SUTIL
 ====================================================================
 - Sincronizá CADA PALABRA con su timestamp exacto de audio (transcripción word-level).
 - PALABRAS CHICAS (arriba):
   · Cada palabra aparece DE GOLPE (sin fade-in lento desde 0% de opacidad), arrancando +20 px corrida a la derecha (en 1080p; +14 px en 720p) y al 98% de escala, y frena despacio hasta su lugar exacto (curva ease-out, duración ~0.24s).
 - PALABRA GRANDE (abajo):
   · Cada palabra aparece DE GOLPE, arrancando +20 px más abajo (en 1080p; +14 px en 720p) y al 98% de escala, y sube frenando despacio hasta su lugar exacto (curva ease-out, duración ~0.26s).
-- AUDIO DE TICK (DATO CLAVE):
-  · CADA PALABRA, al aparecer, dispara un tick digital/suave ultra corto (~10–12 ms, seco y limpio).
-  · Volumen sutil que acompaña la voz sin taparla ni cansar (aprox. -22 dB en palabras chicas y -17 dB en palabras grandes). CERO ASMR.
+- AUDIO DE TICK (MUY SUTIL PARA NO SONAR ARTIFICIAL):
+  · Tick digital/suave ultra corto (~10–12 ms, limpio) SOLO en la palabra grande clave (-20 dB aprox.) o extremadamente bajo en palabras chicas (-26 dB) para acompañar sin cansar ni sonar sobre-editado. CERO ASMR.
 - NOTA TÉCNICA DE IMPLEMENTACIÓN:
   · Si CapCut nativo no te permite animar keyframe word-by-word con blur de píldora + tick exacto al milisegundo desde draft_content.json, generá una capa de subtítulos/píldora con canal alfa (ProRes 4444 / WebM RGBA o renderizado compuesto) + pista WAV de ticks sincronizada y montala como capa editable en el proyecto de CapCut junto con el crudo original y la música.
 
 ====================================================================
-6. RITMO HUMANO, AUDIO, REGLAS INDUNOR Y ENTREGABLE
+7. RITMO HUMANO, AUDIO, REGLAS INDUNOR Y ENTREGABLE
 ====================================================================
 - TOMAS CORRIDAS (CERO PICADILLO IA):
   · Usá 1 sola toma continua (o máximo 2 cortes limpios en silencios reales) con +0.5s de margen antes y después de cada frase.
   · PROHIBIDO cortar palabras sin terminar o dejar ideas incompletas.
   · Todo video debe tener idea completa: Problema real -> Producto en mano -> Destino claro (San Martín 468 / Tiendanube / palabra clave).
   · Zooms sutiles (105%–108%) SOLO al mostrar el producto o cambiar de idea (nunca mecánicos cada 2s).
-- SOLO HABLA NORMA: Cortá o muteá cualquier "Ya", indicación o voz de Matías detrás de cámara.
+- SOLO HABLA DAYANA (salvo escenas reales de mostrador con cliente): Cortá o muteá cualquier "Ya", indicación o voz de Matías detrás de cámara.
 - AUDIO Y MÚSICA:
-  · Música de carpeta MUSICA_FONDO audible y equilibrada al 15%–25% (-16 a -12 dB) sin tapar la voz.
+  · Música de carpeta MUSICA_FONDO audible y equilibrada al 15%–22% (-16 a -12 dB) sin tapar la voz.
   · OMITIR SIEMPRE (no tocar ni activar): Estabilización, Extraer audio, Mejorar voz y Reducir ruido.
 - CERO VIDEOS REPETIDOS: Prohibido reciclar el mismo crudo sin cambiar nada cambiando solo el texto del hook. Toda variante/remix debe cambiar tramo/corte, encuadre inicial (0–3s) y ángulo, o usar otra toma.
 - CALIDAD Y ENTREGA:
