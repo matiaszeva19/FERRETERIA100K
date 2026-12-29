@@ -7,6 +7,7 @@
 - **Instagram:** `@indunorferreteria` (`1.461 seguidores` al 19/11/2026 — 249 publicaciones).
 - **Ubicación y horarios:** **San Martín 468, Campana**, Prov. de Buenos Aires (entre Jean Jaurès y Estrada). Horario: Lun a Vie 08:30–18:00, Sáb 08:30–13:00.
 - **Web y contacto:** `www.indunorferreteria.com.ar` · Facebook `Indunor ferreteria Campana` (5.4K+ seguidores) · Google Maps: 205 reseñas · **WhatsApp oficial para redes (confirmado):** `+54 9 3489 31-3131` (`wa.me/5493489313131`).
+- **Personas en local (confirmado 29/12):** **Dayana** es la clienta/dueña que habla en cámara; **Norma** es la ayudante.
 - **Público real observado en mostrador:** **25 a 65 años, mayoría hombres** (talleres, herreros, contratistas, albañiles, dueños de casa/quinta).
 - **Prioridad inmediata de contenido:** Arrancar fuerte con **productos de pileta** (duda #1 repetida en mostrador + temporada noviembre), seguido de **línea Lüsqtoff**, herramientas y **combos promocionales**.
 - **Nota para Bio de Instagram y Contenido:** El negocio tiene venta mayorista y minorista a nivel general, **PERO NO todos los productos se venden al por mayor** (solo productos específicos tienen venta mayorista y aún no está relevado cuáles son). **Regla estricta:** No poner en videos ni posts individuales que un producto se vende "por mayor y menor" sin antes confirmar si ese ítem específico aplica a mayorista.
