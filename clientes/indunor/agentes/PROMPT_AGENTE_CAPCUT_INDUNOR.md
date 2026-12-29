@@ -110,11 +110,22 @@ Los videos de Indunor que más pegan funcionan porque se sienten REALES y de mos
   · OMITIR SIEMPRE (no tocar ni activar): Estabilización, Extraer audio, Mejorar voz y Reducir ruido.
 - CERO VIDEOS REPETIDOS: Prohibido reciclar el mismo crudo sin cambiar nada cambiando solo el texto del hook. Toda variante/remix debe cambiar tramo/corte, encuadre inicial (0–3s) y ángulo, o usar otra toma.
 - CALIDAD Y ENTREGA:
-  · Trabajar SIEMPRE sobre el crudo original nativo de Google Drive.
-  · Guardar Proyecto Editable en CapCut + Exportar MP4 final en 1080x1920, 30 fps, Bitrate Alto dentro de COLA_CAPCUT/LISTOS_PARA_REVISAR/.
-  · Si recibís una orden REVISION desde COLA_CAPCUT/APROBADOS/, ajustá el proyecto editable y re-exportá como _v2.mp4.
-- QA OBLIGATORIO 1 POR 1 ANTES DE EXPORTAR:
-  1. Verificá a oído y vista todas las marcas: MAK Power Ion, MAK 60/G, MAK Power Floc, MAK Killer, MAK Power 6, MAK Oxi Power, Lüsqtoff, San Martín 468.
+  · Trabajar SIEMPRE sobre el crudo original nativo de Google Drive (proyecto 1080x1920, 30 fps).
+  · Por defecto: guardar **SOLO el Proyecto Editable en CapCut** (NO exportar MP4 salvo que Matías lo pida explícitamente).
+  · Si recibís una orden REVISION desde COLA_CAPCUT/APROBADOS/, ajustá el proyecto editable y re-exportá solo si se solicita.
+- QA OBLIGATORIO 1 POR 1 (RÁPIDO):
+  1. Verificá a oído y vista todas las marcas: MAK Power Ion, MAK 60/G, MAK Power Floc, MAK Killer, MAK Power 6, MAK Oxi Power, Lüsqtoff, Bosch, ESAB, KLD, San Martín 468.
   2. Confirmá 0 palabras cortadas, 0 silencios muertos en 0:00–0:00.5, 0 errores ortográficos y 0 subtítulos tapando la cara o el producto.
-  3. Confirmá que el Hook esté EN EL MEDIO (Y ~ 45–48%) y que los subtítulos cambien de posición dinámicamente según el espacio libre.
+  3. Confirmá Hook EN EL MEDIO (Y ~ 45–48%) y Safe Zones (X: 7–82%, Y: 16–74%).
+
+====================================================================
+8. MODO RÁPIDO OBLIGATORIO — ≤5 MINUTOS POR VIDEO (REGLA 29/12)
+====================================================================
+Para cumplir el estándar de **5 minutos por video** con igual o mejor calidad:
+1. **Plantilla fija reutilizable:** Guardar 1 sola vez la plantilla con Inter Tight + Poppins Bold + píldora de vidrio + Safe Zones + pista de música. No rediseñar ni recalcular estilos en cada video: solo cambiar texto, color plano (#FF8A3D / #7DD3FC / #FDE047) y crudo.
+2. **Transcripción cacheada (1 sola vez):** Extraer audio 16kHz mono y transcribir una única vez con `faster-whisper` (`small`/`base`, `int8`, `vad_filter=True`) guardando `words.json`. Si ya existe `words.json`, reutilizarlo.
+3. **Cortes en una pasada:** Detectar bloopers/silencios >0.6s desde `words.json` y aplicar los cortes de una sola vez con +0.35s–0.50s de respiro (no re-editar en loop).
+4. **Capas livianas y rápidas (prohibido blur full-res lento en Python):** Si generás overlay alfa, hacer el halo/sombra a mitad o cuarto de resolución y escalar, o usar directamente las sombras/textos nativos livianos de CapCut.
+5. **Sin exportación innecesaria:** Entregar el Proyecto Editable listo en CapCut (0 minutos perdidos exportando MP4 que Matías todavía no aprobó).
+6. **QA exprés en 30 seg:** Revisar únicamente 4 frames clave (hook `0–3s`, píldora `~4s`, corte principal, cierre) + lectura rápida de nombres de marca.
 ```
