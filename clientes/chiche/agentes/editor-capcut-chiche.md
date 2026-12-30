@@ -18,9 +18,10 @@ Convertir los crudos de Google Drive (`CHICHE/Semana X`) en **Proyectos Editable
   - **NO usar micro-clips mudos** (descartados por Matías).
 
 ## 3. Estándar Técnico en CapCut (Chiche — Estilo Original + Mejoras de Edición 28/12)
-1. **Estilo Visual (SE MANTIENE EL ESTILO ACTUAL DE CHICHE — NO cambiar a `@geroparrado`):**
-   - **Gancho de Texto (`0:00–0:03+`):** Separado de los subtítulos, en zona superior-media segura (Safe Zones IG/TikTok). Máximo **2 líneas**, `3–5 palabras` por línea, **sin signos de puntuación** (`¿?¡!.,`), **sin palabras de transición** (*porque, además, aunque*), mínimo **3 segundos en pantalla**. Tipografía clara, legible y cálida de barrio (ej. **Montserrat Bold** / **Proxima Nova Bold**, blanca con sombra/contorno suave o caja limpia de buen contraste).
-   - **Subtítulos:** Estilo clásico, limpio y legible que ya viene funcionando en Chiche (blancos con sombra suave o resalte sutil en palabra clave, 1–2 líneas cortas, sin sobrecargar el mostrador ni tapar el corte de fiambre o la cara de Cristina). **Sin ticks digitales ni estética editorial/tech.**
+1. **Estilo Visual — Vuelta a `Bebas Neue` (confirmado por Matías 30/12 — NO cambiar a estilo Indunor ni `@geroparrado`):**
+   - **Tipografía oficial restaurada:** **`Bebas Neue`** (en **MAYÚSCULAS**, condensada, limpia y de alto impacto de barrio — tal como la edición anterior que Matías confirmó volver a usar en Chiche).
+   - **Gancho de Texto (`0:00–0:03+`):** Separado de los subtítulos, en zona superior-media segura (Safe Zones IG/TikTok). Máximo **2 líneas**, `3–5 palabras` por línea, **sin signos de puntuación** (`¿?¡!.,`), **sin palabras de transición** (*porque, además, aunque*), mínimo **3 segundos en pantalla**. `Bebas Neue` blanca con sombra/contorno negro limpio o caja de contraste sutil.
+   - **Subtítulos:** Edición anterior con **`Bebas Neue`** (blancos con contorno/sombra limpia o resalte sutil en palabra clave, `1–2 líneas` cortas, sin sobrecargar el mostrador ni tapar el corte de fiambre o la cara de Cristina). **Usar siempre el crudo original completo (`source_timerange`, sin pre-recortar con `ffmpeg`). Sin ticks digitales ni estética editorial/tech.**
 2. **Cortes Milimétricos y Tomas Corridas (CERO picadillo IA):**
    - Transcribir palabra por palabra antes de cortar.
    - Eliminar al milímetro **tomas falsas, repeticiones fallidas, silencios muertos (`>0.6s`), charlas detrás de cámara** y cualquier voz de Matías.
