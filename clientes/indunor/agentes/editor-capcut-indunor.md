@@ -13,11 +13,12 @@ Convertir los crudos de Google Drive (`INDUNOR/Semana X`) o las piezas aprobadas
 
 ## 3. Estándar Técnico en CapCut (Indunor — Actualizado 30/12/2026)
 1. **Corte seco y duración:** `18–24s` (explicación de mostrador, tope `26s`) o `8–14s` (micro-tip directo). Cero aire muerto en `0:00–0:00.5`.
-2. **Gancho de Texto (`0:00–0:02.5`) — ESTÁNDAR `+3.500` VISTAS (OBLIGATORIO):**
-   - **MAYÚSCULAS obligatorias**, tipografía **bold grande** (**Montserrat Bold** / **Anton** / **Proxima Nova Bold**) en la **zona superior segura** (`y ≈ 18%–28%`, sin tapar cara ni invadir barra superior).
-   - **Alto contraste amarillo (`#FDE047`) y blanco (`#FFFFFF`)** con sombra/contorno limpio para leerse en **menos de `1 segundo`** sobre el fondo cargado de la ferretería.
-   - Máximo **2 líneas**, **sin signos de puntuación** (`¿?¡!.,`).
-   - **PROHIBIDO:** Títulos chicos en minúsculas que se pierden con las estanterías de fondo.
+2. **Gancho de Texto (`0:00–0:02.5`) — ESTÁNDAR VISUAL EXACTO (Captura `30/12`):**
+   - **2 líneas centradas, MAYÚSCULAS**, tipografía **`Montserrat ExtraBold` / `Black`** (fallback: `Proxima Nova ExtraBold`).
+   - **Línea 1:** amarillo sólido brillante **`#FFD400`** · **Línea 2:** blanco puro **`#FFFFFF`**.
+   - **Trazo/borde negro fino-medio limpio (`#000000`) + sombra suave negra** (sin caja pesada de fondo).
+   - Ubicación: **zona superior segura arriba de la cabeza de Dayana** (`Y ≈ 10%–20%`, sin tocar barra superior ni cara).
+   - **Sin signos de puntuación** (`¿?¡!.,`). **PROHIBIDO:** títulos chicos en minúsculas que se pierden con las estanterías.
    - **Encuadre (`frame 0`):** **Producto real en primer plano sobre el mostrador desde el frame 0** (*show while you tell*).
 3. **Temperatura de Tráfico y Regla del Pivote (30/12/2026):**
    - En **Reels de prueba (tráfico frío)** está **PROHIBIDO** abrir con envíos, tienda web, promos, aniversarios o ubicación (`5–419v`). Solo dolor urgente, error que cuesta plata, comparativa o contrarian honesto (`3.300–5.290v` / `516v`).
@@ -25,12 +26,16 @@ Convertir los crudos de Google Drive (`INDUNOR/Semana X`) o las piezas aprobadas
 4. **Edición NO Destructiva + Orden Obligatorio (Cero Desincronización · Cero Tomas Falsas):**
    - **PROHIBIDO pre-recortar con `ffmpeg`:** importar siempre el **archivo crudo original completo** de Drive y recortar adentro de la línea de tiempo de CapCut con `source_timerange` (para poder estirar o ajustar cualquier toma).
    - **Paso 1:** Cortar primero en timeline (`+0.35s–0.50s` de respiro humano, 1 toma continua o cortes limpios en silencios reales).
-   - **Paso 2:** Exportar temporalmente el audio **YA CORTADO** a `audio_limpio.wav` y correr Whisper (`word_timestamps=True`) **sobre ese audio ya cortado**.
-   - **Paso 3:** Verificar `0` tomas falsas, `0` palabras cortadas y `0` voces de Matías antes de subtitular.
-5. **Subtítulos Limpios y Nativos de CapCut:**
+   - **Paso 2:** Generar subtítulos sobre la línea de tiempo **ya cortada** (permitido usar **Subtítulos Automáticos nativos de CapCut**; si se usa Whisper, correrlo sobre `audio_limpio.wav`).
+   - **Paso 3:** Verificar `0` tomas falsas, `0` palabras cortadas y `0` voces de Matías antes de entregar.
+5. **Subtítulos Limpios — Estilo Exacto `RIPSTOP` (Auto-Subtítulos Nativos de CapCut Permitidos):**
+   - **PERMITIDO Y RECOMENDADO:** Usar los **subtítulos automáticos generados dentro de CapCut** (mejor sincronización y 100% editables).
    - **100% cobertura de voz** (prohibido saltear frases o dejar huecos vacíos).
-   - Bloques cortos de **3–5 palabras (`1–2 líneas`)**, **blanco `#FFFFFF`** con sombra suave (opcional: resaltar 1 palabra clave en `#FDE047` suave), ubicación estable en **tercio inferior seguro (`Y ≈ 65%–70%`, `X ∈ [7%, 82%]`)** sin tapar caras ni etiquetas de producto.
-   - *Sin ticks digitales artificiales, sin fuentes duales complejas que desincronicen, sin cajas chillonas.*
+   - **Misma tipografía:** **`Montserrat ExtraBold` / `Black`** en **MAYÚSCULAS**, `2–4 palabras` por bloque (`máx. 2 líneas cortas`).
+   - **Color normal:** blanco puro **`#FFFFFF`** con trazo negro fino-medio + sombra suave.
+   - **Palabra clave destacada (estilo `RIPSTOP`):** **texto negro `#000000` sobre pastilla/caja amarilla redondeada `#FFD400`** (máx. 1 palabra o frase muy corta por bloque).
+   - **Ubicación:** tercio medio-bajo seguro (`Y ≈ 58%–68%`, `X ∈ [7%, 82%]`), **sin tapar jamás la cara de Dayana** ni la etiqueta principal del producto.
+   - *Sin ticks digitales artificiales, sin fuentes duales complejas que desincronicen.*
    - *QA de marcas:* verificar a oído `MAK Power Ion`, `MAK 60/G`, `MAK Power Floc`, `MAK Killer`, `Lüsqtoff`, `Bosch`, `ESAB Conarco`, `Tyrolit`, `KLD`, `San Martín 468`.
 6. **Audio y Entregable:**
    - **Por defecto:** guardar **SOLO el Proyecto Editable en CapCut** (`1080x1920`, `30fps`); no exportar MP4 salvo pedido explícito.
