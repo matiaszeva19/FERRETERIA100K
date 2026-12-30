@@ -60,3 +60,24 @@ Para multiplicar leads y ventas combinando material de Semana 1 + Semana 2 sin c
 - **Palancas ganadoras de la Competencia #1 en Campana (`@entreasteriscoss` / `@losalebrijesfoodtruck`):**
   - **Nombrar "Campana" en el gancho** y sumar planos de vereda/calle/movimiento real (*"🚨 ALERTA en Campana"*, *"¿Saliste tarde en Campana?"*).
   - **Red de IG Collabs locales:** usar co-autores entre cuenta personal/agencia, otros comercios no competidores y medios/creadores de Campana para multiplicar alcance x5–x20 gratis.
+
+---
+
+### 8. Evidencia Real de Rendimiento en Instagram — Indunor (Actualizado 30/12/2026)
+Datos reales de la cuenta que definen qué frena el scroll en tráfico frío y qué mata el alcance:
+- **Contenido ganador (`3.300` a `5.290` vistas):** Videos de mostrador que atacan un **dolor puntual y urgente de temporada en el segundo 0**:
+  - *"No saques el gel del envase así te dura 10 días"*
+  - *"Pintaste la pileta y volvió lo negro"*
+  - *"Le tirás cloro todos los días y la pileta sigue verde"*
+  - *"La bomba no chupa bien"*
+- **Contenido que mató el alcance (`5` a `419` vistas):** Videos institucionales o de venta directa en el gancho:
+  - *"Si no llegás al local pedilo hoy desde tu casa"*
+  - *"13 años equipando Campana"*
+  - *"Comprás en nuestra web y te llevás esto gratis"*
+  - *"Pedís hoy y te llega hoy"*
+- **Único sobreviviente en Reels de prueba (`516` vistas):** *"No te voy a vender la más cara al pedo"* (gancho **contrarian / honesto de mostrador**, NO aviso comercial).
+- **Decisión estratégica obligatoria (desde 30/12/2026):**
+  - **Separación por temperatura de tráfico:** Reels de prueba = 100% dolor urgente / error caro / comparativa / contrarian honesto (PROHIBIDO envíos, web, promos, aniversarios o ubicación en el gancho). Feed / Historias = único lugar donde se permiten envíos/promos/cuotas, manteniendo ritmo de mostrador.
+  - **Regla del Pivote:** El servicio (envío en el día, web, cuotas, San Martín 468) **solo entra en los últimos 3–5 segundos** como cierre después de resolver el problema.
+  - **Estándar visual ganador:** Título de gancho `0–2s` **obligatorio en MAYÚSCULAS**, bold grande en zona superior segura, **alto contraste amarillo + blanco** con sombra/contorno limpio y **producto real en primer plano desde el frame 0** (*show while you tell*). Prohibidos los títulos chicos en minúsculas que se pierden con las estanterías.
+
